@@ -62,4 +62,4 @@
 - 只要 thesis-toolkit：照 [mis-thesis-skills README 的安裝方式](https://github.com/wayhong0928/mis-thesis-skills#安裝方式)。Codex、Claude.ai 網頁版的裝法也在那裡。
 - 只要 Claude Code 工作流程設定：看 [claude-workflow-template 網站](https://wayhong0928.github.io/claude-workflow-template/)。
 
-更新方式見[論文各階段用什麼](ai-thesis-stages.md)第五節。
+更新方式見[論文各階段用什麼](ai-thesis-stages.md#七怎麼取得新版)第七節。

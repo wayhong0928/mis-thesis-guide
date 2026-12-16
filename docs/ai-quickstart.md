@@ -2,7 +2,7 @@
 
 > 這頁寫給只用過 ChatGPT、Claude 或 Gemini 網頁版、沒有寫程式經驗的研究生。照著做一小時，你會有一個知道自己在研究什麼的 AI 專案和第一份文獻筆記，也會練到回原文核對 AI 說法的基本功。為什麼要這樣用 AI，原則在[AI 輔助研究工作流](ai-workflow.md)；站主自己的做法在[實例：一個碩士生的 AI 研究流程](ai-case-study.md)；更多提示詞（prompt）在[AI 提示詞範本](prompts.md)；從找方向到口試每一站用什麼，見[論文 AI 工作流全圖](ai-workflow-map.md)。做完之後的閱讀順序在第八節。如果還沒有研究方向，手上也還沒有幾篇核心文獻，先讀[從零開始：研究所的第一個月](getting-started.md)，最後一節有一段可以直接貼給 AI 的提示詞。
 
-平常直接開新對話問 AI，它每次都從零開始，不知道你的題目、構念，也不知道你的系所怎麼規定。三家網頁版都有類似「專案」的功能（ChatGPT 和 Claude 叫 Projects，Gemini 叫 Gems），可以把研究背景、回答規則和文獻放在同一個地方，之後在專案裡開的每個對話都會先讀這些內容。
+平常直接開新對話問 AI，它每次都從零開始，不知道你的題目、構念，也不知道你的系所怎麼規定。三家網頁版都能把研究背景、回答規則和文獻放在同一個地方。ChatGPT 和 Claude 叫 Projects，在專案裡開的每個對話都會先讀這些內容；Gemini 個人帳號用技能（skills），開新對話時最好自己選用一次。
 
 ---
 
@@ -23,7 +23,7 @@
 
 ## 二、建立專案
 
-下面的步驟都對照各家的官方說明頁，查證日期是 2026-10-05。介面名稱照官方英文說明頁寫，中文介面的字樣可能不完全一樣；官方說明頁沒寫到的步驟，這裡不寫，一律以官方說明為準。這幾家的介面改版很快，照著做卻找不到按鈕時，請直接看官方說明頁的最新版本。
+下面的步驟都對照各家的官方說明頁，查證日期寫在各小節。介面名稱照官方英文說明頁寫，中文介面的字樣可能不完全一樣；官方說明頁沒寫到的步驟，這裡不寫，一律以官方說明為準。這幾家的介面改版很快，照著做卻找不到按鈕時，請直接看官方說明頁的最新版本。
 
 ### 2.1 ChatGPT：Projects
 
@@ -45,21 +45,24 @@
 
 免費帳號也能用 Projects，但最多只能建立五個專案。
 
-### 2.3 Gemini：Gems
+### 2.3 Gemini：技能（skills）
 
-官方說明：[Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780?hl=en&co=GENIE.Platform%3DDesktop)（查證日期 2026-10-05）
+官方說明：[Create and manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296?hl=en)（查證日期 2026-12-16）
 
-1. 開 gemini.google.com，打開側邊欄（Open sidebar），點「Gems」，再點「New Gem」。如果從沒建過 Gem，要先點「Settings and help」，再點「Gems」。
-2. 輸入 Gem 的名稱，把第三節的指示貼到指示欄位。
-3. 上傳檔案：在「Knowledge」下面點「Add files」。從電腦上傳點「Upload files」，從 Google 雲端硬碟加入點「Add from Drive」。之後也可以編輯 Gem，刪掉或補上檔案。
-4. 點「Save」儲存。
+Gemini 以前用 Gems 放指示和檔案。年滿 18 歲的個人帳號，Gems 從 2026 年 11 月 17 日起自動轉成技能並變成唯讀，12 月 17 日移除，所以用個人帳號的人直接建技能。學校或公司發的帳號先看本節最後的說明。後面各節說的「專案」，用 Gemini 的話就是這裡建好的技能；「在專案裡開新對話」就是開新對話並選用這個技能。
 
-個人帳號要年滿 13 歲（或所在國家規定的年齡）才能建立 Gem。
+1. 開 gemini.google.com，用個人 Google 帳號登入，點側邊欄的「Customize」（找不到就先點「More」），再點上方的「Skills」。
+2. 點「Create」，選「Create manually」，填名稱、說明和指示。名稱用小寫英文加連字號，例如 `my-thesis`；說明寫一句這個技能什麼時候用，例如「討論我的碩士論文時使用」；第三節的指示貼到指示欄位。
+3. 點「Add」加入參考檔案，可以從電腦或 Google 雲端硬碟選，選好再點「Upload」，放哪些檔案看第四節。PDF、.docx、.xlsx、.md、.txt 都支援，全部檔案合計不能超過 100 MB。
+4. 點上方的「Create」儲存。
+5. 開新對話時輸入「/」，選用這個技能。Gemini 有時會依內容自動選用，想確定它有讀你的指示，就自己選一次。
 
-!!! warning "Gems 即將轉成技能（skills）"
-    依 Google 官方說明 [About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en)（查證日期 2026-10-05），個人帳號的 Gems 從 2026 年 11 月起會移除，Google 會自動把既有的 Gem 轉成技能；Workspace 的商務、企業與非營利帳號是 2027 年 3 月，教育帳號是 2027 年 6 月。學校發的帳號屬於哪一類，請以學校的說明為準。
+建立技能要年滿 18 歲。之後要改指示或增減檔案，在「Skills」頁點進這個技能編輯。
 
-    現在先建 Gem 也可以，轉換時會自動處理，但 Knowledge 裡的檔案只會轉移技能支援的格式，.docx、.doc、.xlsx 不在其中。想直接用技能的話，依 [Create and manage skills for Gemini Apps](https://support.google.com/gemini/answer/17094296?hl=en)（查證日期 2026-10-05），條件是年滿 18 歲、用個人 Google 帳號登入、開啟「Keep Activity」。建立方式是在 gemini.google.com 點「Settings」→「Skills」→「Create manually」，填入名稱、說明和指示後點「Create」；在對話裡輸入「/」就能選用。技能的檔案上傳規則和 Gem 的「Knowledge」不同，要放文獻時以官方說明為準。
+!!! note "還看得到 Gems 的帳號"
+    依 Google 官方說明 [About the transition from Gems to skills](https://support.google.com/gemini/answer/18560919?hl=en)（查證日期 2026-12-16），技能目前只開放給年滿 18 歲的個人帳號，學校和公司帳號之後才會開放，上面五個步驟還不適用。Workspace 的商務、企業與非營利帳號 2027 年 3 月轉換，教育帳號是 2027 年 6 月，未滿 18 歲的個人帳號日期還沒公布。學校發的帳號屬於哪一類，以學校的說明為準。
+
+    轉換以前可以照 [Use Gems in Gemini Apps](https://support.google.com/gemini/answer/15146780?hl=en&co=GENIE.Platform%3DDesktop) 建 Gem，之後會自動轉成技能。.doc、.xls、.ppt、影音檔和壓縮檔不會跟著轉，先換成支援的格式。
 
 ---
 

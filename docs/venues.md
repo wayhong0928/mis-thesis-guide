@@ -60,13 +60,15 @@
 
 ## 三、國際主要研討會
 
-| 名稱 | 官方網站 | 看主題分類（tracks／CFP）的網址 | 投稿時程（查得到的） |
+時段依 2026 年前後的場次整理，只用來估算準備時間。每一屆的日期都會變，投稿以前先看當屆官網。
+
+| 名稱 | 官方網站 | 看主題分類（tracks／CFP）的網址 | 大致時段 |
 |---|---|---|---|
-| International Conference on Information Systems（ICIS）2026 | <https://icis2026.aisconferences.org/> | [track-descriptions](https://icis2026.aisconferences.org/submissions/track-descriptions/)（24 個 track，如 Cybersecurity and Privacy、Data Management and Analytics、Blockchain-DLT-Fintech 等） | 投稿截止 2026/5/1（Lisbon 場），2026/2/11 開放投稿，2026/7/27 通知結果 |
-| European Conference on Information Systems（ECIS）2026 | <https://ecis2026.it/> | [track-descriptions](https://ecis2026.it/track-descriptions/)（26 個 track，含 Cybersecurity and Privacy、Digital Transformation、Blockchain & Fintech 等） | 會議日期 2026/6/15–17（Milan），投稿截止日以官網 Call for Submissions 頁為準 |
-| Pacific Asia Conference on Information Systems（PACIS）2026 | <https://pacis2026.aisconferences.org/> | [track-descriptions](https://pacis2026.aisconferences.org/submissions/track-descriptions/)（17 個 track，CFP 文字寫 18 個，以 track 頁為準） | 投稿截止 2026/3/8（延長後），會議 2026/7/4–8（Jakarta） |
-| Americas Conference on Information Systems（AMCIS）2026 | <https://amcis2026.aisconferences.org/> | [track-descriptions](https://amcis2026.aisconferences.org/submissions/track-descriptions/) | 投稿截止 2026/3/1 17:00 PST，會議 2026/8/20–22（Reno） |
-| Hawaii International Conference on System Sciences（HICSS）2027（第 60 屆） | <https://hicss.hawaii.edu/> | [tracks-and-minitracks](https://hicss.hawaii.edu/tracks-and-minitracks/) | 投稿截止 2026/6/15 23:59 HST，會議 2027/1/5–8（Big Island） |
+| International Conference on Information Systems（ICIS）2026 | <https://icis2026.aisconferences.org/> | [track-descriptions](https://icis2026.aisconferences.org/submissions/track-descriptions/)（24 個 track，如 Cybersecurity and Privacy、Data Management and Analytics、Blockchain-DLT-Fintech 等） | 2 月開放投稿，5 月初截止，7 月底通知結果 |
+| European Conference on Information Systems（ECIS）2026 | <https://ecis2026.it/> | [track-descriptions](https://ecis2026.it/track-descriptions/)（26 個 track，含 Cybersecurity and Privacy、Digital Transformation、Blockchain & Fintech 等） | 6 月開會，投稿截止日看官網 Call for Submissions 頁 |
+| Pacific Asia Conference on Information Systems（PACIS）2026 | <https://pacis2026.aisconferences.org/> | [track-descriptions](https://pacis2026.aisconferences.org/submissions/track-descriptions/)（17 個 track，CFP 文字寫 18 個，以 track 頁為準） | 3 月初截止，7 月開會 |
+| Americas Conference on Information Systems（AMCIS）2026 | <https://amcis2026.aisconferences.org/> | [track-descriptions](https://amcis2026.aisconferences.org/submissions/track-descriptions/) | 3 月初截止，8 月開會 |
+| Hawaii International Conference on System Sciences（HICSS）2027（第 60 屆） | <https://hicss.hawaii.edu/> | [tracks-and-minitracks](https://hicss.hawaii.edu/tracks-and-minitracks/) | 6 月中截止，隔年 1 月開會 |
 
 亞洲研究者常從 PACIS 開始投——地緣近、track 也涵蓋大部分主流子領域，是熟悉「怎麼投國際會議」流程的合理起點。
 
@@ -85,14 +87,16 @@
 
 ### 研討會
 
-| 名稱 | 主辦單位 | 官方網站 | 看主題分類的網址 | 投稿時程 |
+時段同樣依 2026 年的場次整理，隔年的日期要另外查。
+
+| 名稱 | 主辦單位 | 官方網站 | 看主題分類的網址 | 大致時段 |
 |---|---|---|---|---|
-| ICIM（國際資訊管理學術研討會）2026，第 37 屆 | 中華民國資訊管理學會（CSIM） | 學會：<https://www.csim.org.tw/>；本屆：<https://icim2026.com/> | [學會研討會頁](https://www.csim.org.tw/conference) | 2026 年徵稿主題「數位轉型驅動跨域整合與協作治理創新」，徵稿 2026/3/8 起、截稿延長至 2026/4/10，會議 2026/5/16（國立臺北科技大學）。第 38 屆會在明年開放徵稿 |
-| TANET 2026（臺灣網際網路研討會）暨 ICS（國際計算機會議） | 每年輪值不同大學主辦，2026 年為國立臺北護理健康大學 | <https://tanet2026.ntunhs.edu.tw/> | 官網「投稿主題」區塊，列出 9 大研究方向（含 AI 與應用、生成式 AI、機器學習、深度學習、資訊安全與隱私、網路通訊與雲端運算、智慧醫療應用、教育科技與多媒體等） | 投稿系統 2026/6/30 開放；徵稿截止分兩階段，第一階段 2026/9/20、第二階段 2026/10/9（官網 2026 年 9 月更新後的時程）；會議 2026/10/29–31 |
+| ICIM（國際資訊管理學術研討會）2026，第 37 屆 | 中華民國資訊管理學會（CSIM） | 學會：<https://www.csim.org.tw/>；第 37 屆：<https://icim2026.com/> | [學會研討會頁](https://www.csim.org.tw/conference) | 3 月開始徵稿，4 月截稿，5 月開會。第 38 屆的日期看學會網站 |
+| TANET 2026（臺灣網際網路研討會）暨 ICS（國際計算機會議） | 每年輪值不同大學主辦，2026 年為國立臺北護理健康大學 | <https://tanet2026.ntunhs.edu.tw/> | 官網「投稿主題」區塊，列出 9 大研究方向（含 AI 與應用、生成式 AI、機器學習、深度學習、資訊安全與隱私、網路通訊與雲端運算、智慧醫療應用、教育科技與多媒體等） | 6 月底開放投稿，9 到 10 月分兩階段截止，10 月底開會 |
 | NCS（全國計算機會議） | 中華民國電腦學會（CSROC） | <http://www.csroc.org.tw/ncs.php> | 見上一列 TANET | 2021、2023、2025 年都與 TANET 合辦為「TANET 暨 NCS」，**沒有單獨徵稿**。2026 年 TANET 改與國際計算機會議（ICS）合辦，官網沒有提到 NCS。查資料時看到 NCS，以當年 TANET 官網公告的合辦會議為準，不要當成另一個獨立的投稿管道 |
 
 !!! warning "csim.org.tw 偶有維護或連線問題"
-    中華民國資訊管理學會官網偶有維護或連線問題（2026-10-23 查核時顯示維護中），**不代表 ICIM 研討會停辦**——它已連續舉辦超過 30 屆。打不開就改查本屆網站（如 icim2026.com），或直接搜尋「ICIM 資訊管理學術研討會」找最新一屆。
+    中華民國資訊管理學會官網偶有維護或連線問題（2026-10-23 查核時顯示維護中），**不代表 ICIM 研討會停辦**——它已連續舉辦超過 30 屆。打不開就改查當屆網站（例如 2026 年的 icim2026.com），或直接搜尋「ICIM 資訊管理學術研討會」找最新一屆。
 
 **沒有查證的部分**：各校資管系所自辦的研討會範圍太廣、沒有固定清單，這裡沒有逐校列出。有需要可以針對特定學校（政大、中山、中央等資管系）另外查詢是否有自辦研討會。
 
