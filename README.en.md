@@ -34,7 +34,7 @@ A collection of personal study notes in five sections:
 | Research methods | A map for choosing methods, research ethics and data management, systematic and scoping reviews, planning quantitative analysis and data handling, surveys, experiments, system development and design science research (DSR), algorithms and data analysis, secondary data and archival research, qualitative research |
 | Thesis writing | Thesis structure and chapter-by-chapter guidance, discipline in academic Chinese writing, proposals and defense slides, revision, archiving, and wrap-up after the defense |
 | AI-assisted research | One-hour quickstarts (web apps, and Claude Code or Codex), what to use at each thesis stage, workflows and a three-layer structure, a worked example, academic ethics and AI disclosure |
-| Toolbox | Reference management and knowledge bases, a guide to AI research tools, checklists, AI prompt templates, a glossary and usage table, further reading, about the site |
+| Toolbox | Reference management and knowledge bases, a thesis note vault template, a guide to AI research tools, checklists, AI prompt templates, a glossary and usage table, further reading, about the site |
 
 ## What it is not
 
@@ -68,4 +68,4 @@ The site is **dual-licensed**:
 
 - The site is a personal set of study notes for the author and peers.
 - Material quoted from books, papers, and official documents belongs to the original authors and publishers and isn't covered by this site's licenses.
-- To cite an idea summarized here, trace it to the original source listed in `docs/about.md`.
+- To cite an idea summarized here, trace it to the original source listed in section 3.1 of `docs/sources.md`.

@@ -79,7 +79,7 @@
 | **Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly*, 28(1), 75–105.** | 設計科學研究七大規範的原文。要做系統發展法就必須讀，而且審查者會拿這七點對照你的論文 |
 | **Hair, J. F., Risher, J. J., Sarstedt, M., & Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. *European Business Review*, 31(1), 2–24.** | PLS-SEM 該報告什麼、門檻是多少的標準引用。跑 SmartPLS 之前先讀，可以省掉整章重做 |
 | **Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903.** | 共同方法變異的標準引用。**在設計問卷之前讀**，讀完再設計；等分析完才讀就只能做補救性的統計檢定了 |
-| **Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84.** <https://dl.acm.org/doi/10.1145/1273445.1273458> | 兩頁的短文，提出被廣泛引用的**三遍閱讀法**。文獻回顧開始之前先讀它，可以省下大量重複閱讀的時間。整理見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md) |
+| **Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84.** <https://dl.acm.org/doi/10.1145/1273445.1273458> | 兩頁的短文，提出被廣泛引用的**三遍閱讀法**。文獻回顧開始之前先讀它，可以省下大量重複閱讀的時間。跟本站五個層次的對照見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md) 3.2 節 |
 
 ### 3.1 本站引用的理論與方法出處
 
@@ -239,7 +239,7 @@
 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher)：全自動研究迴圈，產出帶引用的報告
 - [STORM / Co-STORM](https://github.com/stanford-oval/storm)：史丹佛的知識整合系統，Co-STORM 支援人機協作
-- [PaperQA2](https://github.com/Future-House/paper-qa)：科學 PDF 的 RAG 問答，精確引用原文段落
+- [PaperQA2](https://github.com/Future-House/paper-qa)：對一批科學 PDF 提問，回答會附上原文段落，主要為生醫與自然科學設計
 
 ---
 
