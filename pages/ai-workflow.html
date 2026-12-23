@@ -49,7 +49,7 @@
 <li><a href="../pages/ai-quickstart.html" data-title="一小時上手：用網頁版 AI 建立你的論文助手" data-slug="ai-quickstart" data-updated="1798011185">一小時上手：用網頁版 AI 建立你的論文助手</a></li>
 <li><a href="../pages/ai-quickstart-agent.html" data-title="一小時上手：用 Claude Code 或 Codex 建立你的論文助手" data-slug="ai-quickstart-agent" data-updated="1798011185">一小時上手：用 Claude Code 或 Codex 建立你的論文助手</a></li>
 <li><a href="../pages/ai-thesis-stages.html" data-title="論文各階段用什麼：整合入口" data-slug="ai-thesis-stages" data-updated="1798030277">論文各階段用什麼：整合入口</a></li>
-<li class="active"><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798030989">AI 輔助研究工作流</a></li>
+<li class="active"><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798031267">AI 輔助研究工作流</a></li>
 <li><a href="../pages/ai-case-study.html" data-title="實例：一個碩士生的 AI 研究流程" data-slug="ai-case-study" data-updated="1793444191">實例：一個碩士生的 AI 研究流程</a></li>
 <li><a href="../pages/ethics.html" data-title="學術倫理與 AI 揭露" data-slug="ethics" data-updated="1798015444">學術倫理與 AI 揭露</a></li>
 </ul></div>
@@ -61,13 +61,13 @@
 <li><a href="../pages/prompts.html" data-title="AI 提示詞範本" data-slug="prompts" data-updated="1798030989">AI 提示詞範本</a></li>
 <li><a href="../pages/glossary.html" data-title="名詞與用語對照" data-slug="glossary" data-updated="1798012057">名詞與用語對照</a></li>
 <li><a href="../pages/sources.html" data-title="延伸閱讀與資源指南" data-slug="sources" data-updated="1798028384">延伸閱讀與資源指南</a></li>
-<li><a href="../pages/about.html" data-title="關於本站" data-slug="about" data-updated="1798030191">關於本站</a></li>
+<li><a href="../pages/about.html" data-title="關於本站" data-slug="about" data-updated="1798031267">關於本站</a></li>
 </ul></div>
 </nav>
 <div class="wrap">
 <main id="main">
 <p class="crumb"><a href="../index.html">首頁</a> ／ AI 輔助研究</p>
-<article class="doc" data-updated="1798030989">
+<article class="doc" data-updated="1798031267">
 <h1>AI 輔助研究工作流</h1>
 <p class='lede'>三層架構、戰略聚焦單、各階段的能與不能</p>
 <blockquote>
@@ -495,15 +495,14 @@ AI 摘要傾向保留結論而丟掉條件。原文寫「在 A 條件下、以 B
    1. 用 Gemini Notebook（2026 年 7 月前叫 NotebookLM）這類「以文件為準」的工具建立筆記本，把 PDF 丟進去問問題
       （答案錨定在你上傳的原文，比一般對話工具更不容易編造內容，但仍可能出錯，要回原文核對）
    2. 沒有這類工具，或文獻還沒收錄，改用 Claude Code／Codex 這類代理型工具讀 PDF 全文，
-      整理成結構化摘要（見下方模板）；文件長就拆給子任務處理，不要在主對話裡一次吃光
+      整理成結構化摘要（模板見步驟④）；文件長就拆給子任務處理，不要在主對話裡一次吃光
    3. 只有短文獻（十幾頁內）而且對話上下文還很空時，才考慮直接貼給對話工具讀
 
 ④ 整理成 Obsidian 筆記
    查證過的內容依固定模板寫進筆記，重點是「結構固定＋深度依文獻類型調整」：
 </code></pre>
 <p>文獻筆記依論文性質分三型（實證型／理論型／方法型），完整的三份模板、frontmatter 欄位怎麼填、以及怎麼挑，都在<a href="thesis-notes-template.html">論文筆記庫範本</a>那一頁介紹的 repo 裡，這裡不重複貼骨架，只講這一步在整條流程裡的位置：</p>
-<pre><code>   實證型深度區全填，含方法詳析、信效度批判、寫作素材、與自身研究的連結。
-   理論型與方法型跳過方法詳析，其餘照填（批判改為對論點或做法的批判）。
+<pre><code>   先依論文性質選一型模板，照模板的章節逐欄填，不自己新增章節。
 
    兩條紀律：
    - 欄位判斷不出來填 TBD（待查證），不猜；欄位對這篇文獻本質上不適用填 N/A（不適用），兩者意義不同。
