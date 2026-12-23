@@ -49,7 +49,7 @@
 <li><a href="../pages/ai-quickstart.html" data-title="一小時上手：用網頁版 AI 建立你的論文助手" data-slug="ai-quickstart" data-updated="1798011185">一小時上手：用網頁版 AI 建立你的論文助手</a></li>
 <li><a href="../pages/ai-quickstart-agent.html" data-title="一小時上手：用 Claude Code 或 Codex 建立你的論文助手" data-slug="ai-quickstart-agent" data-updated="1798011185">一小時上手：用 Claude Code 或 Codex 建立你的論文助手</a></li>
 <li><a href="../pages/ai-thesis-stages.html" data-title="論文各階段用什麼：整合入口" data-slug="ai-thesis-stages" data-updated="1798030277">論文各階段用什麼：整合入口</a></li>
-<li><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798030402">AI 輔助研究工作流</a></li>
+<li><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798030989">AI 輔助研究工作流</a></li>
 <li><a href="../pages/ai-case-study.html" data-title="實例：一個碩士生的 AI 研究流程" data-slug="ai-case-study" data-updated="1793444191">實例：一個碩士生的 AI 研究流程</a></li>
 <li><a href="../pages/ethics.html" data-title="學術倫理與 AI 揭露" data-slug="ethics" data-updated="1798015444">學術倫理與 AI 揭露</a></li>
 </ul></div>
@@ -58,7 +58,7 @@
 <li><a href="../pages/thesis-notes-template.html" data-title="論文筆記庫範本" data-slug="thesis-notes-template" data-updated="1798030530">論文筆記庫範本</a></li>
 <li><a href="../pages/tool-directory.html" data-title="AI 學術研究工具指南" data-slug="tool-directory" data-updated="1798015798">AI 學術研究工具指南</a></li>
 <li><a href="../pages/checklists.html" data-title="檢查清單" data-slug="checklists" data-updated="1798015798">檢查清單</a></li>
-<li class="active"><a href="../pages/prompts.html" data-title="AI 提示詞範本" data-slug="prompts" data-updated="1798030402">AI 提示詞範本</a></li>
+<li class="active"><a href="../pages/prompts.html" data-title="AI 提示詞範本" data-slug="prompts" data-updated="1798030989">AI 提示詞範本</a></li>
 <li><a href="../pages/glossary.html" data-title="名詞與用語對照" data-slug="glossary" data-updated="1798012057">名詞與用語對照</a></li>
 <li><a href="../pages/sources.html" data-title="延伸閱讀與資源指南" data-slug="sources" data-updated="1798028384">延伸閱讀與資源指南</a></li>
 <li><a href="../pages/about.html" data-title="關於本站" data-slug="about" data-updated="1798030191">關於本站</a></li>
@@ -67,7 +67,7 @@
 <div class="wrap">
 <main id="main">
 <p class="crumb"><a href="../index.html">首頁</a> ／ 工具箱</p>
-<article class="doc" data-updated="1798030402">
+<article class="doc" data-updated="1798030989">
 <h1>AI 提示詞範本</h1>
 <p class='lede'>文獻、批判、方法檢核、寫作潤飾</p>
 <div class="admonition warning">
@@ -89,7 +89,7 @@
 【邊界與作業原則】不准做什麼？引用怎麼處理？語氣與用語規範是什麼？
 </code></pre>
 <p>各段提示詞在研究流程的哪一步用，見<a href="ai-thesis-stages.html">論文各階段用什麼</a>。</p>
-<h3 id="通用的作業原則段落建議固定貼在每次提問的最後">通用的作業原則段落（建議固定貼在每次提問的最後）</h3>
+<h3 id="通用的作業原則段落範本寫貼上通用作業原則的地方貼這段">通用的作業原則段落（範本寫「貼上通用作業原則」的地方貼這段）</h3>
 <pre><code>【邊界與作業原則】
 1. 不確定的資訊請明確標示「不確定」，不要推測補全。
 2. 引用任何文獻時，必須提供作者、年份、標題、期刊或出版單位。
@@ -397,11 +397,11 @@
 <blockquote>
 <p>僅 prompt，無對應 SKILL：<code>research-question-audit</code> 的檢查點 F（一致性檢查鏈）處理的是研究問題／假說／架構圖／分析方法之間的整體對應（見<a href="problem-design.html">研究問題、假說與研究架構</a>第七節），跟本節處理的段落內部推理跳步範圍不同，兩者不能互相取代。</p>
 </blockquote>
-<pre><code>幫我看這段論文的論證有沒有問題：
+<pre><code>幫我看這段論文的論證有沒有問題。只指出問題，不要改寫：
 
 ⟨貼上一節，建議 1500 字以內⟩
 </code></pre>
-<p>AI 通常會順便附上改寫。想自己改，就在第一行後面加一句「只指出問題，不要改寫」。</p>
+<p>改寫留給你自己做，論證才會是你的（見<a href="ai-workflow.html#91-論證診斷要找的四種斷鏈">論證診斷要找的四種斷鏈</a>）。</p>
 <h3 id="42-魔鬼代言人">4.2 魔鬼代言人</h3>
 <blockquote>
 <p>💡 已有 SKILL 版本：<code>research-question-audit</code> 的檢查點 G（對抗式審查五步驟）就是把這裡的追問自動跑一輪，並產出逐項質詢清單→ 安裝方式見頁首</p>
@@ -794,7 +794,7 @@ G. 對抗式審查：價值（誰在乎、能拿去做什麼）；理論（支�
 <aside class="toc" id="toc"><h2>本頁目錄</h2><div class="toc-body">
 <ul>
 <li><a href="#零自己寫提示詞時的三層">零、自己寫提示詞時的三層</a><ul>
-<li><a href="#通用的作業原則段落建議固定貼在每次提問的最後">通用的作業原則段落（建議固定貼在每次提問的最後）</a></li>
+<li><a href="#通用的作業原則段落範本寫貼上通用作業原則的地方貼這段">通用的作業原則段落（範本寫「貼上通用作業原則」的地方貼這段）</a></li>
 </ul>
 </li>
 <li><a href="#一題目探索">一、題目探索</a><ul>
@@ -847,6 +847,6 @@ G. 對抗式審查：價值（誰在乎、能拿去做什麼）；理論（支�
 </aside>
 </div>
 <script src="../assets/site.js"></script>
-<script>(function(){var m={"_1":"零自己寫提示詞時的三層","零所有提示詞都應該包含的三層":"零自己寫提示詞時的三層","_2":"通用的作業原則段落建議固定貼在每次提問的最後","_3":"一題目探索","11":"11-環境掃描","12":"12-矛盾偵測找研究缺口最有效的一招","13":"13-研究點子的價值與可行性審查","_4":"二界定檢索範圍納入與排除準則","21":"21-把模糊方向收斂成納入排除準則","22":"22-檢索式產生與搜尋結果接力","_5":"三文獻工作","31":"31-文獻事實查核三步查核的第二步","32":"32-文獻矩陣","33":"33-從教授批註反推補強方向","34-ai":"34-單篇論文導讀先自己讀再讓-ai-考你","_6":"四論證診斷","41":"41-邏輯斷鏈檢查研究教練角色","42":"42-魔鬼代言人","43":"43-理論縫合診斷","_7":"五方法與分析","51":"51-方法選擇的壓力測試","52":"52-操作型定義檢查","53":"53-結果詮釋的自我挑戰","_8":"六寫作","61-ai":"61-去-ai-感自檢","62":"62-送達測試","63":"63-摘要要素檢核","64":"64-簡報結構檢查","_9":"七跨文獻整合周期化工作流","_10":"八不該用的提示詞","claude-code-skill":"skill-lite","九把常用提示詞包成自己的-claude-code-skill":"skill-lite"};function f(){var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h]&&!document.getElementById(h)){var n=m[h];history.replaceState(null,"","#"+encodeURIComponent(n));var g=function(){var e=document.getElementById(n);if(e)e.scrollIntoView();};document.readyState==="complete"?g():addEventListener("load",g);}}f();addEventListener("hashchange",f);})();</script>
+<script>(function(){var m={"_1":"零自己寫提示詞時的三層","零所有提示詞都應該包含的三層":"零自己寫提示詞時的三層","_2":"通用的作業原則段落範本寫貼上通用作業原則的地方貼這段","通用的作業原則段落建議固定貼在每次提問的最後":"通用的作業原則段落範本寫貼上通用作業原則的地方貼這段","_3":"一題目探索","11":"11-環境掃描","12":"12-矛盾偵測找研究缺口最有效的一招","13":"13-研究點子的價值與可行性審查","_4":"二界定檢索範圍納入與排除準則","21":"21-把模糊方向收斂成納入排除準則","22":"22-檢索式產生與搜尋結果接力","_5":"三文獻工作","31":"31-文獻事實查核三步查核的第二步","32":"32-文獻矩陣","33":"33-從教授批註反推補強方向","34-ai":"34-單篇論文導讀先自己讀再讓-ai-考你","_6":"四論證診斷","41":"41-邏輯斷鏈檢查研究教練角色","42":"42-魔鬼代言人","43":"43-理論縫合診斷","_7":"五方法與分析","51":"51-方法選擇的壓力測試","52":"52-操作型定義檢查","53":"53-結果詮釋的自我挑戰","_8":"六寫作","61-ai":"61-去-ai-感自檢","62":"62-送達測試","63":"63-摘要要素檢核","64":"64-簡報結構檢查","_9":"七跨文獻整合周期化工作流","_10":"八不該用的提示詞","claude-code-skill":"skill-lite","九把常用提示詞包成自己的-claude-code-skill":"skill-lite"};function f(){var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h]&&!document.getElementById(h)){var n=m[h];history.replaceState(null,"","#"+encodeURIComponent(n));var g=function(){var e=document.getElementById(n);if(e)e.scrollIntoView();};document.readyState==="complete"?g():addEventListener("load",g);}}f();addEventListener("hashchange",f);})();</script>
 </body>
 </html>
