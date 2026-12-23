@@ -23,11 +23,15 @@
 
 ### 1.2 選工具的五個問題
 
-1. 它覆蓋研究流程的哪一段？
-2. 它的引用驗證機制是什麼？
-3. 人類可以在哪裡介入？
-4. 資料會送到哪裡？（涉及受訪者資料時這是倫理問題）
-5. 授權條款允許什麼用途？
+不要用 GitHub 星數選工具，先問這五題：
+
+| 問題 | 為什麼要問 |
+|---|---|
+| 它覆蓋研究流程的哪一段？ | 決定它能省多少事，也決定風險在哪 |
+| 它的引用驗證機制是什麼？ | 沒有驗證機制的文獻工具，會把編造的引用直接帶進論文 |
+| 你可以在哪裡介入？ | 沒有介入點，等於把判斷權交出去 |
+| 資料會送到哪裡？ | 涉及受訪者資料或未公開文件時，這是資安與倫理問題 |
+| 授權條款允許什麼用途？ | 部分專案是非商業授權，用之前先確認 |
 
 ### 1.3 通用資料治理核對框
 
@@ -41,6 +45,20 @@
 > **凡是要寫進論文的引用，都必須自己開過原文。**
 
 工具告訴你「這篇文獻存在」，跟「這篇文獻真的說了那句話」，是兩件事。[口試委員可能隨機抽問你引用的文獻內容](literature.md)。
+
+### 1.5 全自動研究工具放在哪一段
+
+給一個問題就自己搜尋、閱讀、寫成長篇報告的工具（英文常叫 deep research 或 auto research），例如 ChatGPT、Claude、Gemini 的深度研究模式，或開源的 gpt-researcher、STORM。它們適合用在題目探索階段，幫你快速看一遍這個領域有哪些東西。
+
+它們多半假設研究問題已經定了，直接從搜尋開始。問題怎麼訂、範圍怎麼收、一百篇裡哪一篇的理論適合你的情境，還是要你自己判斷。進到建立架構和討論結果的階段，就換回你主導、AI 幫忙查核的做法：
+
+| | AI 當副駕駛 | AI 當自動駕駛 |
+|---|---|---|
+| 怎麼運作 | 你決定問題和架構，AI 處理你指定的一段 | 輸入一個問題，AI 自己跑完並交出報告 |
+| 主要防的錯 | 編造的研究框架或理論脈絡，靠你在設計問題和審稿時抓 | 捏造的數據或文獻，靠多來源比對和原文引用抓 |
+| 用在學位論文 | 各階段都可以 | 只用在前段蒐集資料，引用逐條回原文查 |
+
+標榜十分鐘寫出兩萬字草稿的工具，對學位論文是警訊。寫得愈快，你要回頭查核的東西愈多。
 
 ---
 
@@ -276,7 +294,24 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 
 ---
 
-## 十四、本頁重點回顧
+## 十四、Claude Code、Codex 這類代理型工具本身怎麼用
+
+本頁只列研究用得到的工具。Claude Code、Codex 本身怎麼運作、怎麼設定，寫在另一個網站 [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)。那個站不再定期更新，最後一次查證是 2026-10-24，各頁頁首有查證日期。
+
+| 想知道什麼 | 看這頁 |
+|---|---|
+| Claude 和 ChatGPT 各種介面差在哪、要不要付費 | [AI 介面比較總表](https://wayhong0928.github.io/ai-agent-notes/pages/tools-compare.html)、[免付費區](https://wayhong0928.github.io/ai-agent-notes/pages/free-tier.html)、[付費區](https://wayhong0928.github.io/ai-agent-notes/pages/paid-tier.html) |
+| 代理型工具跟聊天機器人差在哪 | [AI Agent 怎麼運作](https://wayhong0928.github.io/ai-agent-notes/pages/agent-basics.html) |
+| SKILL、Plugin、MCP、Subagent 各自做什麼 | [SKILL、Plugin、MCP 與 Subagent](https://wayhong0928.github.io/ai-agent-notes/pages/extensions.html) |
+| 把常用的提示詞做成自己的 SKILL | [把教材做成 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) |
+| 工作交給 AI 之後，產出怎麼驗 | [把 AI 代理的工作環境設計得可靠](https://wayhong0928.github.io/ai-agent-notes/pages/harness.html) |
+| Claude Code 和 Codex 怎麼分工 | [Claude Code + Codex 協作](https://wayhong0928.github.io/ai-agent-notes/pages/claude-codex.html) |
+
+網路上有人說 Claude Code 只有 Team、Enterprise 方案能用，這是錯的，Pro 和 Max 方案就包含 Claude Code。
+
+---
+
+## 十五、本頁重點回顧
 
 - 工具分三層：索引層（找得到）、理解層（讀得懂）、判斷層（用得對）。第三層工具做不到。
 - 凡是要寫進論文的引用，**都必須自己開過原文**。
@@ -292,4 +327,4 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 
 **來源說明**：本頁功能描述取自各工具官方網站，查詢時間為 2026 年 9 月。功能、涵蓋範圍與收費方案都會變動，使用前請自行確認。
 
-**延伸**：[AI 輔助研究工作流](ai-workflow.md)｜[AI 代理工具懶人包](ai-agents.md)｜[AI 工具生態與風險](ai-tools.md)｜[學術倫理與 AI 揭露](ethics.md)
+**延伸**：[AI 輔助研究工作流](ai-workflow.md)｜[論文各階段用什麼](ai-thesis-stages.md)｜[學術倫理與 AI 揭露](ethics.md)

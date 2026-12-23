@@ -19,22 +19,21 @@ The default setting is **information management research with a social science o
 | Resource | For |
 |---|---|
 | [One-hour quickstart](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart.html) | Students who only use the ChatGPT, Claude, or Gemini web apps and want a thesis assistant set up in an hour (there's also a [Claude Code and Codex version](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart-agent.html)) |
-| [Which resource for which thesis stage](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-thesis-stages.html) (Chinese) | Students who want to know which part of this site, thesis-toolkit, or the notes template fits each thesis stage, and to reproduce the whole workflow starting from finding literature (with two companion pages: [full install](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-full-install.html) and [Zotero + Obsidian literature management](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-zotero-obsidian.html)) |
+| [Which resource for which thesis stage](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-thesis-stages.html) (Chinese) | Students who want to know which part of this site, thesis-toolkit, or the notes template fits each thesis stage, and to reproduce the whole workflow starting from finding literature, including how to connect Zotero and Obsidian |
 | [thesis-notes-template](https://github.com/wayhong0928/thesis-notes-template) | Students who want to take literature notes in Obsidian with a ready-made template and filling rules |
 | [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | Students using Claude Code or Codex who want AI to check topics and writing against fixed criteria |
 | [claude-workflow-template](https://github.com/wayhong0928/claude-workflow-template) | Students using Claude Code on a thesis or research project who want a ready-made workflow setup: session handoff, dispatch templates, independent verification |
 
 ## What it covers
 
-A collection of personal study notes in six sections:
+A collection of personal study notes in five sections:
 
 | Section | Contents |
 |---|---|
 | Research foundations | The first month from scratch, what research is and how long it takes, finding and reading papers and choosing a topic, journal and conference lists, the scope of IM research, research questions and hypotheses, literature reviews and critical thinking, how theories are built and evaluated, common theory families |
 | Research methods | A map for choosing methods, research ethics and data management, systematic and scoping reviews, planning quantitative analysis and data handling, surveys, experiments, system development and design science research (DSR), algorithms and data analysis, secondary data and archival research, qualitative research |
 | Thesis writing | Thesis structure and chapter-by-chapter guidance, discipline in academic Chinese writing, proposals and defense slides, revision, archiving, and wrap-up after the defense |
-| AI-assisted research | Workflows and a three-layer structure, the AI tool landscape and its risks, academic ethics and AI disclosure; the methodological judgment calls and red lines live here |
-| AI tools and environment | How to set up and choose AI tools lives in [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/); this site keeps only pointer pages |
+| AI-assisted research | One-hour quickstarts (web apps, and Claude Code or Codex), what to use at each thesis stage, workflows and a three-layer structure, a worked example, academic ethics and AI disclosure |
 | Toolbox | Reference management and knowledge bases, a guide to AI research tools, checklists, AI prompt templates, a glossary and usage table, further reading, about the site |
 
 ## What it is not

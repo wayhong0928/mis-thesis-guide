@@ -2,7 +2,7 @@
 
 > 這頁寫給做過[網頁版一小時上手](ai-quickstart.md)、願意打開終端機的研究生。照著做一小時，你會有一個放文獻和草稿的研究資料夾、一份 AI 每次都會先讀的指示檔，裝好站主整理的 thesis-toolkit，再用其中一個檢查自己的題目。Claude Code（Anthropic）和 Codex（OpenAI）的步驟大部分相同，相同的地方只寫一次，不同的地方分開寫，手上有哪一個就用哪一個。
 >
-> 這頁沒有提供「整段貼給 AI，讓它自己裝好設好」的提示詞，每一步都要你自己動手。自己做過一次，你才知道每個檔案是做什麼的，之後 AI 出錯時也看得懂問題在哪。
+> 前九節每一步都要你自己動手。自己做過一次，你才知道每個檔案是做什麼的，之後 AI 出錯時也看得懂問題在哪。做完之後想再裝筆記庫範本、Zotero 和 Obsidian，第十節有一段可以整段貼給 AI 的安裝 prompt。
 
 下面的工具事實都對照官方說明，查證日期是 2026-10-06。這兩個工具更新很快，畫面或指令跟這頁不一樣時，以官方說明為準。
 
@@ -167,7 +167,7 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 2. 「預期質詢清單」裡每一題，先自己試著回答。答不出來的，就是下次跟指導教授討論的題目。
 3. 判「通過」的項目也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。
 
-報告的格式和七個檢查點，跟網頁簡版（[提示詞範本 10.2 節](prompts.md#skill-lite-audit)）一樣。兩者差在完整版會參考 references 裡的詳細判準，也能直接讀你資料夾裡的文獻。
+報告的格式和七個檢查點，跟網頁簡版（[提示詞範本 9.2 節](prompts.md#skill-lite-audit)）一樣。兩者差在完整版會參考 references 裡的詳細判準，也能直接讀你資料夾裡的文獻。
 
 時間還夠的話，可以再挑 `草稿/` 裡的一段文字，用 `academic-writing-discipline` 檢查一次。
 
@@ -181,8 +181,49 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 
 ---
 
-## 十、下一步
+## 十、選用：一段 prompt 裝好筆記庫和其他工具
 
-1. [論文 AI 工作流全圖](ai-workflow-map.md)：從找方向到口試，每一站在 Claude Code／Codex 這條路線用什麼。
+前九節做完，你已經知道每個檔案是做什麼的。想再裝[論文筆記庫範本](thesis-notes-template.md)、Zotero 和 Obsidian 的話，可以把下面這段貼給 Claude Code，讓它一次裝完。只要其中一種的話不用貼這段，看[論文各階段用什麼](ai-thesis-stages.md#只裝其中一個)的「只裝其中一個」。
+
+| 會裝什麼 | 用途 |
+|---|---|
+| Zotero、Better BibTeX、Obsidian、Python 和 PyMuPDF，加上論文筆記庫範本 | 管文獻、放筆記、讓 AI 讀 PDF 寫筆記 |
+| thesis-toolkit | 第六節裝過的話會跳過 |
+| claude-workflow-template（選用） | Claude Code 的工作流程設定：接續進度、派工模板、獨立驗收 |
+
+在終端機進到你想放筆記庫的上層資料夾，輸入 `claude`，再貼上整段。每一步它會先說要跑什麼，等你同意才做；Zotero 和 Obsidian 的設定由你在畫面上點，你說「好了」它才給下一步。
+
+```text
+請幫我裝論文工作環境。每一步先說你要做什麼、要跑什麼指令，等我同意再做；已經裝好的就跳過。不要修改 Zotero 或 Obsidian 的設定檔，設定都由我在畫面上操作。
+
+第一部分，論文筆記庫、Zotero、Obsidian：
+1. 讀 https://raw.githubusercontent.com/wayhong0928/thesis-notes-template/main/00_總覽/prompt.md ，找到標題「0. 安裝與匯入（只有 CLI 版）」下面的 prompt，照裡面的第 1 到 8 步做。讀不到這個檔案就停下來告訴我，不要自己編步驟。
+
+第二部分，thesis-toolkit：
+2. 跑 claude plugin marketplace add wayhong0928/mis-thesis-skills
+3. 跑 claude plugin install thesis-toolkit@mis-thesis-skills
+4. 告訴我要關掉 Claude Code 重開，新的 session 才會載入。
+
+第三部分，Claude Code 工作流程設定（選用，先問我要不要裝）：
+5. 我說要裝的話，請我關掉 Claude Code，在第一部分下載的筆記庫資料夾重新打 claude。
+6. 在那個資料夾，請我打開 https://wayhong0928.github.io/claude-workflow-template/ ，照網站上的安裝說明做。裝法、版本需求和更新方式以那個網站與它的 README 為準，這裡不重複。
+
+最後回報：哪些是這次裝的、哪些原本就有、哪一步失敗或被我跳過。
+```
+
+AI 做完後，自己檢查這幾項：
+
+- 在 Zotero 的文獻清單上按右鍵，選單裡有 Better BibTeX。
+- Obsidian 左側看得到 `00_總覽` 到 `07_模板` 八個資料夾。
+- 重開 `claude` 後輸入 `/plugin`，已安裝清單裡有 `thesis-toolkit`。
+- 有裝工作流程設定的話，輸入 `/hooks`，檢查項目見 [claude-workflow-template 的 README](https://github.com/wayhong0928/claude-workflow-template#readme) 安裝一節。
+
+這段安裝只在 Windows 實機測過一部分，Mac 和從零安裝沒測過，細節見[論文筆記庫範本第七節](thesis-notes-template.md#七這些提示詞測過哪些)。裝好以後怎麼接著用，見[筆記庫怎麼接上 Zotero 和 Claude Code](ai-thesis-stages.md#筆記庫怎麼接上-zotero-和-claude-code)。
+
+---
+
+## 十一、下一步
+
+1. [論文各階段用什麼](ai-thesis-stages.md)：從找方向到口試，每一站在 Claude Code／Codex 這條路線用什麼。
 2. [實例：一個碩士生的 AI 研究流程](ai-case-study.md)：站主自己的 Claude Code 設定在[第五節](ai-case-study.md#五進階claude-code-設定)。
 3. [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)：工具本身的設定，包括權限、MCP、SKILL、plugin，整理在那個站。

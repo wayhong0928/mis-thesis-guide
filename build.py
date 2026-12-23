@@ -22,11 +22,11 @@ NAV = [
     ("研究的基礎", [
         ("getting-started", "從零開始：研究所的第一個月", "研究所與大學的差別、第一個月的五件事、兩年節奏感"),
         ("research-basics", "研究的本質、歷程與時程", "研究到底在做什麼、四大核心能力、兩年時間表"),
-        ("finding-reading", "怎麼找、怎麼讀、怎麼選題目", "檢索管道與關鍵字、三遍閱讀法、缺口的五種類型"),
+        ("finding-reading", "怎麼找、怎麼讀、怎麼選題目", "檢索管道與關鍵字、五個層次的讀法、缺口的五種類型"),
         ("venues", "期刊與研討會清單", "AIS Basket、各子領域 Q1 期刊、國際研討會、台灣本地期刊與研討會，可當選題目錄用"),
         ("is-research", "資訊管理研究的範疇與取向", "研究對象、行為科學與設計科學、方法取捨、研究策略"),
         ("problem-design", "研究問題、假說與研究架構", "從實務問題到可驗證的學術問題"),
-        ("literature", "文獻回顧與批判性思考", "十倍速文獻回顧、剝洋蔥式閱讀、批判角度的彙整"),
+        ("literature", "文獻回顧與批判性思考", "關鍵字迭代、文獻矩陣、文獻探討每一節怎麼寫"),
         ("theory-building", "理論的構成與評估", "構念與假說、Gregor 五型、可否證性、概化的四種形式"),
         ("theories", "常用理論家族與選用原則", "TAM 家族、SOR／SDT、組織理論與理論索引"),
     ]),
@@ -49,22 +49,12 @@ NAV = [
         ("post-defense", "口試後修訂、典藏與結案", "修訂回覆、版本控制、授權送存、離校與研究結案"),
     ]),
     ("AI 輔助研究", [
-        ("ai-thesis-stages", "論文各階段用什麼：整合入口", "從找文獻到口試，每個階段對到哪個 SKILL、提示詞、筆記庫範本與本站頁面，附取得新版的方式"),
-        ("ai-zotero-obsidian", "用 Claude Code＋Zotero＋Obsidian 管理文獻與文獻筆記", "筆記庫範本怎麼接上 Zotero 和 Claude Code，從裝工具、寫筆記、核對到收進構念卡的順序"),
-        ("ai-full-install", "整套安裝：一段 prompt 裝好論文工作環境", "貼給自己的 AI，裝好筆記庫範本、Zotero、Obsidian、thesis-toolkit，並接上 Claude Code 工作流程設定"),
-        ("ai-workflow-map", "論文 AI 工作流全圖", "地基加六站流程，對到網頁版與 Claude Code／Codex 兩條路線，每站標出回原文核對的地方"),
         ("ai-quickstart", "一小時上手：用網頁版 AI 建立你的論文助手", "建專案、填指示、做第一份文獻筆記，練習抓出 AI 的錯"),
-        ("ai-quickstart-agent", "一小時上手：用 Claude Code 或 Codex 建立你的論文助手", "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目"),
+        ("ai-quickstart-agent", "一小時上手：用 Claude Code 或 Codex 建立你的論文助手", "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目；最後附一段安裝筆記庫和 Zotero 的 prompt"),
+        ("ai-thesis-stages", "論文各階段用什麼：整合入口", "從找方向到口試，每一站在網頁版和 Claude Code／Codex 各用什麼，哪裡要回原文核對"),
         ("ai-workflow", "AI 輔助研究工作流", "三層架構、戰略聚焦單、各階段的能與不能"),
         ("ai-case-study", "實例：一個碩士生的 AI 研究流程", "六個階段的實際做法、提示詞範本與 AI 犯過的錯"),
-        ("ai-tools", "AI 工具生態與風險", "Auto Research、去 AI 味工具的定位與紅線"),
-        ("ethics", "學術倫理與 AI 揭露", "法規、期刊政策、揭露聲明範本"),
-    ]),
-    ("AI 工具與技術環境", [
-        ("claude-tools-overview", "Claude 工具家族：介面與功能總覽", "已搬到 ai-agent-notes 新站，本頁保留導引"),
-        ("ai-agents", "AI 代理工具懶人包", "已搬到 ai-agent-notes 新站，本頁保留導引"),
-        ("harness", "AI 代理的環境設計與驗證分級", "已搬到 ai-agent-notes 新站，本頁保留導引"),
-        ("skill-build", "把教材做成 SKILL：安裝版與手動版", "已搬到 ai-agent-notes 新站，本頁保留導引"),
+        ("ethics", "學術倫理與 AI 揭露", "法規、期刊政策、揭露聲明範本、降 AI 感工具的界線"),
     ]),
     ("工具箱", [
         ("tools-knowledge", "文獻管理與知識庫", "Zotero／EndNote、Obsidian／Notion、筆記欄位、備份策略"),
@@ -72,11 +62,25 @@ NAV = [
         ("tool-directory", "AI 學術研究工具指南", "依研究階段分類：檢索、引文網絡、閱讀、SLR、分析"),
         ("checklists", "檢查清單", "提案、文獻、方法、寫作、口試的自檢表"),
         ("prompts", "AI 提示詞範本", "文獻、批判、方法檢核、寫作潤飾"),
-        ("glossary", "名詞與用語對照", "統計術語、台灣／大陸用語、英中對照"),
+        ("glossary", "名詞與用語對照", "統計術語、常見縮寫、英中對照"),
         ("sources", "延伸閱讀與資源指南", "書籍導讀、經典論文、線上講座、開源專案與官方規範入口"),
         ("about", "關於本站", "內容來源、可靠性等級、不包含什麼、授權、回報錯誤與更新紀錄"),
     ]),
 ]
+
+# 併掉或搬走的頁面。舊檔名留一個轉址頁，舊連結和書籤才不會斷。
+# 值是新位置：同站寫「slug.html#錨點」，外站寫完整網址。
+AGENT_NOTES = "https://wayhong0928.github.io/ai-agent-notes/pages/"
+REDIRECTS = {
+    "ai-workflow-map": "ai-thesis-stages.html#每一步的細項",
+    "ai-zotero-obsidian": "ai-thesis-stages.html#筆記庫怎麼接上-zotero-和-claude-code",
+    "ai-full-install": "ai-quickstart-agent.html#十選用一段-prompt-裝好筆記庫和其他工具",
+    "ai-tools": "tool-directory.html#15-全自動研究工具放在哪一段",
+    "claude-tools-overview": AGENT_NOTES + "tools-compare.html",
+    "ai-agents": AGENT_NOTES + "agent-basics.html",
+    "harness": AGENT_NOTES + "harness.html",
+    "skill-build": AGENT_NOTES + "skill-build.html",
+}
 
 SLUG_TITLE = {}
 FLAT = []
@@ -181,7 +185,6 @@ SEC_DESC = {
     "研究方法": "從倫理與資料規劃，到證據綜整、量化基礎與各種研究設計。",
     "論文寫作": "從章節架構、用字紀律與口試，到修訂、典藏與結案。",
     "AI 輔助研究": "把 AI 放在流程中的正確位置，以及不能越過的界線。第一次用 AI 做研究，從「一小時上手」開始。",
-    "AI 工具與技術環境": "這一區已外移到 ai-agent-notes（已不再定期更新），這裡的 4 頁只保留導引連結。",
     "工具箱": "可以直接拿來用的清單、範本、速查表與延伸閱讀。",
 }
 
@@ -214,10 +217,10 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <h2 id="fam-pains-h">你卡在哪裡</h2>
 <div class="fam-pain-grid">
 <div class="fam-pain"><b>碩一下，老師說題目自己想</b><q>我的興趣能不能變成題目？這題站得住嗎？</q><p>先看第一個月該做的五件事和收斂方向的例子；完全沒頭緒的話，有一段可以直接貼給 AI。</p><p class="fam-go"><a href="pages/getting-started.html">從零開始</a><a href="pages/problem-design.html">研究問題與假說</a><a href="https://github.com/wayhong0928/mis-thesis-skills">thesis-toolkit</a></p></div>
-<div class="fam-pain"><b>讀了三十篇，文獻探討還是寫不出來</b><q>筆記要怎麼做才寫得出來？AI 摘要能直接用嗎？</q><p>先看一份填好的示範筆記和文獻矩陣，再看 AI 摘要為什麼不能直接放進正文。</p><p class="fam-go"><a href="pages/thesis-notes-template.html">論文筆記庫範本</a><a href="pages/ai-zotero-obsidian.html">接上 Zotero 與 Obsidian</a><a href="pages/ethics.html">學術倫理與 AI 揭露</a></p></div>
+<div class="fam-pain"><b>讀了三十篇，文獻探討還是寫不出來</b><q>筆記要怎麼做才寫得出來？AI 摘要能直接用嗎？</q><p>先看一份填好的示範筆記和文獻矩陣，再看 AI 摘要為什麼不能直接放進正文。</p><p class="fam-go"><a href="pages/thesis-notes-template.html">論文筆記庫範本</a><a href="pages/ai-thesis-stages.html#筆記庫怎麼接上-zotero-和-claude-code">接上 Zotero 與 Obsidian</a><a href="pages/ethics.html">學術倫理與 AI 揭露</a></p></div>
 <div class="fam-pain"><b>要發問卷，量表要改編</b><q>改了題目還算原量表嗎？預試和前測差在哪？</q><p>先看題項沿用與改編要交代什麼，以及預試和前測各自檢查什麼。</p><p class="fam-go"><a href="pages/method-survey.html">問卷調查法</a></p></div>
 <div class="fam-pain"><b>統計跑完看不懂，或老師說數字不對</b><q>這個值代表什麼？樣本數要怎麼定？</q><p>先看 PLS-SEM 的常用判準、事前規劃樣本數的做法，再從分析計畫和資料清理順序回頭查。</p><p class="fam-go"><a href="pages/method-survey.html">問卷調查法</a><a href="pages/quant-analysis-basics.html">量化分析基礎</a></p></div>
-<div class="fam-pain"><b>用 AI 寫了一段，老師說引用對不上</b><q>AI 能幫到哪裡？怎麼查出它寫錯的地方？要怎麼揭露？</q><p>先看每一站要回原文核對的位置、站主自己論文裡被抓到的錯，和揭露聲明範本。</p><p class="fam-go"><a href="pages/ai-workflow-map.html">AI 工作流全圖</a><a href="pages/ai-case-study.html">一個碩士生的實例</a><a href="pages/ethics.html">學術倫理與 AI 揭露</a><a href="https://github.com/wayhong0928/mis-thesis-skills">thesis-toolkit</a></p></div>
+<div class="fam-pain"><b>用 AI 寫了一段，老師說引用對不上</b><q>AI 能幫到哪裡？怎麼查出它寫錯的地方？要怎麼揭露？</q><p>先看每一站要回原文核對的位置、站主自己論文裡被抓到的錯，和揭露聲明範本。</p><p class="fam-go"><a href="pages/ai-thesis-stages.html">論文各階段用什麼</a><a href="pages/ai-case-study.html">一個碩士生的實例</a><a href="pages/ethics.html">學術倫理與 AI 揭露</a><a href="https://github.com/wayhong0928/mis-thesis-skills">thesis-toolkit</a></p></div>
 <div class="fam-pain"><b>下個月口試</b><q>會被問什麼？簡報怎麼做？</q><p>先看口試委員常問的十二個問題和簡報架構，再挑一份簡報範例來改。</p><p class="fam-go"><a href="pages/defense.html">計畫書、口試與簡報</a><a href="https://wayhong0928.github.io/md-to-slides/">md-to-slides</a></p></div>
 <div class="fam-pain"><b>口試完拿到一堆修改意見</b><q>怎麼改才不會越改越亂？</q><p>先把意見整理成修訂清單，每一項留回覆紀錄，頁面上有兩份表格的範例。</p><p class="fam-go"><a href="pages/post-defense.html">口試後修訂與結案</a></p></div>
 </div>
@@ -243,7 +246,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <section class="fam fam-install" aria-labelledby="fam-install-h">
 <h2 id="fam-install-h">怎麼開始</h2>
 <div class="fam-box">
-<p>本站不用安裝，直接讀。第一次用 AI 做研究，從<a href="pages/ai-quickstart.html">網頁版一小時上手</a>或 <a href="pages/ai-quickstart-agent.html">Claude Code、Codex 一小時上手</a>開始。想一次裝好筆記庫範本、Zotero、Obsidian 和 thesis-toolkit，把<a href="pages/ai-full-install.html">整套安裝</a>那段 prompt 貼給你的 AI。</p>
+<p>本站不用安裝，直接讀。第一次用 AI 做研究，從<a href="pages/ai-quickstart.html">網頁版一小時上手</a>或 <a href="pages/ai-quickstart-agent.html">Claude Code、Codex 一小時上手</a>開始。想一次裝好筆記庫範本、Zotero、Obsidian 和 thesis-toolkit，把<a href="pages/ai-quickstart-agent.html#十選用一段-prompt-裝好筆記庫和其他工具">終端機版第十節</a>那段 prompt 貼給你的 AI。</p>
 </div>
 </section>
 
@@ -295,7 +298,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 
 <footer class="foot">
 <p>本站為個人學習筆記彙整，非官方規範。實際要求一律以系所規定、指導教授意見與投稿單位作者須知為準。</p>
-<p><a href="pages/sources.html">延伸閱讀與資源指南</a>　·　<a href="pages/about.html">關於本站</a>　·　最後更新：2026-09</p>
+<p><a href="pages/sources.html">延伸閱讀與資源指南</a>　·　<a href="pages/about.html">關於本站</a></p>
 </footer>
 
 </main>
@@ -406,13 +409,39 @@ def build():
         json.dump(idx, f, ensure_ascii=False, indent=1)
 
 
+REDIRECT_TEMPLATE = """<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>這一頁已經搬家｜研究方法與論文寫作知識網絡</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="{url}">
+<meta http-equiv="refresh" content="0; url={url}">
+</head>
+<body>
+<p>這一頁已經併到新位置，沒有自動轉過去的話，請點<a href="{url}">這裡</a>。</p>
+</body>
+</html>
+"""
+
+
+def build_redirects():
+    """替併掉或搬走的頁面產生轉址頁。"""
+    for old, url in REDIRECTS.items():
+        if old in SLUG_TITLE:
+            raise SystemExit("轉址名稱和現有頁面重複：%s" % old)
+        with open(os.path.join(PAGES, old + ".html"), "w", encoding="utf-8") as f:
+            f.write(REDIRECT_TEMPLATE.format(url=html.escape(url, quote=True)))
+        print("  → %s.html 轉到 %s" % (old, url))
+
+
 READING_BODY = """
 <header class="hero">
 <h1>閱讀追蹤</h1>
-<p>本站的文章頁都列在下面，讀完一頁就勾起來，沒勾的就是還沒讀的。勾過的頁面之後如果改版，會出現在「讀後有更新」。「AI 工具與技術環境」那四頁已搬到 ai-agent-notes，這裡不列。</p>
+<p>本站的文章頁都列在下面，讀完一頁就勾起來，沒勾的就是還沒讀的。勾過的頁面之後如果改版，會出現在「讀後有更新」。</p>
 </header>
 
-<div id="reading" class="rd" data-site="mtg" data-skip="AI 工具與技術環境"></div>
+<div id="reading" class="rd" data-site="mtg"></div>
 
 <div class="notice">
 <b>紀錄存在哪裡</b>
@@ -440,6 +469,7 @@ def build_reading():
 
 if __name__ == "__main__":
     build()
+    build_redirects()
     build_index()
     build_reading()
     print("完成。")

@@ -2,9 +2,9 @@
 
 > 這頁介紹 [thesis-notes-template](https://github.com/wayhong0928/thesis-notes-template)：一個下載解壓縮、用 Obsidian 打開就能用的論文筆記庫。裡面有五種筆記的模板、文獻筆記的填寫規則、一張文獻矩陣表，和可以直接貼給 AI 的提示詞（一段幫你安裝工具，五段用在寫筆記的各個階段）。範本另有一頁[介紹頁](https://wayhong0928.github.io/thesis-notes-template/)。
 >
-> 想看範本怎麼和 Zotero、Claude Code 接在一起，見[用 Claude Code＋Zotero＋Obsidian 管理文獻與文獻筆記](ai-zotero-obsidian.md)。
+> 想看範本怎麼和 Zotero、Claude Code 接在一起，見[論文各階段用什麼](ai-thesis-stages.md#筆記庫怎麼接上-zotero-和-claude-code)第三節的「筆記庫怎麼接上 Zotero 和 Claude Code」。
 >
-> 範本的模板以[文獻管理與知識庫](tools-knowledge.md)第四節的五種筆記為底，再加上一份碩士論文實際做下來踩過的坑。repo 裡沒有任何 AI 工具的設定檔，提示詞只是文字，設計上不依賴特定 AI 工具；實際測過哪些，見第七節。
+> 五種筆記怎麼分工，見[文獻管理與知識庫](tools-knowledge.md)第四節；模板的欄位加上了一份碩士論文實際做下來踩過的坑。repo 裡沒有任何 AI 工具的設定檔，提示詞只是文字，設計上不依賴特定 AI 工具；實際測過哪些，見第七節。
 
 ---
 
@@ -76,6 +76,8 @@
 | 假說只有鄰近構念的證據，口試時被問到 | 推演卡有「證據型態」欄：直接實證、類比實證、純理論推導 |
 | citekey 亂掉，筆記改名後連結全斷 | README 的第一週清單：寫第一份筆記前先設好 Better BibTeX 的 citekey 公式，定了就不改 |
 | AI 寫的筆記，同一個對話自己看不出錯 | 提示詞分成「寫」和「核對」兩段，核對一定開新對話 |
+
+證據強度用詞表管的是筆記裡怎麼轉述別人的發現，所以橫斷面研究一律不寫「影響」，回頭引用時才看得出原研究的設計。你自己論文的假說和結果照[學術中文寫作紀律 1.1](style.md#11-核心原則)，商管慣例可以寫「影響」。
 
 寫第二章時照 repo `00_總覽/開始使用.md` 開頭的一句話原則：讀的時候面對論文卡，寫的時候面對構念卡。
 

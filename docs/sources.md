@@ -81,7 +81,59 @@
 | **Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903.** | 共同方法變異的標準引用。**在設計問卷之前讀**，讀完再設計；等分析完才讀就只能做補救性的統計檢定了 |
 | **Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84.** <https://dl.acm.org/doi/10.1145/1273445.1273458> | 兩頁的短文，提出被廣泛引用的**三遍閱讀法**。文獻回顧開始之前先讀它，可以省下大量重複閱讀的時間。整理見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md) |
 
-其餘本站引用到的理論與方法原始出處，整理在[關於本站](about.md)第一節。
+### 3.1 本站引用的理論與方法出處
+
+依姓氏字母排序。**有連結的表示已於 2026-09-04 逐筆查證**；沒有連結的多為專書或需付費取用的期刊，請用 DOI 或標題到學校圖書館的資料庫查詢。
+
+| 主題 | 出處 | 連結 |
+|---|---|---|
+| 計畫行為理論 | Ajzen, I. (1991). The theory of planned behavior. *Organizational Behavior and Human Decision Processes*, 50(2), 179–211. | <https://doi.org/10.1016/0749-5978(91)90020-T> |
+| 理論的評估判準 | Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. *Academy of Management Review*, 14(4), 496–515. | <https://journals.aom.org/doi/10.5465/AMR.1989.4308374> |
+| 資源基礎觀點 | Barney, J. (1991). Firm resources and sustained competitive advantage. *Journal of Management*, 17(1), 99–120. | — |
+| 資管學門的核心 | Benbasat, I., & Zmud, R. W. (2003). The identity crisis within the IS discipline. *MIS Quarterly*, 27(2), 183–194. | <https://aisel.aisnet.org/misq/vol27/iss2/3/> |
+| 複製／擴充／創造 | Berthon, P., Pitt, L., Ewing, M., & Carr, C. L. (2002). Potential research space in MIS. *Information Systems Research*, 13(4), 416–427. | <https://doi.org/10.1287/isre.13.4.416.71> |
+| 期望確認模式 | Bhattacherjee, A. (2001). Understanding information systems continuance. *MIS Quarterly*, 25(3), 351–370. | <https://aisel.aisnet.org/misq/vol25/iss3/2/> |
+| 社會交換理論 | Blau, P. M. (1964). *Exchange and Power in Social Life*. Wiley. | — |
+| Bagging | Breiman, L. (1996). Bagging predictors. *Machine Learning*, 24(2), 123–140. | — |
+| 廠商的本質 | Coase, R. H. (1937). The nature of the firm. *Economica*, 4(16), 386–405. | — |
+| 電腦自我效能 | Compeau, D. R., & Higgins, C. A. (1995). Computer self-efficacy. *MIS Quarterly*, 19(2), 189–211. | <https://misq.umn.edu/misq/article/19/2/189/1161/Computer-Self-Efficacy-Development-of-a-Measure> |
+| 媒體豐富性理論 | Daft, R. L., & Lengel, R. H. (1986). Organizational information requirements, media richness and structural design. *Management Science*, 32(5), 554–571. | <https://pubsonline.informs.org/doi/10.1287/mnsc.32.5.554> |
+| 科技接受模式 | Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. *MIS Quarterly*, 13(3), 319–340. | <https://aisel.aisnet.org/misq/vol13/iss3/6/> |
+| 資訊系統成功模式 | DeLone, W. H., & McLean, E. R. (1992). Information systems success: The quest for the dependent variable. *Information Systems Research*, 3(1), 60–95. | <https://pubsonline.informs.org/doi/10.1287/isre.3.1.60> |
+| 資訊系統成功模式（修訂） | DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of information systems success: A ten-year update. *Journal of MIS*, 19(4), 9–30. | — |
+| 調適性結構化理論 | DeSanctis, G., & Poole, M. S. (1994). Capturing the complexity in advanced technology use. *Organization Science*, 5(2), 121–147. | <https://pubsonline.informs.org/doi/10.1287/orsc.5.2.121> |
+| 理性行為理論 | Fishbein, M., & Ajzen, I. (1975). *Belief, Attitude, Intention, and Behavior*. Addison-Wesley. | — |
+| Boosting | Freund, Y., & Schapire, R. E. (1997). A decision-theoretic generalization of on-line learning and an application to boosting. *Journal of Computer and System Sciences*, 55(1), 119–139. | — |
+| 任務科技配適 | Goodhue, D. L., & Thompson, R. L. (1995). Task-technology fit and individual performance. *MIS Quarterly*, 19(2), 213–236. | <https://aisel.aisnet.org/misq/vol19/iss2/5/> |
+| 理論的五種類型 | Gregor, S. (2006). The nature of theory in information systems. *MIS Quarterly*, 30(3), 611–642. | <https://aisel.aisnet.org/misq/vol30/iss3/5/> |
+| PLS-SEM 報告準則 | Hair, J. F., Risher, J. J., Sarstedt, M., & Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. *European Business Review*, 31(1), 2–24. | — |
+| 設計科學研究七大規範 | Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly*, 28(1), 75–105. | <https://aisel.aisnet.org/misq/vol28/iss1/6/> |
+| 網路外部性 | Katz, M. L., & Shapiro, C. (1985). Network externalities, competition, and compatibility. *American Economic Review*, 75(3), 424–440. | — |
+| 概化的四種形式 | Lee, A. S., & Baskerville, R. L. (2003). Generalizing generalizability in information systems research. *Information Systems Research*, 14(3), 221–243. | <https://doi.org/10.1287/isre.14.3.221.16560> |
+| 質性研究的信實度 | Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic Inquiry*. Sage. | — |
+| 設計科學的產出與活動 | March, S. T., & Smith, G. F. (1995). Design and natural science research on information technology. *Decision Support Systems*, 15(4), 251–266. | — |
+| 三遍閱讀法 | Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84. | <https://dl.acm.org/doi/10.1145/1273445.1273458> |
+| 方法選擇的三難 | McGrath, J. E. (1981). Dilemmatics: The study of research choices and dilemmas. *American Behavioral Scientist*, 25(2), 179–210. | <https://journals.sagepub.com/doi/10.1177/000276428102500205> |
+| SOR 架構 | Mehrabian, A., & Russell, J. A. (1974). *An Approach to Environmental Psychology*. MIT Press. | — |
+| 創新知覺特徵量表 | Moore, G. C., & Benbasat, I. (1991). Development of an instrument to measure the perceptions of adopting an information technology innovation. *Information Systems Research*, 2(3), 192–222. | <https://pubsonline.informs.org/doi/10.1287/isre.2.3.192> |
+| 系統發展法的正當性 | Nunamaker, J. F., Chen, M., & Purdin, T. D. M. (1990). Systems development in information systems research. *Journal of MIS*, 7(3), 89–106. | — |
+| IT 人工物的五種觀點 | Orlikowski, W. J., & Iacono, C. S. (2001). Desperately seeking the “IT” in IT research. *Information Systems Research*, 12(2), 121–134. | <https://ideas.repec.org/a/inm/orisre/v12y2001i2p121-134.html> |
+| 資管研究方法的分布 | Palvia, P., et al. Research methodologies in MIS: An update. *Communications of the AIS*, 14(24). | <https://aisel.aisnet.org/cais/vol14/iss1/24/> |
+| 推敲可能性模式 | Petty, R. E., & Cacioppo, J. T. (1986). *Communication and Persuasion*. Springer. | — |
+| 資源依賴理論 | Pfeffer, J., & Salancik, G. R. (1978). *The External Control of Organizations*. Harper & Row. | — |
+| 共同方法變異 | Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903. | — |
+| 自我決定理論 | Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. *American Psychologist*, 55(1), 68–78. | — |
+| 實證研究的驗證準則 | Straub, D., Boudreau, M.-C., & Gefen, D. (2004). Validation guidelines for IS positivist research. *Communications of the AIS*, 13(24), 380–427. | <https://aisel.aisnet.org/cais/vol13/iss1/24/> |
+| UTAUT | Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. *MIS Quarterly*, 27(3), 425–478. | <https://aisel.aisnet.org/misq/vol27/iss3/5/> |
+| UTAUT2 | Venkatesh, V., Thong, J. Y. L., & Xu, X. (2012). Consumer acceptance and use of information technology. *MIS Quarterly*, 36(1), 157–178. | <https://aisel.aisnet.org/misq/vol36/iss1/13/> |
+| 文獻回顧的寫法 | Webster, J., & Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii. | <https://aisel.aisnet.org/misq/vol26/iss2/3/> |
+| 資源基礎觀點（源頭） | Wernerfelt, B. (1984). A resource-based view of the firm. *Strategic Management Journal*, 5(2), 171–180. | — |
+| 理論貢獻的四要素 | Whetten, D. A. (1989). What constitutes a theoretical contribution? *Academy of Management Review*, 14(4), 490–495. | <https://journals.aom.org/doi/10.5465/amr.1989.4308371> |
+| 交易成本經濟學 | Williamson, O. E. (1985). *The Economic Institutions of Capitalism*. Free Press. | — |
+
+!!! warning "引用前請自行查證"
+    這份清單是為了讓你知道概念的出處，方便自行追查原文。
+    **不要直接把這份清單複製到你的參考文獻裡。** 你必須自己取得原文、確認內容，並依系所規定的格式重新編排。
 
 ---
 
@@ -162,7 +214,7 @@
 | [pedrohcgs/claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) | 學術研究的 Claude Code 工作流框架。18 個審查代理人、60 個技能，涵蓋講稿製作、論文審查、資料分析與複製包組建；有品質門檻與對抗式問答迴圈 | MIT | 用 LaTeX/Beamer + R 的量化研究者。經濟、政治科學領域為主，但架構可移植 |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 學術研究的 Claude Code 技能套件：深度研究、論文撰寫、論文審查、十階段流程協調。使用者寫中文時預設用繁體中文回應，APA 7 中文引用有台灣慣例（筆畫排序、TSSCI 期刊）；寫作品質檢查只有英文詞表，沒找到台灣用語對照 | CC BY-NC 4.0（非商業） | 寫英文論文、做系統性回顧，或想多一路審稿意見的人 |
 | [ammosu/awesome-claude-skills-zh-TW](https://github.com/ammosu/awesome-claude-skills-zh-TW) | 繁體中文化的 Claude Skills 精選清單，收錄 60+ 個技能，分九大類 | Apache 2.0（個別技能授權可能不同，需分別確認） | 想知道「skill 可以做到什麼」的人，當目錄用 |
-| [wayhong0928/mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | 本站衍生的 Claude Code plugin marketplace，收錄研究方向收斂、研究問題稽核、學術寫作品質稽核三個 SKILL；建置與評測過程見新站的[把教材做成 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)（原本收錄在本站，已於 2026-09-17 遷移） | MIT | 想直接安裝本站判準、不想每次複製貼上提示詞的人 |
+| [wayhong0928/mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | 本站衍生的 Claude Code plugin marketplace，收錄研究方向收斂、研究問題稽核、學術寫作品質稽核、論文階段判斷四個 SKILL；建置與評測過程見[把教材做成 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) | MIT | 想直接安裝本站判準、不想每次複製貼上提示詞的人 |
 
 **academic-research-skills 的裝法與實測**（2026-10-24）
 
@@ -183,7 +235,7 @@
 
 ### 5.3 深度研究工具
 
-功能與風險的完整討論見[AI 工具生態與風險](ai-tools.md)，這裡只列入口：
+適合用在哪個階段，見[AI 學術研究工具指南 1.5 節](tool-directory.md#15-全自動研究工具放在哪一段)，這裡只列入口：
 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher)：全自動研究迴圈，產出帶引用的報告
 - [STORM / Co-STORM](https://github.com/stanford-oval/storm)：史丹佛的知識整合系統，Co-STORM 支援人機協作

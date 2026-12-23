@@ -1,6 +1,6 @@
 # AI 輔助研究工作流
 
-> AI 改變的是執行工具，不是研究的靈魂。這一頁講怎麼把 AI 放在流程裡的正確位置，以及每個階段它能做什麼、不該做什麼。各階段可以用哪些工具、SKILL 和提示詞，整理成一張圖放在[論文 AI 工作流全圖](ai-workflow-map.md)。
+> AI 改變的是執行工具，不是研究的靈魂。這一頁講怎麼把 AI 放在流程裡的正確位置，以及每個階段它能做什麼、不該做什麼。各階段可以用哪些工具、SKILL 和提示詞，整理成一張表放在[論文各階段用什麼](ai-thesis-stages.md)。
 
 ---
 
@@ -379,7 +379,7 @@ AI 生成的引用**必然要查**，沒有例外。工具會一本正經地引�
 
 ### 11.2 把重複的工作固定下來
 
-當你發現自己一直在貼同樣的指示，就該把它整理成可重用的提示詞範本或 skill。SKILL 機制本身怎麼運作見新站的[SKILL、Plugin、MCP 與 Subagent](https://wayhong0928.github.io/ai-agent-notes/pages/extensions.html)，實際把教材做成 SKILL 的步驟見[把教材做成可安裝的 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)（原[AI 代理工具懶人包](ai-agents.md)已於 2026-09-17 遷移至該站）。
+當你發現自己一直在貼同樣的指示，就該把它整理成可重用的提示詞範本或 skill。SKILL 機制本身怎麼運作見[SKILL、Plugin、MCP 與 Subagent](https://wayhong0928.github.io/ai-agent-notes/pages/extensions.html)，實際把教材做成 SKILL 的步驟見[把教材做成可安裝的 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html)。
 
 **一個實際的例子**：本站的[學術中文寫作紀律](style.md)整頁，本身就是一份可執行檢查清單的原料。
 
@@ -406,4 +406,4 @@ AI 生成的引用**必然要查**，沒有例外。工具會一本正經地引�
 
 ---
 
-**延伸**：[AI 代理的環境設計與驗證分級](harness.md)｜[AI 學術研究工具指南](tool-directory.md)｜[Claude 工具家族](claude-tools-overview.md)｜[AI 代理工具懶人包](ai-agents.md)｜[AI 工具生態與風險](ai-tools.md)｜[學術倫理與 AI 揭露](ethics.md)｜[AI 提示詞範本](prompts.md)
+**延伸**：[論文各階段用什麼](ai-thesis-stages.md)｜[AI 學術研究工具指南](tool-directory.md)｜[學術倫理與 AI 揭露](ethics.md)｜[AI 提示詞範本](prompts.md)

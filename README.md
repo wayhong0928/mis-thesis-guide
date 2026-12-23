@@ -17,22 +17,21 @@
 | 資源 | 適合誰 |
 |---|---|
 | [一小時上手](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart.html) | 只用 ChatGPT、Claude、Gemini 網頁版，想在一小時內建好論文助手（另有 [Claude Code、Codex 版](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-quickstart-agent.html)） |
-| [論文各階段用什麼](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-thesis-stages.html) | 想知道論文每個階段該用本站、thesis-toolkit、筆記庫範本裡的哪一個，從找文獻開始照著重現整套流程（附[整套安裝](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-full-install.html)與[Zotero＋Obsidian 文獻管理](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-zotero-obsidian.html)兩頁） |
+| [論文各階段用什麼](https://wayhong0928.github.io/mis-thesis-guide/pages/ai-thesis-stages.html) | 想知道論文每個階段該用本站、thesis-toolkit、筆記庫範本裡的哪一個，從找文獻開始照著重現整套流程，包括怎麼接上 Zotero 和 Obsidian |
 | [thesis-notes-template](https://github.com/wayhong0928/thesis-notes-template) | 想用 Obsidian 做文獻筆記，要現成的模板和填寫規則 |
 | [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) | 用 Claude Code 或 Codex，想讓 AI 照固定判準檢查題目與寫作 |
 | [claude-workflow-template](https://github.com/wayhong0928/claude-workflow-template) | 用 Claude Code 做論文或研究專案，想要現成的工作流程設定：接續進度、派工模板、獨立驗收 |
 
 ## 這是什麼
 
-一份個人學習筆記的彙整，涵蓋六個區塊：
+一份個人學習筆記的彙整，涵蓋五個區塊：
 
 | 區塊 | 內容 |
 |---|---|
 | 研究的基礎 | 從零開始的第一個月、研究的本質與時程、怎麼找／怎麼讀／怎麼選題目、期刊與研討會清單、資訊管理研究的範疇、研究問題與假說、文獻回顧與批判性思考、理論的構成與評估、常用理論家族 |
 | 研究方法 | 方法選擇地圖、研究倫理與資料管理、系統性／範疇回顧、量化分析規劃與資料處理、問卷調查法、實驗法、系統發展法／DSR、演算法與資料分析、次級資料／檔案研究、質性研究 |
 | 論文寫作 | 論文架構與各章要領、學術中文寫作紀律、計畫書與口試簡報、口試後修訂／典藏／結案 |
-| AI 輔助研究 | 工作流與三層架構、AI 工具生態與風險、學術倫理與 AI 揭露——放方法論判斷與紅線 |
-| AI 工具與技術環境 | AI 工具本身怎麼設定、怎麼選，放在 [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)，本站只留導引頁 |
+| AI 輔助研究 | 一小時上手（網頁版、Claude Code／Codex 版）、論文各階段用什麼、工作流與三層架構、實例、學術倫理與 AI 揭露 |
 | 工具箱 | 文獻管理與知識庫、AI 學術研究工具指南、檢查清單、AI 提示詞範本、名詞與用語對照、延伸閱讀與資源指南、關於本站 |
 
 ## 這不是什麼
