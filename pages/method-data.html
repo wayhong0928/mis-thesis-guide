@@ -76,13 +76,13 @@
 <hr />
 <h2 id="一先確定是哪一類問題">一、先確定是哪一類問題</h2>
 <p>問題類型決定能用哪些方法，也決定該看哪些評估指標。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>類型</th>
-<th>目標</th>
-<th>資料要求</th>
-<th>資管的例子</th>
+<th class="col-w">類型</th>
+<th class="col-w">目標</th>
+<th class="col-w">資料要求</th>
+<th class="col-w">資管的例子</th>
 </tr>
 </thead>
 <tbody>
@@ -117,16 +117,16 @@
 <td>排班、路線規劃、資源配置</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr />
 <h2 id="二怎麼選方法">二、怎麼選方法</h2>
 <p>假設你有八百則人工標過真假的評論，主管還想知道系統為什麼把某一則判成假的。資料不多，又要能解釋，就先用邏輯迴歸或決策樹，再看更複雜的模型表現好多少。差距很小的話，簡單的模型就夠用了。假評論通常只占少數，表現要看 F1 或 AUC，不要只看準確率，理由見 3.2 節。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>你的情況</th>
-<th>先考慮</th>
-<th>方法章要交代</th>
+<th class="col-w">你的情況</th>
+<th class="col-w">先考慮</th>
+<th class="col-w">方法章要交代</th>
 </tr>
 </thead>
 <tbody>
@@ -161,7 +161,7 @@
 <td>啟發式方法<strong>不保證找到全域最佳解</strong>，要說明跟什麼比、停在哪裡</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>基準線（baseline）是拿來對照的簡單做法。沒有它，讀者看不出你的方法好在哪裡。</p>
 <div class="admonition note">
 <p class="admonition-title">模型選擇和訓練設定分開寫</p>
@@ -184,11 +184,11 @@
 <p>預測未來的任務若隨機打散再切分，就會用到「未來的資訊」預測「過去」，造成資料洩漏（data leakage）。時間序列必須按時間順序切分。</p>
 </div>
 <h3 id="32-評估指標要配合問題類型">3.2 評估指標要配合問題類型</h3>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>問題類型</th>
-<th>常用指標</th>
+<th class="col-w">問題類型</th>
+<th class="col-w">常用指標</th>
 </tr>
 </thead>
 <tbody>
@@ -217,7 +217,7 @@
 <td>目標函數值、和已知最佳解或基準做法的差距、求解時間</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <div class="admonition warning">
 <p class="admonition-title">類別不平衡時，Accuracy 會嚴重誤導</p>
 <p>如果真實資料中假評論只佔 5%，一個「全部判為真」的模型就有 95% 的 Accuracy。
@@ -234,12 +234,12 @@
 <hr />
 <h2 id="四用大型語言模型做研究">四、用大型語言模型做研究</h2>
 <p>常見的有兩種用法。一種把模型當工具，例如請它替五千則評論標情緒；另一種把模型當研究對象，例如比較幾個模型回答客服問題的正確率。兩種都會遇到同一個麻煩：模型會改版，同一段提示詞也可能得到不同答案。Chen 等人（2024）比較同一個服務在 2023 年 3 月和 6 月的表現，GPT-4 判斷質數與合數的正確率從 84% 掉到 51%。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>要處理的事</th>
-<th>怎麼做</th>
-<th>出處</th>
+<th class="col-w">要處理的事</th>
+<th class="col-w">怎麼做</th>
+<th class="col-w">出處</th>
 </tr>
 </thead>
 <tbody>
@@ -269,7 +269,7 @@
 <td>Baltes 等人（2027）</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>人工核對這一步，Törnberg（2024）有幾個可以照做的建議：</p>
 <ul>
 <li><strong>先把提示詞定稿，再拿核對用的資料來驗。</strong> 用同一批資料修提示詞，報出來的準確度會偏高。</li>

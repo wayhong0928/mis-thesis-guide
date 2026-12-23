@@ -77,13 +77,13 @@
 <hr />
 <h2 id="一先分清楚三種東西">一、先分清楚三種東西</h2>
 <p>很多人的痛苦來自把三件事塞進同一個工具：</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>類型</th>
-<th>內容</th>
-<th>特性</th>
-<th>適合的工具</th>
+<th class="col-w">內容</th>
+<th class="col-w">特性</th>
+<th class="col-w">適合的工具</th>
 </tr>
 </thead>
 <tbody>
@@ -106,7 +106,7 @@
 <td>文書軟體＋雲端硬碟＋（程式的話）Git</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <div class="admonition tip">
 <p class="admonition-title">最小可行架構</p>
 <p><strong>一個文獻管理軟體 ＋ 一個筆記軟體 ＋ 一個雲端硬碟。</strong> 三個就夠了。工具愈多，同步與遷移的成本愈高。研究所兩年最不該花時間的地方，就是不斷更換工具。</p>
@@ -120,14 +120,14 @@
 <li><strong>全文搜尋</strong>：能搜尋 PDF 內文與自己的註記。</li>
 <li><strong>匯出與遷移</strong>：能匯出成 BibTeX／RIS，換工具時不會被綁死。</li>
 </ol>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>工具</th>
-<th>授權</th>
-<th>特點</th>
-<th>要注意的地方</th>
-<th>官方網站</th>
+<th class="col-w">授權</th>
+<th class="col-w">特點</th>
+<th class="col-w">要注意的地方</th>
+<th class="col-w">官方網站</th>
 </tr>
 </thead>
 <tbody>
@@ -167,7 +167,7 @@
 <td><a href="https://www.jabref.org/">https://www.jabref.org/</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <div class="admonition note">
 <p class="admonition-title">先去問圖書館</p>
 <p>幾乎每一所大學的圖書館都有文獻管理軟體的<strong>校園授權與教學講座</strong>，而且通常會教到「怎麼接你們系所的論文格式」。這是最快的起步方式，也是最少人利用的資源。<strong>在自己摸索之前，先花二十分鐘看看圖書館的資源頁。</strong></p>
@@ -197,12 +197,12 @@
 <p>用 Zotero 的「以識別碼新增項目」或「Find Available PDF」功能透過 DOI 自動找全文時，如果你是 VPN 連線，能抓到有訂閱權限的全文；如果是網頁代理登入，這個自動抓取功能只保證抓得到公開取用（open access）的全文，有訂閱權限但非公開的 PDF 抓不到——這時候還是要用 Zotero Connector 直接在已登入代理的期刊頁面上手動存，才抓得到全文。兩種校外連線方式都能用，差別只在「自動找全文」這個功能的涵蓋範圍。</p>
 </div>
 <h4 id="232-三個主要下載管道">2.3.2 三個主要下載管道</h4>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>管道</th>
-<th>適合找什麼</th>
-<th>要注意的地方</th>
+<th class="col-w">管道</th>
+<th class="col-w">適合找什麼</th>
+<th class="col-w">要注意的地方</th>
 </tr>
 </thead>
 <tbody>
@@ -222,7 +222,7 @@
 <td>從文獻的 DOI 連結直接進期刊頁面下載，排版與頁碼是最終定案，論文裡要標頁碼引用時以這份為準</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>三個管道下載下來的都存成 PDF，接下來的動作交給 Zotero Connector 處理。</p>
 <h4 id="233-用-zotero-connector-一鍵擷取分類存-pdf">2.3.3 用 Zotero Connector 一鍵擷取、分類、存 PDF</h4>
 <ol>
@@ -275,12 +275,12 @@
 </div>
 <h4 id="238-中文文獻作者姓名與語言欄">2.3.8 中文文獻：作者姓名與語言欄</h4>
 <p>Zotero 的作者欄有兩種模式：姓、名分兩欄，或整個名字放一欄。<a href="https://www.zotero.org/support/adding_items_to_zotero">官方說明</a>的建議是人名用兩欄、機構名用單欄，作者欄右側的按鈕可以切換。中文名照這個建議分兩欄，APA 7 印出來會是下表這樣。表中作者是虛構的，輸出是用 Zotero 採用的引用引擎 citeproc-js 加上官方 APA 7 樣式實跑的結果。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>作者欄</th>
-<th>正文引用</th>
-<th>參考文獻</th>
+<th class="col-w">作者欄</th>
+<th class="col-w">正文引用</th>
+<th class="col-w">參考文獻</th>
 </tr>
 </thead>
 <tbody>
@@ -295,7 +295,7 @@
 <td>王小明. (2022).</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>參考文獻兩種都對，差在正文引用。中文文獻的正文引用要寫全名（見<a href="style.html">學術中文寫作紀律</a>的 APA 7 中文化慣例），兩欄只會印出姓。選哪一種，看你怎麼插入引用：</p>
 <ul>
 <li><strong>用 Word 外掛插入引用</strong>：中文作者改成單欄，正文才會印全名。</li>
@@ -306,14 +306,14 @@
 <hr />
 <h2 id="三筆記與知識庫軟體">三、筆記與知識庫軟體</h2>
 <p>文獻管理軟體存的是「別人寫的東西」，筆記軟體存的是「你想的東西」。後者才是兩年後真正屬於你的資產。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>工具</th>
-<th>資料存在哪</th>
-<th>特點</th>
-<th>適合誰</th>
-<th>官方網站</th>
+<th class="col-w">資料存在哪</th>
+<th class="col-w">特點</th>
+<th class="col-w">適合誰</th>
+<th class="col-w">官方網站</th>
 </tr>
 </thead>
 <tbody>
@@ -353,7 +353,7 @@
 <td><a href="https://www.zettlr.com/">https://www.zettlr.com/</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <div class="admonition warning">
 <p class="admonition-title">選工具的唯一實用判準：資料能不能拿得出來</p>
 <p>研究所兩年、加上之後可能繼續讀博或工作，你的筆記要活十年以上。判準只有一個：<strong>這個工具倒了，我的東西還在不在？</strong>
@@ -375,13 +375,13 @@
 <hr />
 <h2 id="四五種筆記各對應論文的一個部位">四、五種筆記，各對應論文的一個部位</h2>
 <p>一套夠用的知識庫由五種筆記構成：</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>筆記類型</th>
-<th>一則對應什麼</th>
-<th>回答的問題</th>
-<th>寫論文時用在哪</th>
+<th class="col-w">筆記類型</th>
+<th class="col-w">一則對應什麼</th>
+<th class="col-w">回答的問題</th>
+<th class="col-w">寫論文時用在哪</th>
 </tr>
 </thead>
 <tbody>
@@ -416,7 +416,7 @@
 <td>假說推導</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>分開寫的好處是，寫論文時你在組裝已經寫好的東西，不用從零開始。</p>
 <p>五種筆記的模板、填寫規則、文獻矩陣和給 AI 的提示詞，都放在<a href="thesis-notes-template.html">論文筆記庫範本</a>，下載解壓縮就能用 Obsidian 打開。用 Notion 或其他 Markdown 工具的話，把裡面 <code>07_模板/</code> 的檔案內容貼過去就好。</p>
 <p>填的時候注意四件事：</p>
@@ -430,11 +430,11 @@
 <hr />
 <h2 id="五把兩邊接起來">五、把兩邊接起來</h2>
 <p>文獻庫與知識庫要能互相跳轉，否則你會在兩個系統之間重複輸入。常見的串接方式：</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>做法</th>
-<th>怎麼運作</th>
+<th class="col-w">做法</th>
+<th class="col-w">怎麼運作</th>
 </tr>
 </thead>
 <tbody>
@@ -455,7 +455,7 @@
 <td>在 PDF 上畫的重點與註記可以匯出成 Markdown，貼進文獻筆記的「可引用句」欄位。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <div class="admonition tip">
 <p class="admonition-title">不要一開始就追求全自動</p>
 <p>串接是有維護成本的。第一個月請先做到「<strong>每讀完一篇就留下一則筆記</strong>」這件事本身。自動化留到你確定自己的流程穩定之後再做。</p>

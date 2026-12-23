@@ -83,12 +83,12 @@
 </ul>
 <h2 id="二這套流程做什麼">二、這套流程做什麼</h2>
 <p>把論文分成五站，每站給你一頁說明和一個現成的工具，再標出 AI 給的東西要回哪份原文核對。找文獻、整理筆記、檢查邏輯和文字可以交給 AI，判斷和負責的人是你。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>資源</th>
-<th>做什麼用</th>
-<th>說明網址</th>
+<th class="col-w">資源</th>
+<th class="col-w">做什麼用</th>
+<th class="col-w">說明網址</th>
 </tr>
 </thead>
 <tbody>
@@ -123,7 +123,7 @@
 <td><a href="https://wayhong0928.github.io/ai-agent-notes/">https://wayhong0928.github.io/ai-agent-notes/</a></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <hr />
 <h2 id="三你卡在哪一站">三、你卡在哪一站</h2>
 <p>第一次用 AI 做研究的人，先做<a href="ai-quickstart.html">網頁版一小時上手</a>；願意開終端機的人，接著做<a href="ai-quickstart-agent.html">Claude Code／Codex 版</a>。已經在寫的人，從下面兩張表找到自己那一列。</p>
@@ -143,13 +143,13 @@
 <script src="../assets/family.js" defer></script>
 <!-- family:flow:end -->
 
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>卡住的時候</th>
-<th>先看</th>
-<th>用這個工具</th>
-<th>回原文核對</th>
+<th class="col-w">卡住的時候</th>
+<th class="col-w">先看</th>
+<th class="col-w">用這個工具</th>
+<th class="col-w">回原文核對</th>
 </tr>
 </thead>
 <tbody>
@@ -196,14 +196,14 @@
 <td>修訂時改寫過的句子，引用要再回原文對一次</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>不確定自己在哪一站，可以直接對 Claude Code 說「我論文卡住了，不知道下一步」，thesis-toolkit 的 <code>thesis-roadmap</code> 會判斷階段並指出下一步。只用網頁版的話，用<a href="ai-workflow.html#十卡關診斷你站在哪個階段">AI 輔助研究工作流第十節</a>的卡關診斷。</p>
 <h3 id="只裝其中一個">只裝其中一個</h3>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>工具</th>
-<th>怎麼裝</th>
+<th class="col-w">工具</th>
+<th class="col-w">怎麼裝</th>
 </tr>
 </thead>
 <tbody>
@@ -224,20 +224,20 @@
 <td>照它網站上的安裝步驟</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>想一次全部裝好，用<a href="ai-quickstart-agent.html#十選用一段-prompt-裝好筆記庫和其他工具">Claude Code／Codex 一小時上手第十節</a>那段 prompt。</p>
 <h3 id="每一步的細項">每一步的細項</h3>
 <p>表裡把用得到的東西分成兩欄。只用網頁版 AI 的人看「網頁版」那一欄，把提示詞貼進對話就能用；開終端機的人兩欄都能用，SKILL 會自己啟動，提示詞照樣可以貼。「回原文核對」那一欄兩種人都要做。</p>
 <p>「提示詞」指<a href="prompts.html">AI 提示詞範本</a>的節，「範本 6.x」指<a href="thesis-notes-template.html">論文筆記庫範本</a>第六節的小節，除了 6.0 安裝只有 CLI 版，其餘都有網頁版和 CLI 版兩種寫法。</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
 <th>#</th>
-<th>階段</th>
-<th>網頁版</th>
-<th>Claude Code／Codex</th>
-<th>本站頁面</th>
-<th>回原文核對</th>
+<th class="col-w">階段</th>
+<th class="col-w">網頁版</th>
+<th class="col-w">Claude Code／Codex</th>
+<th class="col-w">本站頁面</th>
+<th class="col-w">回原文核對</th>
 </tr>
 </thead>
 <tbody>
@@ -330,17 +330,17 @@
 <td>做的人不驗自己的活</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h3 id="來回跑的時候先存一份凍結點">來回跑的時候，先存一份凍結點</h3>
 <p>第 2 到第 5 列實際上會來回跑好幾輪，讀到新文獻就回頭改研究問題，問題改了再補文獻。來回跑的時候，常會看過文獻裡哪些關係比較常顯著，就回頭換構念、改假說。所以研究問題、構念與假說定案時，先存一份帶日期的版本當凍結點。</p>
 <p>資料收回來之前再改，就記成一筆偏離，寫下改了什麼、為什麼改，並在方法章交代，寫法可參考<a href="systematic-review.html#八報告更新與可重現紀錄">系統性回顧第八節</a>的「研究計畫書偏離項目及原因」。資料收回來之後就不再改原假說，看了統計結果才想到的新解釋，依<a href="problem-design.html#41-假說未獲支持怎麼辦">假說未獲支持怎麼辦</a>標成探索性或事後分析。沒有凍結點，讀者分不出這次修改是出於理論，還是在挑會顯著的組合。</p>
 <h3 id="筆記庫怎麼接上-zotero-和-claude-code">筆記庫怎麼接上 Zotero 和 Claude Code</h3>
 <p>第 4、5 列用的筆記庫範本，由三個工具分工：</p>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>工具</th>
-<th>管什麼</th>
+<th class="col-w">工具</th>
+<th class="col-w">管什麼</th>
 </tr>
 </thead>
 <tbody>
@@ -357,7 +357,7 @@
 <td>用 citekey 向 Better BibTeX 查出 PDF 在哪裡，讀完全文，照填寫規則寫進 <code>03_文獻筆記/</code></td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>三邊靠 citekey 對上，所以 citekey 公式要在寫第一份筆記之前設好，定了就不改。照下面的順序做：</p>
 <ol>
 <li>裝工具、下載範本：用<a href="thesis-notes-template.html#60-安裝與匯入只有-cli-版">範本 6.0</a> 那段安裝 prompt。</li>
@@ -391,11 +391,11 @@
 <p>第三節每一列的「回原文核對」，意思是 AI 給的東西要回 PDF 或原始資料對過才算數。統計判準與格式慣例依領域和系所而不同，以系所規定和指導教授意見為準。學術倫理與 AI 揭露怎麼寫，見<a href="ethics.html">學術倫理與 AI 揭露</a>。</p>
 <hr />
 <h2 id="六怎麼取得新版">六、怎麼取得新版</h2>
-<table>
+<div class="tablewrap"><table>
 <thead>
 <tr>
-<th>資源</th>
-<th>更新方式</th>
+<th class="col-w">資源</th>
+<th class="col-w">更新方式</th>
 </tr>
 </thead>
 <tbody>
@@ -416,7 +416,7 @@
 <td>照它 README 寫的更新方式</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>換 <code>07_模板/</code> 之前，如果你自己改過模板，先把改過的檔案另存一份再換，換完再把想留的改動補回去。舊筆記不用重寫，缺的欄位照新模板補上就好。</p>
 </article>
 <nav class="pager"><a class="prev" href="ai-quickstart-agent.html">← 一小時上手：用 Claude Code 或 Codex 建立你的論文助手</a><a class="next" href="ai-workflow.html">AI 輔助研究工作流 →</a></nav>
