@@ -157,7 +157,7 @@
 |---|---|
 | 本站 | 沒有訂閱機制，各頁改了什麼寫在[關於本站](about.md)的更新紀錄，需要時回來看 |
 | thesis-toolkit | 在終端機跑 `claude plugin marketplace update mis-thesis-skills` 和 `claude plugin update thesis-toolkit@mis-thesis-skills`；或在 Claude Code 輸入 `/plugin`，到 Marketplaces 分頁選 `mis-thesis-skills`，開啟 Enable auto-update。更新後開新 session，或在正在用的 session 輸入 `/reload-plugins`。Codex 是把 SKILL 資料夾複製到 `.agents/skills/` 或建 symlink，複製的要下載新版再複製一次，symlink 的更新它指向的那份就好。各版改了什麼見該 repo 的 [CHANGELOG](https://github.com/wayhong0928/mis-thesis-skills/blob/main/plugins/thesis-toolkit/CHANGELOG.md) |
-| thesis-notes-template | 只換 `07_模板/`、`_tools/`、`00_總覽/文獻筆記填寫規則.md`、`00_總覽/prompt.md`。`00_總覽/術語表.md` 和 `00_總覽/研究設計速查.md` 是你填過的，不要覆蓋；`01_理論` 到 `06_方法` 放的是你的筆記，也不要動。不要把整包新版蓋過去 |
+| thesis-notes-template | 只換 README「[怎麼更新](https://github.com/wayhong0928/thesis-notes-template#怎麼更新)」列的六項。`00_總覽/術語表.md` 和 `00_總覽/研究設計速查.md` 是你填過的，不要覆蓋；`01_理論` 到 `06_方法` 裡其他的檔案是你的筆記，也不要動。不要把整包新版蓋過去 |
 | claude-workflow-template | 照它 README 寫的更新方式 |
 
 換 `07_模板/` 之前，如果你自己改過模板，先把改過的檔案另存一份再換，換完再把想留的改動補回去。舊筆記不用重寫，缺的欄位照新模板補上就好。
