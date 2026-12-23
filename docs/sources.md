@@ -239,7 +239,9 @@
 
 - [gpt-researcher](https://github.com/assafelovic/gpt-researcher)：全自動研究迴圈，產出帶引用的報告
 - [STORM / Co-STORM](https://github.com/stanford-oval/storm)：史丹佛的知識整合系統，Co-STORM 支援人機協作
-- [PaperQA2](https://github.com/Future-House/paper-qa)：對一批科學 PDF 提問，回答會附上原文段落，主要為生醫與自然科學設計
+- [PaperQA2](https://github.com/Future-House/paper-qa)：對一批科學 PDF 提問，回答會附上引用出處，仍要自己回 PDF 核對，主要為生醫與自然科學設計
+- [local-deep-research](https://github.com/LearningCircuit/local-deep-research)：可以接在自己電腦上跑的語言模型
+- [DeerFlow](https://github.com/bytedance/deer-flow)：代理框架，能邊查資料邊跑程式，要自行架設
 
 ---
 
