@@ -48,26 +48,26 @@
 <div class="navsec"><h2>AI 輔助研究</h2><ul>
 <li><a href="../pages/ai-quickstart.html" data-title="一小時上手：用網頁版 AI 建立你的論文助手" data-slug="ai-quickstart" data-updated="1798011185">一小時上手：用網頁版 AI 建立你的論文助手</a></li>
 <li><a href="../pages/ai-quickstart-agent.html" data-title="一小時上手：用 Claude Code 或 Codex 建立你的論文助手" data-slug="ai-quickstart-agent" data-updated="1798011185">一小時上手：用 Claude Code 或 Codex 建立你的論文助手</a></li>
-<li><a href="../pages/ai-thesis-stages.html" data-title="論文各階段用什麼：整合入口" data-slug="ai-thesis-stages" data-updated="1798029743">論文各階段用什麼：整合入口</a></li>
-<li class="active"><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798028384">AI 輔助研究工作流</a></li>
+<li><a href="../pages/ai-thesis-stages.html" data-title="論文各階段用什麼：整合入口" data-slug="ai-thesis-stages" data-updated="1798030277">論文各階段用什麼：整合入口</a></li>
+<li class="active"><a href="../pages/ai-workflow.html" data-title="AI 輔助研究工作流" data-slug="ai-workflow" data-updated="1798030402">AI 輔助研究工作流</a></li>
 <li><a href="../pages/ai-case-study.html" data-title="實例：一個碩士生的 AI 研究流程" data-slug="ai-case-study" data-updated="1793444191">實例：一個碩士生的 AI 研究流程</a></li>
 <li><a href="../pages/ethics.html" data-title="學術倫理與 AI 揭露" data-slug="ethics" data-updated="1798015444">學術倫理與 AI 揭露</a></li>
 </ul></div>
 <div class="navsec"><h2>工具箱</h2><ul>
 <li><a href="../pages/tools-knowledge.html" data-title="文獻管理與知識庫" data-slug="tools-knowledge" data-updated="1798015444">文獻管理與知識庫</a></li>
-<li><a href="../pages/thesis-notes-template.html" data-title="論文筆記庫範本" data-slug="thesis-notes-template" data-updated="1798029624">論文筆記庫範本</a></li>
+<li><a href="../pages/thesis-notes-template.html" data-title="論文筆記庫範本" data-slug="thesis-notes-template" data-updated="1798030530">論文筆記庫範本</a></li>
 <li><a href="../pages/tool-directory.html" data-title="AI 學術研究工具指南" data-slug="tool-directory" data-updated="1798015798">AI 學術研究工具指南</a></li>
 <li><a href="../pages/checklists.html" data-title="檢查清單" data-slug="checklists" data-updated="1798015798">檢查清單</a></li>
-<li><a href="../pages/prompts.html" data-title="AI 提示詞範本" data-slug="prompts" data-updated="1798015798">AI 提示詞範本</a></li>
+<li><a href="../pages/prompts.html" data-title="AI 提示詞範本" data-slug="prompts" data-updated="1798030402">AI 提示詞範本</a></li>
 <li><a href="../pages/glossary.html" data-title="名詞與用語對照" data-slug="glossary" data-updated="1798012057">名詞與用語對照</a></li>
 <li><a href="../pages/sources.html" data-title="延伸閱讀與資源指南" data-slug="sources" data-updated="1798028384">延伸閱讀與資源指南</a></li>
-<li><a href="../pages/about.html" data-title="關於本站" data-slug="about" data-updated="1798029743">關於本站</a></li>
+<li><a href="../pages/about.html" data-title="關於本站" data-slug="about" data-updated="1798030191">關於本站</a></li>
 </ul></div>
 </nav>
 <div class="wrap">
 <main id="main">
 <p class="crumb"><a href="../index.html">首頁</a> ／ AI 輔助研究</p>
-<article class="doc" data-updated="1798028384">
+<article class="doc" data-updated="1798030402">
 <h1>AI 輔助研究工作流</h1>
 <p class='lede'>三層架構、戰略聚焦單、各階段的能與不能</p>
 <blockquote>
@@ -194,7 +194,7 @@
 <p>這與研究本身的邏輯完全一致。<a href="problem-design.html">研究問題不能問「是否影響」</a>，而要問「效果為何」。對 AI 提問也是同一件事：<strong>問「哪個比較好」得到的是意見，問「在什麼指標上差多少」才得到證據。</strong></p>
 <hr />
 <h2 id="四提問的三個組成情境產出邊界">四、提問的三個組成：情境、產出、邊界</h2>
-<p>一次認真的檢索或分析請求，應該包含三段。缺任何一段，得到的東西都會不能用。</p>
+<p>請 AI 檢索文獻，或產出表格、清單這類固定形式的東西，提問要寫齊三段，它才知道要交什麼。</p>
 <h3 id="41-情境context">4.1 情境（Context）</h3>
 <p>讓工具知道你站在哪裡。應寫入：</p>
 <ul>
@@ -395,7 +395,7 @@ AI 摘要傾向保留結論而丟掉條件。原文寫「在 A 條件下、以 B
 </tr>
 </tbody>
 </table>
-<p>診斷的五個動作：從文本抽取命題 → 分析命題間的推理關係 → 描述整體論證結構 → 標出斷點 → 提出具體修正建議。</p>
+<p>貼給 AI 用的句子在 <a href="prompts.html#41-邏輯斷鏈檢查研究教練角色">AI 提示詞範本</a> 的 4.1 節，這張表用來核對它指出的問題屬於哪一種。</p>
 <p><strong>要求它只診斷、不要改寫。</strong> 讓它改，你會失去對論證的掌握；讓它指出問題，你自己改，才會真的變成你的東西。</p>
 <h3 id="92-理論整合找出連結機制">9.2 理論整合：找出連結機制</h3>
 <p><strong>症狀</strong>：素材很多但邏輯串不起來。兩個概念各有大量文獻，卻寫不出「為什麼」有關聯，讀起來像兩個不相干的主題硬湊在一起。</p>
