@@ -48,7 +48,7 @@
 
 | 卡住的時候 | 先看 | 用這個工具 | 回原文核對 |
 |---|---|---|---|
-| 碩一下，老師說題目自己想 | [從零開始](getting-started.md)第二節、第九節；[研究問題、假說與研究架構](problem-design.md) | thesis-toolkit 的 `research-direction-finding`、`research-question-audit` | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
+| 碩一下，老師說題目自己想 | [從零開始](getting-started.md)第二節、第八節；[研究問題、假說與研究架構](problem-design.md) | thesis-toolkit 的 `research-direction-finding`、`research-question-audit` | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
 | 讀了三十篇，文獻探討還是寫不出來 | [論文筆記庫範本](thesis-notes-template.md)、[接上 Zotero 和 Claude Code](#筆記庫怎麼接上-zotero-和-claude-code)、[學術倫理與 AI 揭露](ethics.md) | 論文筆記庫範本 | 數字、頁碼、構念名稱回 PDF 逐項打勾 |
 | 要發問卷，量表要改編 | [問卷調查法](method-survey.md) 2.1、4.2 | 論文筆記庫範本的 `07_模板/02_變數.md`，第 3 節記量表來源與題項 | 操作型定義和量表題項回原始論文核對，不用 AI 轉述的版本 |
 | 統計跑完看不懂，或老師說數字不對 | [問卷調查法](method-survey.md) 3.3、6.3；[量化分析規劃與資料處理基礎](quant-analysis-basics.md) | 無 | AI 對結果的解讀，回你自己的輸出表逐項對 |

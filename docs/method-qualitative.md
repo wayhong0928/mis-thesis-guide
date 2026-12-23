@@ -265,20 +265,6 @@
 
 ---
 
-## 八、本頁重點回顧
-
-- 質性適合探索機制與意義；當認識有限、現象複雜時最有價值。
-- 八種取徑依「你關心的到底是什麼」分流，不是互斥選單；混用不同取徑的邏輯（例如深度訪談卻套用紮根理論編碼）是口試常見的破綻。
-- 抽樣須配合研究取徑；理論抽樣與理論飽和主要適用於紮根理論。
-- 編碼要迭代，並留下分類與修正的判斷依據。
-- 信實度四判準：可信性、可轉移性、可靠性、可確認性。
-- 三角驗證是黃金標準；AI 不能取代第二位真人研究者。
-- 質性的論證是網狀的，下筆前必須先取捨與排序。
-- 引文是證據不是裝飾；反例的處理最能展現嚴謹度。
-- 最有價值的質性發現，往往是**把單一標籤拆解成多元機制**。
-
----
-
 **參考**：Lincoln & Guba (1985), *Naturalistic Inquiry*；Kember, McKay, Sinclair & Wong (2008), *Assessment & Evaluation in Higher Education* 33(4), 369–379；Kvale & Brinkmann (2009), *InterViews*；Patton (2002), *Qualitative Research & Evaluation Methods*；Moustakas (1994), *Phenomenological Research Methods*；van Manen (1990), *Researching Lived Experience*；Clandinin & Connelly (2000), *Narrative Inquiry*；Riessman (2008), *Narrative Methods for the Human Sciences*；Yin (2018), *Case Study Research and Applications*；Eisenhardt (1989), "Building Theories from Case Study Research"；Strauss & Corbin (1998), *Basics of Qualitative Research*；Charmaz (2014), *Constructing Grounded Theory*；Hammersley & Atkinson (2007), *Ethnography: Principles in Practice*；Van Maanen (2011), *Tales of the Field*；Krippendorff (2018), *Content Analysis*；Bowen (2009), "Document Analysis as a Qualitative Research Method"。
 
 **延伸**：[方法論選擇地圖](methodology.md)｜[論文架構與各章寫作要領](writing.md)｜[AI 輔助研究工作流](ai-workflow.md)
