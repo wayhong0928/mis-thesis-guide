@@ -92,13 +92,13 @@
  {
   "slug": "method-dsr",
   "title": "系統發展法與設計科學研究",
-  "desc": "Nunamaker、March &amp; Smith、Hevner 七大規範",
+  "desc": "四種產出、Hevner 七大規範、Peffers 六個步驟、評估設計",
   "section": "研究方法"
  },
  {
   "slug": "method-data",
   "title": "演算法、最佳化與資料分析",
-  "desc": "建模、訓練、評估指標與實驗驗證",
+  "desc": "選方法、資料切分、評估指標，以及用大型語言模型做研究要注意的事",
   "section": "研究方法"
  },
  {
