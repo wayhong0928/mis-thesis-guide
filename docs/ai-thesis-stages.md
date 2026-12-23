@@ -78,7 +78,7 @@
 | # | 階段 | 網頁版 | Claude Code／Codex | 本站頁面 | 回原文核對 |
 |---|---|---|---|---|---|
 | 0 | 打地基，做一次就好 | [網頁版一小時上手](ai-quickstart.md)：開專案、貼專案指示、上傳三篇核心文獻 | [Claude Code／Codex 一小時上手](ai-quickstart-agent.md)：寫 `CLAUDE.md` 或 `AGENTS.md`、裝 thesis-toolkit | [學術倫理與 AI 揭露](ethics.md) | 指示裡的紅線就是後面每一站的標準：只依上傳的文獻回答、數字附出處、橫斷面資料不寫因果、不捏造引用 |
-| 1 | 找方向 | 提示詞 [9.1](prompts.md#skill-lite-direction)、[1.1](prompts.md#11-環境掃描) | `research-direction-finding` | [從零開始](getting-started.md)第九節 | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
+| 1 | 找方向 | 提示詞 [9.1](prompts.md#skill-lite-direction)、[1.1](prompts.md#11-環境掃描) | `research-direction-finding` | [從零開始](getting-started.md)第八節 | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
 | 2 | 稽核題目 | 提示詞 [9.2](prompts.md#skill-lite-audit)、[4.1](prompts.md#41-邏輯斷鏈檢查研究教練角色)、[4.3](prompts.md#43-理論縫合診斷)、[1.3](prompts.md#13-研究點子的價值與可行性審查)；[一小時上手 6.2、6.3](ai-quickstart.md#62-請-ai-對你的研究問題提出反駁) | `research-question-audit`；範本的 `00_總覽/研究設計速查.md` | [研究問題、假說與研究架構](problem-design.md) | 缺口寫成「在這幾篇裡沒看到」，再到資料庫搜一次 |
 | 3 | 找文獻 | 提示詞 [2.1](prompts.md#21-把模糊方向收斂成納入排除準則)、[2.2](prompts.md#22-檢索式產生與搜尋結果接力)、[3.1](prompts.md#31-文獻事實查核三步查核的第二步)；Consensus、Elicit 網頁版 | Consensus、Elicit 的 MCP，加入指令見[Claude Code／Codex 一小時上手第七節](ai-quickstart-agent.md#七選用接上-consensuselicit) | [怎麼找、怎麼讀、怎麼選題目](finding-reading.md)、[AI 學術研究工具指南](tool-directory.md) | 每篇先確認文獻存在，再下載原文；搜尋工具給的摘要不能當原文引用 |
 | 4 | 讀文獻與寫筆記 | 提示詞 [3.2](prompts.md#32-文獻矩陣)、[3.4](prompts.md#34-單篇論文導讀先自己讀再讓-ai-考你)；[一小時上手第五節](ai-quickstart.md#五文獻筆記模板)的筆記模板；範本 6.2、6.3 | 範本 6.2、6.3，加上三種文獻筆記模板、`文獻筆記填寫規則.md`、`文獻矩陣.base` | [文獻回顧與批判性思考](literature.md)、[文獻管理與知識庫](tools-knowledge.md)、[論文筆記庫範本](thesis-notes-template.md) | 數字、頁碼、構念名稱回 PDF 逐項打勾；範本 6.3 的核對要開新對話 |

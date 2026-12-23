@@ -1,6 +1,6 @@
 # 延伸閱讀與資源指南
 
-> 依研究階段挑選的書籍、論文、講座與官方規範入口，附上每一項解決什麼問題、什麼時候讀最有用。
+> 依研究階段挑選的書籍、論文、講座與官方規範入口，附上每一項解決什麼問題、什麼時候讀最有用。各領域的核心文獻與正式規範仍要另外讀。
 
 ---
 
@@ -78,13 +78,12 @@
 |---|---|---|
 | 計畫行為理論 | Ajzen, I. (1991). The theory of planned behavior. *Organizational Behavior and Human Decision Processes*, 50(2), 179–211. | <https://doi.org/10.1016/0749-5978(91)90020-T> |
 | 理論的評估判準 | Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. *Academy of Management Review*, 14(4), 496–515. | <https://journals.aom.org/doi/10.5465/AMR.1989.4308374> |
-| 用大型語言模型做實證研究的準則 | Baltes, S., Angermeir, F., Arora, C., et al. (2026). Guidelines for empirical studies in software engineering involving large language models. *Empirical Software Engineering*, 32(2), 64. | <https://doi.org/10.1007/s10664-026-10922-3> |
+| 用大型語言模型做實證研究的準則 | Baltes, S., Angermeir, F., Arora, C., et al. (2027). Guidelines for empirical studies in software engineering involving large language models. *Empirical Software Engineering*, 32(2), 64. | <https://doi.org/10.1007/s10664-026-10922-3> |
 | 資源基礎觀點 | Barney, J. (1991). Firm resources and sustained competitive advantage. *Journal of Management*, 17(1), 99–120. | — |
 | 資管學門的核心 | Benbasat, I., & Zmud, R. W. (2003). The identity crisis within the IS discipline. *MIS Quarterly*, 27(2), 183–194. | <https://aisel.aisnet.org/misq/vol27/iss2/3/> |
 | 複製／擴充／創造 | Berthon, P., Pitt, L., Ewing, M., & Carr, C. L. (2002). Potential research space in MIS. *Information Systems Research*, 13(4), 416–427. | <https://doi.org/10.1287/isre.13.4.416.71> |
 | 期望確認模式 | Bhattacherjee, A. (2001). Understanding information systems continuance. *MIS Quarterly*, 25(3), 351–370. | <https://aisel.aisnet.org/misq/vol25/iss3/2/> |
 | 社會交換理論 | Blau, P. M. (1964). *Exchange and Power in Social Life*. Wiley. | — |
-| Bagging | Breiman, L. (1996). Bagging predictors. *Machine Learning*, 24(2), 123–140. | — |
 | 語言模型服務會隨時間改變 | Chen, L., Zaharia, M., & Zou, J. (2024). How is ChatGPT’s behavior changing over time? *Harvard Data Science Review*, 6(2). | <https://doi.org/10.1162/99608f92.5317da47> |
 | 廠商的本質 | Coase, R. H. (1937). The nature of the firm. *Economica*, 4(16), 386–405. | — |
 | 電腦自我效能 | Compeau, D. R., & Higgins, C. A. (1995). Computer self-efficacy. *MIS Quarterly*, 19(2), 189–211. | <https://misq.umn.edu/misq/article/19/2/189/1161/Computer-Self-Efficacy-Development-of-a-Measure> |
@@ -94,7 +93,6 @@
 | 資訊系統成功模式（修訂） | DeLone, W. H., & McLean, E. R. (2003). The DeLone and McLean model of information systems success: A ten-year update. *Journal of MIS*, 19(4), 9–30. | — |
 | 調適性結構化理論 | DeSanctis, G., & Poole, M. S. (1994). Capturing the complexity in advanced technology use. *Organization Science*, 5(2), 121–147. | <https://pubsonline.informs.org/doi/10.1287/orsc.5.2.121> |
 | 理性行為理論 | Fishbein, M., & Ajzen, I. (1975). *Belief, Attitude, Intention, and Behavior*. Addison-Wesley. | — |
-| Boosting | Freund, Y., & Schapire, R. E. (1997). A decision-theoretic generalization of on-line learning and an application to boosting. *Journal of Computer and System Sciences*, 55(1), 119–139. | — |
 | 任務科技配適 | Goodhue, D. L., & Thompson, R. L. (1995). Task-technology fit and individual performance. *MIS Quarterly*, 19(2), 213–236. | <https://aisel.aisnet.org/misq/vol19/iss2/5/> |
 | 理論的五種類型 | Gregor, S. (2006). The nature of theory in information systems. *MIS Quarterly*, 30(3), 611–642. | <https://aisel.aisnet.org/misq/vol30/iss3/5/> |
 | PLS-SEM 報告準則 | Hair, J. F., Risher, J. J., Sarstedt, M., & Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. *European Business Review*, 31(1), 2–24. | — |
@@ -210,8 +208,8 @@
 
 **academic-research-skills 的裝法與實測**（2026-10-24）
 
-- 建議裝在論文專案層級：`claude plugin install academic-research-skills@academic-research-skills --scope project`。它每次開啟對話都會先佔用約 3,083 個 token，裝在全域等於每個專案都多付這筆。
-- 拿它和 mis-thesis-skills 審同一份中文量化計畫書，兩邊抓到的研究設計問題大半重疊。它多抓反向因果、最接近研究的反證、樣本倫理；mis-thesis-skills 多抓用語、標點、構句，以及構念定義和量表題目對不對得上。
+- 建議裝在論文專案層級：`claude plugin install academic-research-skills@academic-research-skills --scope project`。它每次開啟對話都會先佔用約 3,083 個 token，裝在全域等於每個專案都多付這筆。它也會掛上 hook（開啟對話和呼叫工具時自動執行的腳本），安裝前先看腳本內容。
+- 拿它和 mis-thesis-skills 審同一份中文量化計畫書，兩邊抓到的研究設計問題大半重疊。它多抓反向因果、樣本倫理這類領域層的質疑；mis-thesis-skills 多抓用語、標點、構句，以及構念定義和量表題目對不對得上。
 
 !!! warning "用別人的 skill 之前"
     這類套件會**代替你做部分判斷**。它內建的論文結構、審查標準、寫作風格，未必符合你系所的規範。
