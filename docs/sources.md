@@ -1,24 +1,12 @@
 # 延伸閱讀與資源指南
 
-> 這是一條依研究階段安排的**選讀路徑**，並交代本站的內容來源；它不是研究方法或學術寫作的完整典範，也不能取代各領域的核心文獻與正式規範。
+> 依研究階段挑選的書籍、論文、講座與官方規範入口，附上每一項解決什麼問題、什麼時候讀最有用。
 
 ---
 
 ## 一、怎麼用這一頁
 
-本站整理的是**觀念與判準**，濃度高但也因此扁平。真正要把研究做好，還是得回到原始材料。完整的論證、真實的案例與原作者的推導過程，無法由條列式重點取代。
-
-這一頁就是通往那些材料的入口。
-
-**挑選原則**：
-
-- 每一項都附上**這個資源解決什麼問題**、**什麼階段讀最有用**
-- 只放連結與評價，**不摘錄內容**
-- 標明查證日期。連結會失效、內容會更新，發現不對請自行搜尋名稱
-
-!!! note "一個務實的建議"
-    不要一次全部收藏。**照研究階段取用**：現在卡在哪個階段，就只讀那一段的資源。
-    收藏一百個連結卻一個都沒讀完，容易讓人誤以為自己已經準備好了。
+**照研究階段取用**：現在卡在哪個階段，就只讀那一段的資源，不要一次全部收藏。連結失效時，用名稱搜尋通常找得到新位置。
 
 ---
 
@@ -77,24 +65,27 @@
 |---|---|
 | **Webster, J., & Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii.** | IS 領域文獻回顧的方法論經典。**concept-centric matrix**（以概念而非以作者為中心組織文獻）的原始出處。如果你的文獻探討寫起來像流水帳，問題和解法都在這篇裡。另有 Watson & Webster (2020) 的更新版 "A roadmap for release 2.0"，發表於 *Journal of Decision Systems* |
 | **Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly*, 28(1), 75–105.** | 設計科學研究七大規範的原文。要做系統發展法就必須讀，而且審查者會拿這七點對照你的論文 |
+| **Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45–77.** <https://doi.org/10.2753/MIS0742-1222240302> | 設計科學研究六個步驟與四種起始點的原文，附四個已發表研究的示範。排第三章順序時讀 |
 | **Hair, J. F., Risher, J. J., Sarstedt, M., & Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. *European Business Review*, 31(1), 2–24.** | PLS-SEM 該報告什麼、門檻是多少的標準引用。跑 SmartPLS 之前先讀，可以省掉整章重做 |
 | **Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903.** | 共同方法變異的標準引用。**在設計問卷之前讀**，讀完再設計；等分析完才讀就只能做補救性的統計檢定了 |
 | **Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84.** <https://dl.acm.org/doi/10.1145/1273445.1273458> | 兩頁的短文，提出被廣泛引用的**三遍閱讀法**。文獻回顧開始之前先讀它，可以省下大量重複閱讀的時間。跟本站五個層次的對照見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md) 3.2 節 |
 
 ### 3.1 本站引用的理論與方法出處
 
-依姓氏字母排序。**有連結的表示已於 2026-09-04 逐筆查證**；沒有連結的多為專書或需付費取用的期刊，請用 DOI 或標題到學校圖書館的資料庫查詢。
+依姓氏字母排序。**有連結的表示已於 2026-09-04 逐筆查證**（Peffers 等人和談語言模型的四篇，共五筆，是 2026-12-23）；沒有連結的多為專書或需付費取用的期刊，請用 DOI 或標題到學校圖書館的資料庫查詢。
 
 | 主題 | 出處 | 連結 |
 |---|---|---|
 | 計畫行為理論 | Ajzen, I. (1991). The theory of planned behavior. *Organizational Behavior and Human Decision Processes*, 50(2), 179–211. | <https://doi.org/10.1016/0749-5978(91)90020-T> |
 | 理論的評估判準 | Bacharach, S. B. (1989). Organizational theories: Some criteria for evaluation. *Academy of Management Review*, 14(4), 496–515. | <https://journals.aom.org/doi/10.5465/AMR.1989.4308374> |
+| 用大型語言模型做實證研究的準則 | Baltes, S., Angermeir, F., Arora, C., et al. (2026). Guidelines for empirical studies in software engineering involving large language models. *Empirical Software Engineering*, 32(2), 64. | <https://doi.org/10.1007/s10664-026-10922-3> |
 | 資源基礎觀點 | Barney, J. (1991). Firm resources and sustained competitive advantage. *Journal of Management*, 17(1), 99–120. | — |
 | 資管學門的核心 | Benbasat, I., & Zmud, R. W. (2003). The identity crisis within the IS discipline. *MIS Quarterly*, 27(2), 183–194. | <https://aisel.aisnet.org/misq/vol27/iss2/3/> |
 | 複製／擴充／創造 | Berthon, P., Pitt, L., Ewing, M., & Carr, C. L. (2002). Potential research space in MIS. *Information Systems Research*, 13(4), 416–427. | <https://doi.org/10.1287/isre.13.4.416.71> |
 | 期望確認模式 | Bhattacherjee, A. (2001). Understanding information systems continuance. *MIS Quarterly*, 25(3), 351–370. | <https://aisel.aisnet.org/misq/vol25/iss3/2/> |
 | 社會交換理論 | Blau, P. M. (1964). *Exchange and Power in Social Life*. Wiley. | — |
 | Bagging | Breiman, L. (1996). Bagging predictors. *Machine Learning*, 24(2), 123–140. | — |
+| 語言模型服務會隨時間改變 | Chen, L., Zaharia, M., & Zou, J. (2024). How is ChatGPT’s behavior changing over time? *Harvard Data Science Review*, 6(2). | <https://doi.org/10.1162/99608f92.5317da47> |
 | 廠商的本質 | Coase, R. H. (1937). The nature of the firm. *Economica*, 4(16), 386–405. | — |
 | 電腦自我效能 | Compeau, D. R., & Higgins, C. A. (1995). Computer self-efficacy. *MIS Quarterly*, 19(2), 189–211. | <https://misq.umn.edu/misq/article/19/2/189/1161/Computer-Self-Efficacy-Development-of-a-Measure> |
 | 媒體豐富性理論 | Daft, R. L., & Lengel, R. H. (1986). Organizational information requirements, media richness and structural design. *Management Science*, 32(5), 554–571. | <https://pubsonline.informs.org/doi/10.1287/mnsc.32.5.554> |
@@ -119,11 +110,14 @@
 | 系統發展法的正當性 | Nunamaker, J. F., Chen, M., & Purdin, T. D. M. (1990). Systems development in information systems research. *Journal of MIS*, 7(3), 89–106. | — |
 | IT 人工物的五種觀點 | Orlikowski, W. J., & Iacono, C. S. (2001). Desperately seeking the “IT” in IT research. *Information Systems Research*, 12(2), 121–134. | <https://ideas.repec.org/a/inm/orisre/v12y2001i2p121-134.html> |
 | 資管研究方法的分布 | Palvia, P., et al. Research methodologies in MIS: An update. *Communications of the AIS*, 14(24). | <https://aisel.aisnet.org/cais/vol14/iss1/24/> |
+| 自動標註要逐項核對 | Pangakis, N., Wolken, S., & Fasching, N. (2023). Automated annotation with generative AI requires validation. arXiv:2306.00176. | <https://arxiv.org/abs/2306.00176> |
+| 設計科學研究的流程 | Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45–77. | <https://doi.org/10.2753/MIS0742-1222240302> |
 | 推敲可能性模式 | Petty, R. E., & Cacioppo, J. T. (1986). *Communication and Persuasion*. Springer. | — |
 | 資源依賴理論 | Pfeffer, J., & Salancik, G. R. (1978). *The External Control of Organizations*. Harper & Row. | — |
 | 共同方法變異 | Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903. | — |
 | 自我決定理論 | Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. *American Psychologist*, 55(1), 68–78. | — |
 | 實證研究的驗證準則 | Straub, D., Boudreau, M.-C., & Gefen, D. (2004). Validation guidelines for IS positivist research. *Communications of the AIS*, 13(24), 380–427. | <https://aisel.aisnet.org/cais/vol13/iss1/24/> |
+| 用語言模型標註文字的做法 | Törnberg, P. (2024). Best practices for text annotation with large language models. *Sociologica*, 18(2), 67–85. | <https://doi.org/10.6092/issn.1971-8853/19461> |
 | UTAUT | Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. *MIS Quarterly*, 27(3), 425–478. | <https://aisel.aisnet.org/misq/vol27/iss3/5/> |
 | UTAUT2 | Venkatesh, V., Thong, J. Y. L., & Xu, X. (2012). Consumer acceptance and use of information technology. *MIS Quarterly*, 36(1), 157–178. | <https://aisel.aisnet.org/misq/vol36/iss1/13/> |
 | 文獻回顧的寫法 | Webster, J., & Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii. | <https://aisel.aisnet.org/misq/vol26/iss2/3/> |
@@ -197,8 +191,6 @@
     匿名經驗分享可以告訴你「大家都這樣做」，但**不能當作方法論的引用來源**，也無法確認發文者的領域與程度是否與你相同。
     用法是：從討論區知道有這個工具、這個做法，**再回到官方文件或方法論文獻查證**。可靠性分級見[關於本站](about.md)第二節。
 
-**這一區持續補充中。** 如果你看到值得推薦的中文學術方法講座，歡迎回報。
-
 ---
 
 ## 五、開源專案與工具資源
@@ -218,8 +210,8 @@
 
 **academic-research-skills 的裝法與實測**（2026-10-24）
 
-- 建議裝在論文專案層級：`claude plugin install academic-research-skills@academic-research-skills --scope project`。它帶 SessionStart 與 PreToolUse hook，`claude plugin details` 顯示每個 session 常駐約 3,083 tokens，裝在全域等於每個專案都多付這筆。
-- 本站拿它的 `academic-paper-reviewer` 審一份中文量化計畫書，和 mis-thesis-skills 的研究問題稽核加寫作稽核那一路並排比較。兩路抓到的研究設計問題大半重疊。它多抓的是領域層的質疑，例如反向因果、最接近研究的反證、樣本倫理，寫作層只挑結構性的幾條；mis-thesis-skills 那一路多抓用語、標點、構句，以及構念定義和量表題目對不對得上。
+- 建議裝在論文專案層級：`claude plugin install academic-research-skills@academic-research-skills --scope project`。它每次開啟對話都會先佔用約 3,083 個 token，裝在全域等於每個專案都多付這筆。
+- 拿它和 mis-thesis-skills 審同一份中文量化計畫書，兩邊抓到的研究設計問題大半重疊。它多抓反向因果、最接近研究的反證、樣本倫理；mis-thesis-skills 多抓用語、標點、構句，以及構念定義和量表題目對不對得上。
 
 !!! warning "用別人的 skill 之前"
     這類套件會**代替你做部分判斷**。它內建的論文結構、審查標準、寫作風格，未必符合你系所的規範。
