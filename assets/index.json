@@ -80,7 +80,7 @@
  {
   "slug": "method-survey",
   "title": "問卷調查法",
-  "desc": "抽樣、信效度、PLS-SEM、共同方法變異",
+  "desc": "抽樣、樣本數怎麼算、信效度、PLS-SEM、共同方法變異",
   "section": "研究方法"
  },
  {
@@ -110,7 +110,7 @@
  {
   "slug": "method-qualitative",
   "title": "質性研究方法",
-  "desc": "訪談、個案研究、紮根理論與信實度",
+  "desc": "訪談與人數、主題分析、個案研究、紮根理論與信實度",
   "section": "研究方法"
  },
  {
@@ -146,7 +146,7 @@
  {
   "slug": "ai-quickstart-agent",
   "title": "一小時上手：用 Claude Code 或 Codex 建立你的論文助手",
-  "desc": "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目；最後附一段安裝筆記庫和 Zotero 的 prompt",
+  "desc": "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目",
   "section": "AI 輔助研究"
  },
  {
@@ -158,13 +158,13 @@
  {
   "slug": "ai-workflow",
   "title": "AI 輔助研究工作流",
-  "desc": "AI 在各階段能做和不能做的事、引用查核、卡關診斷",
+  "desc": "AI 在各階段能做和不能做的事、怎麼把問題問清楚、卡關診斷",
   "section": "AI 輔助研究"
  },
  {
   "slug": "ai-case-study",
   "title": "實例：一個碩士生的 AI 研究流程",
-  "desc": "六個階段的實際做法、提示詞範本與 AI 犯過的錯",
+  "desc": "六個階段的實際做法、踩過的坑與 AI 犯過的錯",
   "section": "AI 輔助研究"
  },
  {
@@ -182,7 +182,7 @@
  {
   "slug": "thesis-notes-template",
   "title": "論文筆記庫範本",
-  "desc": "下載就能用的 Obsidian 筆記庫：五種模板、填寫規則、文獻矩陣、寫筆記與核對筆記的提示詞",
+  "desc": "下載就能用的 Obsidian 筆記庫：五種模板、文獻矩陣，以及寫筆記與核對筆記的提示詞放在哪裡",
   "section": "工具箱"
  },
  {
