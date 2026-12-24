@@ -102,7 +102,7 @@
 
 ## 六、安裝 thesis-toolkit
 
-thesis-toolkit 是站主整理的三個稽核 SKILL：研究方向收斂（`research-direction-finding`）、研究問題稽核（`research-question-audit`）、學術寫作檢查（`academic-writing-discipline`），另有一個流程導覽（`thesis-roadmap`），不確定現在該用哪一個時問它。原始檔在 [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills)。
+thesis-toolkit 是站主整理的兩個 SKILL：研究方向收斂（`research-direction-finding`），還沒有題目時用；研究問題稽核（`research-question-audit`），有了一句話的研究想法之後用。原始檔在 [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills)。
 
 ### 6.1 Claude Code：用 plugin 安裝
 
@@ -123,10 +123,10 @@ thesis-toolkit 是照 Claude Code 的 plugin 格式打包的，Codex 這邊改�
 
 1. 打開 [mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills)，點綠色的「Code」按鈕，選「Download ZIP」，下載後解壓縮。會用 Git 的話，用 `git clone` 也可以。
 2. 在 `我的論文/` 裡建一個 `.agents` 資料夾，裡面再建一個 `skills` 資料夾。資料夾名稱開頭有一個點，有些系統預設會把它隱藏起來。
-3. 把解壓縮後 `plugins/thesis-toolkit/skills/` 底下的四個資料夾，整個複製到 `我的論文/.agents/skills/`。想讓每個資料夾都能用，改放到家目錄底下的 `.agents/skills/`。
+3. 把解壓縮後 `plugins/thesis-toolkit/skills/` 底下的兩個資料夾，整個複製到 `我的論文/.agents/skills/`。想讓每個資料夾都能用，改放到家目錄底下的 `.agents/skills/`。
 4. Codex 會自動偵測新的 SKILL，沒出現就重開 Codex。輸入 `/skills` 可以看清單，輸入 `$research-question-audit` 就能指定使用。
 
-SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會自動更新，要在 `/plugin` 的 Marketplaces 分頁選這個市集，開啟自動更新；Codex 要自己重新下載，再覆蓋那四個資料夾。各版改了什麼，寫在 repo 的 CHANGELOG。
+SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會自動更新，要在 `/plugin` 的 Marketplaces 分頁選這個市集，開啟自動更新；Codex 要自己重新下載，再覆蓋那兩個資料夾；以前裝過 0.6.0 或更早版本的，`academic-writing-discipline` 和 `thesis-roadmap` 已經停用，可以刪掉。各版改了什麼，寫在 repo 的 CHANGELOG。
 
 ---
 
@@ -158,18 +158,18 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 
 涉及文獻的判斷，只根據 文獻/ 資料夾裡的 PDF，並標出是哪一篇、哪個章節。
 文獻裡查不到的，寫「文獻裡查不到」，不要用你記得的內容補。
-這次只輸出報告，不要建立或修改任何檔案。
+這次只在對話裡回答，不要建立或修改任何檔案。
 ```
 
-拿到報告以後：
+拿到回答以後：
 
 1. 有引用文獻的判斷，打開那篇 PDF，確認作者真的這樣寫。
-2. 「預期質詢清單」裡每一題，先自己試著回答。答不出來的，就是下次跟指導教授討論的題目。
-3. 判「通過」的項目也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。
+2. 接著問它「口委會問什麼？」，它會列一份質詢清單。每一題先自己試著回答，答不出來的，就是下次跟指導教授討論的題目。
+3. 它說「已經站得住」的地方，也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。
 
-報告的格式和七個檢查點，跟網頁簡版（[提示詞範本 9.2 節](prompts.md#skill-lite-audit)）一樣。兩者差在完整版會參考 references 裡的詳細判準，也能直接讀你資料夾裡的文獻。
+檢查的項目和回答的順序，跟網頁簡版（[提示詞範本 9.2 節](prompts.md#skill-lite-audit)）一樣。兩者差在完整版會參考 references 裡的詳細判準；在 Claude Code 或 Codex 裡用，還能像上面那段一樣，請它讀你資料夾裡的文獻。想看每一項的判定，跟它說「完整報告」。
 
-時間還夠的話，可以再挑 `草稿/` 裡的一段文字，用 `academic-writing-discipline` 檢查一次。
+時間還夠的話，可以再挑 `草稿/` 裡的一段文字，貼上[檢查寫法的提示詞](prompts.md#skill-lite-writing)改一次。
 
 ---
 

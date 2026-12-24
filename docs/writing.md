@@ -170,14 +170,6 @@
 !!! warning "導論最容易被挑的三個毛病"
     遺漏重要文獻；論述沒有條理；只把文獻一篇篇列出來，沒有指出各自的得失。
 
-!!! tip "緒論三功能與方法章 How／Why 的檢查已包進 SKILL"
-    `academic-writing-discipline` SKILL（[mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) plugin `thesis-toolkit`）的章節結構判準，會核對緒論是否走完 CARS model 三個 move、方法章是否同時交代 How 與 Why，也會抓常見誤解（例如把文獻缺口誤放成獨立總結節）。貼一段緒論或方法章草稿進去就能跑，安裝方式：
-
-    ```
-    /plugin marketplace add wayhong0928/mis-thesis-skills
-    /plugin install thesis-toolkit@mis-thesis-skills
-    ```
-
 ---
 
 ## 五、理論依據與研究方法

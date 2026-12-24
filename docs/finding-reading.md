@@ -287,7 +287,7 @@
 ```
 
 !!! tip "這個漏斗已經做成 Claude Code SKILL"
-    如果你在用 Claude Code，`research-direction-finding` SKILL（[mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) plugin `thesis-toolkit`）會把上面這個漏斗做成一次推進一層的引導流程：先判斷你是完全沒方向、有粗略興趣、還是題目來自老師的計畫，再依序問問題，每一輪把結論寫進一份進度筆記，讓你關掉對話後還能接續。收斂出一句話的研究想法之後，它會直接交棒給下一個 SKILL `research-question-audit` 去稽核這個想法站不站得住腳（見[研究問題、假說與研究架構](problem-design.md)）。安裝方式：
+    如果你在用 Claude Code，`research-direction-finding` SKILL（[mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) plugin `thesis-toolkit`）會把上面這個漏斗做成一次推進一層的引導流程：先判斷你是完全沒方向、有粗略興趣、還是題目來自老師的計畫，分別給一項今天能做的作業、幾個切入角度，或從計畫內容列出的方向。之後一輪推進一步，有新決定時附一份進度筆記，讓你關掉對話後還能接續。收斂出一句話的研究想法之後，下一個 SKILL `research-question-audit` 可以接著檢查這個想法站不站得住腳（見[研究問題、假說與研究架構](problem-design.md)）。安裝方式：
 
     ```
     /plugin marketplace add wayhong0928/mis-thesis-skills

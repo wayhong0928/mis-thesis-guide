@@ -191,13 +191,12 @@ Obsidian 的筆記庫其實就是一個資料夾，Claude Code 可以直接讀�
 - 驗收另外開一個沒看過前文的 agent，只給它驗收條件和檔案路徑，不給原本的推理過程，避免它被帶著走。
 - 「AI 說已經驗證過」不算驗證。可以比對的東西就自己找一組重跑。
 
-### 5.3 把寫作規範做成 skill
+### 5.3 把寫作規範和選題流程做成 skill
 
-我把課堂規範和寫作規則寫成 Claude Code 的 skill，寫作時自動套用。讀書和聽演講的心得只留自用；另外整理了三個通用的公開版，內容是自己寫的：
+我把課堂規範和寫作規則寫成 Claude Code 的 skill，寫作時自動套用。讀書和聽演講的心得只留自用。寫作檢查原本有一個公開版，和一段提示詞比過，沒有比較好，就換成[那段提示詞](prompts.md#skill-lite-writing)。選題目的階段有兩個公開的 SKILL，內容是自己寫的：
 
 - `research-direction-finding`：還沒有方向時，陪你收斂出一句話的研究想法
 - `research-question-audit`：已經有研究問題，檢查站不站得住
-- `academic-writing-discipline`：檢查中文學術寫作的因果用詞、構句、APA 格式、AI 腔
 
 在 Claude Code 裡安裝：
 

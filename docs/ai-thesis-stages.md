@@ -18,7 +18,7 @@
 | 資源 | 做什麼用 | 說明網址 |
 |---|---|---|
 | mis-thesis-guide | 研究方法與論文寫作的知識庫，查觀念、查判準，也有提示詞範本 | <https://wayhong0928.github.io/mis-thesis-guide/> |
-| mis-thesis-skills（內含 plugin `thesis-toolkit`） | 讓 Claude Code 照固定判準稽核研究題目與寫作，另有流程導覽 SKILL | <https://github.com/wayhong0928/mis-thesis-skills>，沒有獨立介紹網站 |
+| mis-thesis-skills（內含 plugin `thesis-toolkit`） | 讓 Claude Code 陪你收斂研究方向、檢查研究問題 | <https://github.com/wayhong0928/mis-thesis-skills>，沒有獨立介紹網站 |
 | thesis-notes-template | 下載就能用的 Obsidian 論文筆記庫：五種筆記模板、填寫規則、文獻矩陣、給 AI 的提示詞 | 介紹頁 <https://wayhong0928.github.io/thesis-notes-template/>，說明頁見[論文筆記庫範本](thesis-notes-template.md) |
 | md-to-slides | 用 Markdown 寫簡報，挑場合和主題就有一份範例可以改 | <https://wayhong0928.github.io/md-to-slides/> |
 | claude-workflow-template | Claude Code 的工作流程設定：接續進度、派工模板、獨立驗收。制度怎麼運作寫在它自己的網站，這裡不重寫 | <https://wayhong0928.github.io/claude-workflow-template/> |
@@ -38,7 +38,7 @@
 <li class="fam-stage" style="--i:1"><b>找題目</b><a class="fam-chip" href="https://github.com/wayhong0928/mis-thesis-skills">thesis-toolkit</a></li>
 <li class="fam-stage" style="--i:2"><b>讀文獻</b><a class="fam-chip" href="https://wayhong0928.github.io/thesis-notes-template/">論文筆記庫範本</a></li>
 <li class="fam-stage" style="--i:3"><b>設計與分析</b><a class="fam-chip" href="https://wayhong0928.github.io/thesis-notes-template/#notes">假說推導：推演卡</a></li>
-<li class="fam-stage" style="--i:4"><b>寫論文</b><a class="fam-chip" href="https://github.com/wayhong0928/mis-thesis-skills">thesis-toolkit</a></li>
+<li class="fam-stage" style="--i:4"><b>寫論文</b><a class="fam-chip" href="https://wayhong0928.github.io/mis-thesis-guide/pages/prompts.html#skill-lite-writing">檢查寫法的提示詞</a></li>
 <li class="fam-stage" style="--i:5"><b>口試與修訂</b><a class="fam-chip" href="https://wayhong0928.github.io/md-to-slides/">md-to-slides</a></li>
 </ol>
 <div class="fam-base" style="--i:6"><b>每一站都用得到的 AI 工作環境</b><a class="fam-chip" href="https://wayhong0928.github.io/claude-workflow-template/">Claude Code 工作流 template</a><a class="fam-chip" href="https://wayhong0928.github.io/ai-agent-notes/">AI Agent 筆記</a></div>
@@ -52,11 +52,11 @@
 | 讀了三十篇，文獻探討還是寫不出來 | [論文筆記庫範本](thesis-notes-template.md)、[接上 Zotero 和 Claude Code](#筆記庫怎麼接上-zotero-和-claude-code)、[學術倫理與 AI 揭露](ethics.md) | 論文筆記庫範本 | 數字、頁碼、構念名稱回 PDF 逐項打勾 |
 | 要發問卷，量表要改編 | [問卷調查法](method-survey.md) 2.1、4.2 | 論文筆記庫範本的 `07_模板/02_變數.md`，第 3 節記量表來源與題項 | 操作型定義和量表題項回原始論文核對，不用 AI 轉述的版本 |
 | 統計跑完看不懂，或老師說數字不對 | [問卷調查法](method-survey.md) 3.3、6.3；[量化分析規劃與資料處理基礎](quant-analysis-basics.md) | 無 | AI 對結果的解讀，回你自己的輸出表逐項對 |
-| 用 AI 寫了一段，老師說引用對不上 | [實例](ai-case-study.md)第四節、[學術倫理與 AI 揭露](ethics.md)第四節 | thesis-toolkit 的 `academic-writing-discipline` | 每個引用回原文確認作者真的這樣說 |
+| 用 AI 寫了一段，老師說引用對不上 | [實例](ai-case-study.md)第四節、[學術倫理與 AI 揭露](ethics.md)第四節 | 提示詞 [3.1](prompts.md#31-文獻事實查核三步查核的第二步)，先確認那篇文獻存在 | 每個引用回原文確認作者真的這樣說 |
 | 下個月口試 | [計畫書、口試與簡報](defense.md) | md-to-slides | 質詢清單的每一題都要能指回論文或文獻裡的位置 |
 | 口試完拿到一堆修改意見 | [口試後修訂、典藏與結案](post-defense.md) | 無 | 修訂時改寫過的句子，引用要再回原文對一次 |
 
-不確定自己在哪一站，可以直接對 Claude Code 說「我論文卡住了，不知道下一步」，thesis-toolkit 的 `thesis-roadmap` 會判斷階段並指出下一步。只用網頁版的話，用[AI 輔助研究工作流第十節](ai-workflow.md#十卡關診斷你站在哪個階段)的卡關診斷。
+不確定自己在哪一站，用[AI 輔助研究工作流第十節](ai-workflow.md#十卡關診斷你站在哪個階段)的卡關診斷。
 
 ### 只裝其中一個
 
@@ -85,9 +85,9 @@
 | 5 | 構念整理與假說推演 | [一小時上手 6.1](ai-quickstart.md#61-用三篇核心文獻整理構念定義表) 的構念定義表；範本 6.4、6.5 | 範本 6.4 收料進構念卡、6.5 推演卡健檢，模板是 `07_模板/02_變數.md`、`07_模板/05_假設推演.md` | [研究問題、假說與研究架構](problem-design.md) | 隨機點幾個 `[[citekey]]` 回筆記，看那句話是不是真的在裡面 |
 | 6 | 選方法、設計問卷 | 提示詞 [5.1](prompts.md#51-方法選擇的壓力測試)、[5.2](prompts.md#52-操作型定義檢查) | 範本的 `07_模板/06_方法.md`（方法）、`07_模板/02_變數.md`（量表來源與題項） | [方法論選擇地圖](methodology.md)、[問卷調查法](method-survey.md) | 操作型定義和量表題項回原始論文核對，不用 AI 轉述的版本 |
 | 7 | 統計分析 | 提示詞 [5.3](prompts.md#53-結果詮釋的自我挑戰) | 無 | [量化分析規劃與資料處理基礎](quant-analysis-basics.md) | AI 對結果的解讀，回你自己的輸出表逐項對 |
-| 8 | 寫章節 | 提示詞 [9.3](prompts.md#skill-lite-writing)、[6.1](prompts.md#61-去-ai-感自檢)、[6.2](prompts.md#62-送達測試) | `academic-writing-discipline`；範本的 `04_論文草稿`（只有說明檔） | [論文架構與各章寫作要領](writing.md)、[學術中文寫作紀律](style.md) | 橫斷面資料不寫「導致」這類動詞；每個引用回原文確認作者真的這樣說 |
-| 9 | 計畫書、口試、簡報 | 提示詞 [6.3](prompts.md#63-摘要要素檢核)、[6.4](prompts.md#64-簡報結構檢查)、[9.2](prompts.md#skill-lite-audit) | `research-question-audit` 的對抗式審查，會產出預期質詢清單 | [計畫書、口試與簡報](defense.md)、[學術倫理與 AI 揭露](ethics.md) | AI 揭露照系所和指導教授的規定寫；質詢清單的每一題都要能指回論文或文獻裡的位置 |
-| 跨 | 長專案接力、派工、獨立驗收 | 無 | [claude-workflow-template](https://wayhong0928.github.io/claude-workflow-template/) | 寫在它自己的網站 | 做的人不驗自己的活 |
+| 8 | 寫章節 | 提示詞 [9.3](prompts.md#skill-lite-writing)、[6.1](prompts.md#61-去-ai-感自檢)、[6.2](prompts.md#62-送達測試) | 同左邊的提示詞；範本的 `04_論文草稿`（只有說明檔） | [論文架構與各章寫作要領](writing.md)、[學術中文寫作紀律](style.md) | 橫斷面資料不寫「導致」這類動詞；每個引用回原文確認作者真的這樣說 |
+| 9 | 計畫書、口試、簡報 | 提示詞 [6.3](prompts.md#63-摘要要素檢核)、[6.4](prompts.md#64-簡報結構檢查)、[9.2](prompts.md#skill-lite-audit) | `research-question-audit`，問它「口委會問什麼」，它會列出質詢清單 | [計畫書、口試與簡報](defense.md)、[學術倫理與 AI 揭露](ethics.md) | AI 揭露照系所和指導教授的規定寫；質詢清單的每一題都要能指回論文或文獻裡的位置 |
+| 跨 | 長專案接力、派工、獨立驗收 | 無 | [claude-workflow-template](https://wayhong0928.github.io/claude-workflow-template/) | 寫在它自己的網站 | 做的人不驗收自己做的東西 |
 
 ### 來回跑的時候，先存一份凍結點
 
@@ -132,12 +132,7 @@
 
 **引用的方向寫反。** 假設你請 AI 依筆記寫一句文獻回顧，它寫出「Davis（1989）發現，知覺易用性和使用的相關高於知覺有用性」。這句讀起來很順。回到筆記庫範本附的示範筆記 `03_文獻筆記/Davis1989.md`，一句話結論寫的是知覺有用性和使用的相關（.63、.85）高於知覺易用性（.45、.59），出處是原文第 2 頁，AI 的句子剛好寫反。只看草稿抓不到這種錯，要回筆記和 PDF 才看得出來。
 
-**主張寫得比證據強。** 一段虛構的第二章草稿，交給 thesis-toolkit 的 `academic-writing-discipline` 附的檢查腳本跑一次，結果如下。腳本只標出可疑句和行號，不會自動改稿；「證實」「導致」「大幅」「最強」這幾個詞，要回原文確認有沒有證據撐得住。
-
-<figure class="fam fam-shot">
-<a href="../assets/img/writing-audit-example.png"><img src="../assets/img/writing-audit-example.png" alt="左邊是虛構的第二章草稿，右邊是檢查腳本的輸出，標出第 3 到 5 行的「證實」「導致」「大幅」「最強」等字詞" loading="lazy"></a>
-<figcaption>字太小的話，點圖看原尺寸。</figcaption>
-</figure>
+**主張寫得比證據強。** 假設第二章草稿寫了「過去研究證實，知覺有用性會導致使用者持續使用線上學習平台（王小明，2024）。因此，本研究認為知覺有用性是驅動持續使用意圖最強的因素」。「證實」「導致」「最強」都要回原文看證據撐不撐得住。王小明如果只發過一次問卷，就撐不起「導致」；要寫「最強」，原文得拿其他因素比較過。請 AI 潤稿會把這兩句改順，原文有沒有這樣說，還是要你自己打開來看。
 
 站主自己寫論文時，回原文核對抓到的錯列在[實例](ai-case-study.md)第四節。
 

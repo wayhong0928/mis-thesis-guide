@@ -111,7 +111,7 @@
 | 設計問題只問「系統能否做出來」 | 工程完成不等於研究貢獻 | 加入效用評估與可轉移設計知識 |
 
 !!! tip "研究問題想好之後，可以直接用 SKILL 稽核一輪"
-    如果你已經寫得出一句話的研究問題或研究想法，[mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) plugin `thesis-toolkit` 裡的 `research-question-audit` SKILL 會依七個檢查點（研究缺口分類、收斂程度、題目定案六問、壞題目長相比對、句型與常見錯誤、一致性檢查鏈、對抗式審查）一次跑完，輸出結構化稽核報告與預期質詢清單，比逐條對照本頁表格更快抓出邏輯漏洞。如果連一句話的研究想法都還沒有，改用前一個 SKILL `research-direction-finding`（見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md)）。安裝方式：
+    如果你已經寫得出一句話的研究問題或研究想法，[mis-thesis-skills](https://github.com/wayhong0928/mis-thesis-skills) plugin `thesis-toolkit` 裡的 `research-question-audit` SKILL 會看研究缺口、收斂程度、句型、前後一致和可行性，直接告訴你能不能做、最多四件要先處理的事，以及改好的研究問題。想要逐項報告或口試委員可能問的問題，跟它說一聲就有。如果連一句話的研究想法都還沒有，改用前一個 SKILL `research-direction-finding`（見[怎麼找、怎麼讀、怎麼選題目](finding-reading.md)）。安裝方式：
 
     ```
     /plugin marketplace add wayhong0928/mis-thesis-skills

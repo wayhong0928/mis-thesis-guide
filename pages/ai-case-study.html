@@ -272,12 +272,11 @@
 <li>驗收另外開一個沒看過前文的 agent，只給它驗收條件和檔案路徑，不給原本的推理過程，避免它被帶著走。</li>
 <li>「AI 說已經驗證過」不算驗證。可以比對的東西就自己找一組重跑。</li>
 </ul>
-<h3 id="53-把寫作規範做成-skill">5.3 把寫作規範做成 skill</h3>
-<p>我把課堂規範和寫作規則寫成 Claude Code 的 skill，寫作時自動套用。讀書和聽演講的心得只留自用；另外整理了三個通用的公開版，內容是自己寫的：</p>
+<h3 id="53-把寫作規範和選題流程做成-skill">5.3 把寫作規範和選題流程做成 skill</h3>
+<p>我把課堂規範和寫作規則寫成 Claude Code 的 skill，寫作時自動套用。讀書和聽演講的心得只留自用。寫作檢查原本有一個公開版，和一段提示詞比過，沒有比較好，就換成<a href="prompts.html#skill-lite-writing">那段提示詞</a>。選題目的階段有兩個公開的 SKILL，內容是自己寫的：</p>
 <ul>
 <li><code>research-direction-finding</code>：還沒有方向時，陪你收斂出一句話的研究想法</li>
 <li><code>research-question-audit</code>：已經有研究問題，檢查站不站得住</li>
-<li><code>academic-writing-discipline</code>：檢查中文學術寫作的因果用詞、構句、APA 格式、AI 腔</li>
 </ul>
 <p>在 Claude Code 裡安裝：</p>
 <pre><code class="language-text">/plugin marketplace add wayhong0928/mis-thesis-skills
@@ -315,7 +314,7 @@
 <li><a href="#五進階claude-code-設定">五、進階：Claude Code 設定</a><ul>
 <li><a href="#51-把論文資料夾變成-ai-的工作站">5.1 把論文資料夾變成 AI 的工作站</a></li>
 <li><a href="#52-寫的和驗的分開">5.2 寫的和驗的分開</a></li>
-<li><a href="#53-把寫作規範做成-skill">5.3 把寫作規範做成 skill</a></li>
+<li><a href="#53-把寫作規範和選題流程做成-skill">5.3 把寫作規範和選題流程做成 skill</a></li>
 </ul>
 </li>
 <li><a href="#六如果重來一次">六、如果重來一次</a></li>
@@ -324,6 +323,6 @@
 </aside>
 </div>
 <script src="../assets/site.js"></script>
-<script>(function(){var m={"_1":"一六條原則","_2":"二工具分工","_3":"三流程六階段","31":"31-找方向與研究問題通用","32":"32-查文獻通用","33":"33-文獻筆記通用進階","34":"34-文獻缺口與對本研究的幫助通用","35":"35-寫作與改寫通用","36":"36-送出前的審查通用進階","ai":"四ai-在論文裡犯過的錯","claude-code":"五進階claude-code-設定","51-ai":"51-把論文資料夾變成-ai-的工作站","52":"52-寫的和驗的分開","53-skill":"53-把寫作規範做成-skill","_4":"六如果重來一次"};function f(){var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h]&&!document.getElementById(h)){var n=m[h];history.replaceState(null,"","#"+encodeURIComponent(n));var g=function(){var e=document.getElementById(n);if(e)e.scrollIntoView();};document.readyState==="complete"?g():addEventListener("load",g);}}f();addEventListener("hashchange",f);})();</script>
+<script>(function(){var m={"_1":"一六條原則","_2":"二工具分工","_3":"三流程六階段","31":"31-找方向與研究問題通用","32":"32-查文獻通用","33":"33-文獻筆記通用進階","34":"34-文獻缺口與對本研究的幫助通用","35":"35-寫作與改寫通用","36":"36-送出前的審查通用進階","ai":"四ai-在論文裡犯過的錯","claude-code":"五進階claude-code-設定","51-ai":"51-把論文資料夾變成-ai-的工作站","52":"52-寫的和驗的分開","_4":"六如果重來一次"};function f(){var h=decodeURIComponent(location.hash.slice(1));if(h&&m[h]&&!document.getElementById(h)){var n=m[h];history.replaceState(null,"","#"+encodeURIComponent(n));var g=function(){var e=document.getElementById(n);if(e)e.scrollIntoView();};document.readyState==="complete"?g():addEventListener("load",g);}}f();addEventListener("hashchange",f);})();</script>
 </body>
 </html>

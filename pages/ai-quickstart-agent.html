@@ -181,7 +181,7 @@
 <p>第 8 到 10 條 AI 不一定每次都照做。能確實攔下動作的是第 3.3 節的權限設定，所以跳出確認時還是要自己看。</p>
 <hr />
 <h2 id="六安裝-thesis-toolkit">六、安裝 thesis-toolkit</h2>
-<p>thesis-toolkit 是站主整理的三個稽核 SKILL：研究方向收斂（<code>research-direction-finding</code>）、研究問題稽核（<code>research-question-audit</code>）、學術寫作檢查（<code>academic-writing-discipline</code>），另有一個流程導覽（<code>thesis-roadmap</code>），不確定現在該用哪一個時問它。原始檔在 <a href="https://github.com/wayhong0928/mis-thesis-skills">mis-thesis-skills</a>。</p>
+<p>thesis-toolkit 是站主整理的兩個 SKILL：研究方向收斂（<code>research-direction-finding</code>），還沒有題目時用；研究問題稽核（<code>research-question-audit</code>），有了一句話的研究想法之後用。原始檔在 <a href="https://github.com/wayhong0928/mis-thesis-skills">mis-thesis-skills</a>。</p>
 <h3 id="61-claude-code用-plugin-安裝">6.1 Claude Code：用 plugin 安裝</h3>
 <p>在 Claude Code 裡依序輸入下面兩行：</p>
 <pre><code class="language-text">/plugin marketplace add wayhong0928/mis-thesis-skills
@@ -194,10 +194,10 @@
 <ol>
 <li>打開 <a href="https://github.com/wayhong0928/mis-thesis-skills">mis-thesis-skills</a>，點綠色的「Code」按鈕，選「Download ZIP」，下載後解壓縮。會用 Git 的話，用 <code>git clone</code> 也可以。</li>
 <li>在 <code>我的論文/</code> 裡建一個 <code>.agents</code> 資料夾，裡面再建一個 <code>skills</code> 資料夾。資料夾名稱開頭有一個點，有些系統預設會把它隱藏起來。</li>
-<li>把解壓縮後 <code>plugins/thesis-toolkit/skills/</code> 底下的四個資料夾，整個複製到 <code>我的論文/.agents/skills/</code>。想讓每個資料夾都能用，改放到家目錄底下的 <code>.agents/skills/</code>。</li>
+<li>把解壓縮後 <code>plugins/thesis-toolkit/skills/</code> 底下的兩個資料夾，整個複製到 <code>我的論文/.agents/skills/</code>。想讓每個資料夾都能用，改放到家目錄底下的 <code>.agents/skills/</code>。</li>
 <li>Codex 會自動偵測新的 SKILL，沒出現就重開 Codex。輸入 <code>/skills</code> 可以看清單，輸入 <code>$research-question-audit</code> 就能指定使用。</li>
 </ol>
-<p>SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會自動更新，要在 <code>/plugin</code> 的 Marketplaces 分頁選這個市集，開啟自動更新；Codex 要自己重新下載，再覆蓋那四個資料夾。各版改了什麼，寫在 repo 的 CHANGELOG。</p>
+<p>SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會自動更新，要在 <code>/plugin</code> 的 Marketplaces 分頁選這個市集，開啟自動更新；Codex 要自己重新下載，再覆蓋那兩個資料夾；以前裝過 0.6.0 或更早版本的，<code>academic-writing-discipline</code> 和 <code>thesis-roadmap</code> 已經停用，可以刪掉。各版改了什麼，寫在 repo 的 CHANGELOG。</p>
 <hr />
 <h2 id="七選用接上-consensuselicit">七、選用：接上 Consensus、Elicit</h2>
 <p>Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上外部服務的標準做法，接上以後，可以在 Claude Code 或 Codex 的對話裡直接搜尋文獻。不接也沒關係，兩者的免費網頁版就能做基本搜尋，兩者的差別和方案見<a href="tool-directory.html#32-ai-輔助檢索">工具指南 3.2 節</a>。</p>
@@ -220,16 +220,16 @@
 
 涉及文獻的判斷，只根據 文獻/ 資料夾裡的 PDF，並標出是哪一篇、哪個章節。
 文獻裡查不到的，寫「文獻裡查不到」，不要用你記得的內容補。
-這次只輸出報告，不要建立或修改任何檔案。
+這次只在對話裡回答，不要建立或修改任何檔案。
 </code></pre>
-<p>拿到報告以後：</p>
+<p>拿到回答以後：</p>
 <ol>
 <li>有引用文獻的判斷，打開那篇 PDF，確認作者真的這樣寫。</li>
-<li>「預期質詢清單」裡每一題，先自己試著回答。答不出來的，就是下次跟指導教授討論的題目。</li>
-<li>判「通過」的項目也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。</li>
+<li>接著問它「口委會問什麼？」，它會列一份質詢清單。每一題先自己試著回答，答不出來的，就是下次跟指導教授討論的題目。</li>
+<li>它說「已經站得住」的地方，也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。</li>
 </ol>
-<p>報告的格式和七個檢查點，跟網頁簡版（<a href="prompts.html#skill-lite-audit">提示詞範本 9.2 節</a>）一樣。兩者差在完整版會參考 references 裡的詳細判準，也能直接讀你資料夾裡的文獻。</p>
-<p>時間還夠的話，可以再挑 <code>草稿/</code> 裡的一段文字，用 <code>academic-writing-discipline</code> 檢查一次。</p>
+<p>檢查的項目和回答的順序，跟網頁簡版（<a href="prompts.html#skill-lite-audit">提示詞範本 9.2 節</a>）一樣。兩者差在完整版會參考 references 裡的詳細判準；在 Claude Code 或 Codex 裡用，還能像上面那段一樣，請它讀你資料夾裡的文獻。想看每一項的判定，跟它說「完整報告」。</p>
+<p>時間還夠的話，可以再挑 <code>草稿/</code> 裡的一段文字，貼上<a href="prompts.html#skill-lite-writing">檢查寫法的提示詞</a>改一次。</p>
 <hr />
 <h2 id="九資料安全">九、資料安全</h2>
 <ul>
