@@ -179,7 +179,7 @@
 - **研究方法（research method）**：描述你**如何（how）**做，包括產出研究結果的方法、程序與步驟。
 - **理論依據與方法論的考量（methodology）**：論證你**為何（why）**這麼做，提出充分理由，把你的方法、策略與研究架構合理化。
 
-> **方法論依據**：method 描述「怎麼做」、methodology 論證「為何這麼做」的區分，是研究方法教學的標準內容。獨立公開來源：Enago,〈Difference Between Research Methodology and Methods〉<https://www.enago.com/academy/difference-methods-and-methodology/>；CASRAI,〈Method vs. Methodology〉<https://casrai.org/guides/method-vs-methodology>（查證日期 2026-09-06）。
+> **方法論依據**：method 描述「怎麼做」、methodology 論證「為何這麼做」的區分，是研究方法教學的標準內容。公開來源：Enago,〈Difference Between Research Methodology and Methods〉<https://www.enago.com/academy/difference-methods-and-methodology/>（查證日期 2026-09-06）。
 
 ### 5.1 方法章的兩個任務
 

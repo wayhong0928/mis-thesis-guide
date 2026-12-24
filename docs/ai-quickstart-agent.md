@@ -113,7 +113,7 @@ thesis-toolkit 是站主整理的兩個 SKILL：研究方向收斂（`research-d
 /plugin install thesis-toolkit@mis-thesis-skills
 ```
 
-第二行不會直接安裝，會先打開這個 plugin 的說明畫面，讓你選安裝範圍（scope）。選 user，你在這台電腦的每個資料夾都能用；選 local，只有目前這個資料夾能用（[Discover plugins](https://code.claude.com/docs/en/discover-plugins)）。
+第二行會直接裝好，你在這台電腦的每個資料夾都能用。畫面出現 `Plugin is now active.` 就完成了；要你跑 `/reload-plugins` 的話，照著輸入。Claude Code 2.1.339 之前的版本會先打開說明畫面，選 user 那一項（[Discover plugins](https://code.claude.com/docs/en/discover-plugins)，2026-12-24 查詢）。
 
 裝好以後，你提到相關任務時 Claude 會自己啟用對應的 SKILL。也可以直接指定，例如輸入 `/thesis-toolkit:research-question-audit`（[Skills](https://code.claude.com/docs/en/skills)）。
 
@@ -134,7 +134,7 @@ SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會
 
 Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上外部服務的標準做法，接上以後，可以在 Claude Code 或 Codex 的對話裡直接搜尋文獻。不接也沒關係，兩者的免費網頁版就能做基本搜尋，兩者的差別和方案見[工具指南 3.2 節](tool-directory.md#32-ai-輔助檢索)。
 
-**Consensus**（[官方說明](https://github.com/Consensus-NLP/consensus-mcp)）：官方說明寫，多數用戶端第一次連線時會要你用 Consensus 帳號登入，Claude 與 ChatGPT 不登入也能用，但額度較低；每月能搜尋幾次依方案而定。
+**Consensus**（[官方說明](https://github.com/Consensus-NLP/consensus-mcp)）：第一次連線時會要你用 Consensus 帳號登入。Claude 網頁版與桌面版可以略過登入，但每次只回 3 篇。
 
 - Claude Code：在終端機執行 `claude mcp add --transport http consensus https://mcp.consensus.app/mcp`。
 - Codex：先執行 `codex mcp add consensus --url https://mcp.consensus.app/mcp`，再執行 `codex mcp login consensus` 登入。

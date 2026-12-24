@@ -122,7 +122,7 @@
 Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Claude Code 對話裡直接搜尋。MCP 的概念與安裝方式見 [ai-agent-notes 的 MCP 專篇](https://wayhong0928.github.io/ai-agent-notes/pages/mcp.html)；以下指令語法依 [Claude Code 官方文件](https://code.claude.com/docs/en/mcp)。
 
 - **Consensus**：`claude mcp add --transport http consensus https://mcp.consensus.app/mcp`。
-  用 OAuth 登入 Consensus 帳號，第一次使用會自動開瀏覽器，也可以在 Claude Code 輸入 `/mcp` 授權。不登入也能試用，額度較低；免費帳號每月有 30 次 API 與 MCP 呼叫額度，不必先訂閱付費方案（2026-10 查詢）。見[官方 MCP 文件](https://docs.consensus.app/consensus-mcp)、[官方 README](https://github.com/Consensus-NLP/consensus-mcp)與[方案說明](https://help.consensus.app/en/articles/10087865-subscription-plans)。
+  用 OAuth 登入 Consensus 帳號，第一次使用會自動開瀏覽器，也可以在 Claude Code 輸入 `/mcp` 授權。不登入也能試用；免費帳號也能用，額度以官方頁面為準（2026-12-24 查詢）。見[官方 MCP 文件](https://docs.consensus.app/consensus-mcp)、[官方 README](https://github.com/Consensus-NLP/consensus-mcp)與[方案說明](https://help.consensus.app/en/articles/10087865-subscription-plans)。
 - **Elicit**：`claude mcp add --transport http elicit https://elicit.com/api/mcp`。
   加入後輸入 `/mcp`，選 `elicit` 再按 Authenticate，用 Elicit 帳號登入授權。MCP 與 API 都要 Pro 以上付費方案，Basic／Plus 不能用（2026-10 查詢）。見[官方 MCP 範例](https://github.com/elicit/api-examples/tree/main/integrations/mcp)與[官方 API 文件](https://docs.elicit.com/#mcp-server)。
 - **Perplexity**：`claude mcp add --transport http perplexity https://api.perplexity.ai/mcp`。
@@ -139,7 +139,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 | 工具 | 做什麼 | 適合的時機 |
 |---|---|---|
 | **Connected Papers**（[connectedpapers.com](https://www.connectedpapers.com/)） | 從一篇種子論文生成相似度圖譜，視覺化呈現該主題的論文群落 | 剛進入一個新主題，想快速看見「有哪些聚落」 |
-| **ResearchRabbit**（[researchrabbit.ai](https://www.researchrabbit.ai/)） | 引文網絡視覺化 + Collections + 推薦引擎；官網稱可存取超過 3.1 億篇論文，可與參考文獻管理工具連動、追蹤新論文 | 需要**持續**維護一個文獻集合、並收到新文獻通知 |
+| **ResearchRabbit**（[researchrabbit.ai](https://www.researchrabbit.ai/)） | 引文網絡視覺化 + Collections + 推薦引擎；可搜尋 3.2 億篇以上的文獻，能從 Zotero 匯入；和 Zotero 持續同步、新論文通知要付費版（2026-12-24 查詢） | 需要**持續**維護一個文獻集合、並收到新文獻通知 |
 | **Litmaps**（[litmaps.com](https://www.litmaps.com/)） | 以種子文獻為中心建立地圖並持續監看新增文獻 | 論文寫作期間避免遺漏最新研究 |
 | **Inciteful**（[incitefulmed.com](https://incitefulmed.com/academic/)） | 建立論文網絡並找出關鍵節點 | 想找出領域內的「必讀經典」 |
 | **Open Knowledge Maps**（[openknowledgemaps.org](https://openknowledgemaps.org/)） | 依主題把搜尋結果分群成知識地圖 | 主題還很寬、需要先分群 |
@@ -156,7 +156,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 
 找到文獻之後，下一個問題是：**這篇後來有沒有被推翻？**
 
-**scite**（[scite.ai](https://scite.ai/)）
+**scite**（[scite.ai](https://scite.ai/)，付費，每月 US$20 起，新用戶可能有 7 天試用；2026-12-24 查詢）
 
 - 核心是 **Smart Citations**：不只算「被引用幾次」，而是判斷後續研究**怎麼引用**它
 - 三種分類：
@@ -285,7 +285,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 ```
 檢索      Google Scholar + Semantic Scholar + 華藝 + 臺灣博碩士論文網
 補漏      Connected Papers 或 ResearchRabbit（挑一個就好）
-品質      scite（只用在你的核心理論文獻上）
+品質      Retraction Watch（查撤稿）；scite 要付費，有試用就拿來查核心理論文獻
 閱讀      Gemini Notebook（只餵自己下載的 PDF）
 管理      Zotero + Obsidian
 分析      JASP 或 SmartPLS（依方法）
@@ -298,7 +298,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 
 ## 十四、Claude Code、Codex 這類代理型工具本身怎麼用
 
-本頁只列研究用得到的工具。Claude Code、Codex 本身怎麼運作、怎麼設定，寫在另一個網站 [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)。那個站不再定期更新，最後一次查證是 2026-10-24，各頁頁首有查證日期。
+本頁只列研究用得到的工具。Claude Code、Codex 本身怎麼運作、怎麼設定，寫在另一個網站 [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)。那個站不再定期更新，多數頁面的內容停在 2026 年 9 月到 10 月，各頁頁首有查證日期。
 
 | 想知道什麼 | 看這頁 |
 |---|---|

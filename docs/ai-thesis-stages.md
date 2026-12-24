@@ -49,10 +49,10 @@
 | 卡住的時候 | 先看 | 用這個工具 | 回原文核對 |
 |---|---|---|---|
 | 碩一下，老師說題目自己想 | [從零開始](getting-started.md)第二節、第八節；[研究問題、假說與研究架構](problem-design.md) | thesis-toolkit 的 `research-direction-finding`、`research-question-audit` | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
-| 讀了三十篇，文獻探討還是寫不出來 | [論文筆記庫範本](thesis-notes-template.md)、[接上 Zotero 和 Claude Code](#筆記庫怎麼接上-zotero-和-claude-code)、[學術倫理與 AI 揭露](ethics.md) | 論文筆記庫範本 | 數字、頁碼、構念名稱回 PDF 逐項打勾 |
+| 讀了三十篇，文獻探討還是寫不出來 | [文獻回顧與批判性思考](literature.md)、[論文筆記庫範本](thesis-notes-template.md)、[接上 Zotero 和 Claude Code](#筆記庫怎麼接上-zotero-和-claude-code) | 論文筆記庫範本 | 數字、頁碼、構念名稱回 PDF 逐項打勾 |
 | 要發問卷，量表要改編 | [問卷調查法](method-survey.md) 2.1、4.2 | 論文筆記庫範本的 `07_模板/02_變數.md`，第 3 節記量表來源與題項 | 操作型定義和量表題項回原始論文核對，不用 AI 轉述的版本 |
-| 統計跑完看不懂，或老師說數字不對 | [問卷調查法](method-survey.md) 3.3、6.3；[量化分析規劃與資料處理基礎](quant-analysis-basics.md) | 無 | AI 對結果的解讀，回你自己的輸出表逐項對 |
-| 用 AI 寫了一段，老師說引用對不上 | [實例](ai-case-study.md)第四節、[學術倫理與 AI 揭露](ethics.md)第四節 | 提示詞 [3.1](prompts.md#31-文獻事實查核三步查核的第二步)，先確認那篇文獻存在 | 每個引用回原文確認作者真的這樣說 |
+| 統計跑完看不懂，或老師說數字不對 | [問卷調查法](method-survey.md) 6.3、6.4；[量化分析規劃與資料處理基礎](quant-analysis-basics.md) | 無 | AI 對結果的解讀，回你自己的輸出表逐項對 |
+| 用 AI 寫了一段，老師說引用對不上 | [實例](ai-case-study.md)第四節、[引用的三步查核](tool-directory.md#十二工具幻覺的三步查核) | 提示詞 [3.1](prompts.md#31-文獻事實查核三步查核的第二步)，先確認那篇文獻存在 | 每個引用回原文確認作者真的這樣說 |
 | 下個月口試 | [計畫書、口試與簡報](defense.md) | md-to-slides | 質詢清單的每一題都要能指回論文或文獻裡的位置 |
 | 口試完拿到一堆修改意見 | [口試後修訂、典藏與結案](post-defense.md) | 無 | 修訂時改寫過的句子，引用要再回原文對一次 |
 
@@ -77,16 +77,16 @@
 
 | # | 階段 | 網頁版 | Claude Code／Codex | 本站頁面 | 回原文核對 |
 |---|---|---|---|---|---|
-| 0 | 打地基，做一次就好 | [網頁版一小時上手](ai-quickstart.md)：開專案、貼專案指示、上傳三篇核心文獻 | [Claude Code／Codex 一小時上手](ai-quickstart-agent.md)：寫 `CLAUDE.md` 或 `AGENTS.md`、裝 thesis-toolkit | [學術倫理與 AI 揭露](ethics.md) | 指示裡的紅線就是後面每一站的標準：只依上傳的文獻回答、數字附出處、橫斷面資料不寫因果、不捏造引用 |
+| 0 | 打地基，做一次就好 | [網頁版一小時上手](ai-quickstart.md)：開專案、貼專案指示、上傳三篇核心文獻 | [Claude Code／Codex 一小時上手](ai-quickstart-agent.md)：寫 `CLAUDE.md` 或 `AGENTS.md`、裝 thesis-toolkit | [學術倫理與 AI 揭露](ethics.md) | 指示裡的紅線就是後面每一站的標準：只依上傳的文獻回答、數字附出處、因果動詞配得上研究設計、不捏造引用 |
 | 1 | 找方向 | 提示詞 [9.1](prompts.md#skill-lite-direction)、[1.1](prompts.md#11-環境掃描) | `research-direction-finding` | [從零開始](getting-started.md)第八節 | AI 提的方向要能指到真實存在的文獻，帶著那幾篇去跟指導教授談 |
-| 2 | 稽核題目 | 提示詞 [9.2](prompts.md#skill-lite-audit)、[4.1](prompts.md#41-邏輯斷鏈檢查研究教練角色)、[4.3](prompts.md#43-理論縫合診斷)、[1.3](prompts.md#13-研究點子的價值與可行性審查)；[一小時上手 6.2、6.3](ai-quickstart.md#62-請-ai-對你的研究問題提出反駁) | `research-question-audit`；範本的 `00_總覽/研究設計速查.md` | [研究問題、假說與研究架構](problem-design.md) | 缺口寫成「在這幾篇裡沒看到」，再到資料庫搜一次 |
+| 2 | 稽核題目 | 提示詞 [9.2](prompts.md#skill-lite-audit)、[4.3](prompts.md#43-理論縫合診斷)、[1.3](prompts.md#13-研究點子的價值與可行性審查)；[一小時上手 6.2、6.3](ai-quickstart.md#62-請-ai-對你的研究問題提出反駁) | `research-question-audit`；範本的 `00_總覽/研究設計速查.md` | [研究問題、假說與研究架構](problem-design.md) | 缺口寫成「在這幾篇裡沒看到」，再到資料庫搜一次 |
 | 3 | 找文獻 | 提示詞 [2.1](prompts.md#21-把模糊方向收斂成納入排除準則)、[2.2](prompts.md#22-檢索式產生與搜尋結果接力)、[3.1](prompts.md#31-文獻事實查核三步查核的第二步)；Consensus、Elicit 網頁版 | Consensus、Elicit 的 MCP，加入指令見[Claude Code／Codex 一小時上手第七節](ai-quickstart-agent.md#七選用接上-consensuselicit) | [怎麼找、怎麼讀、怎麼選題目](finding-reading.md)、[AI 學術研究工具指南](tool-directory.md) | 每篇先確認文獻存在，再下載原文；搜尋工具給的摘要不能當原文引用 |
 | 4 | 讀文獻與寫筆記 | 提示詞 [3.2](prompts.md#32-文獻矩陣)、[3.4](prompts.md#34-單篇論文導讀先自己讀再讓-ai-考你)；[一小時上手第五節](ai-quickstart.md#五文獻筆記模板)的筆記模板；範本 6.2、6.3 | 範本 6.2、6.3，加上三種文獻筆記模板、`文獻筆記填寫規則.md`、`文獻矩陣.base` | [文獻回顧與批判性思考](literature.md)、[文獻管理與知識庫](tools-knowledge.md)、[論文筆記庫範本](thesis-notes-template.md) | 數字、頁碼、構念名稱回 PDF 逐項打勾；範本 6.3 的核對要開新對話 |
 | 5 | 構念整理與假說推演 | [一小時上手 6.1](ai-quickstart.md#61-用三篇核心文獻整理構念定義表) 的構念定義表；範本 6.4、6.5 | 範本 6.4 收料進構念卡、6.5 推演卡健檢，模板是 `07_模板/02_變數.md`、`07_模板/05_假設推演.md` | [研究問題、假說與研究架構](problem-design.md) | 隨機點幾個 `[[citekey]]` 回筆記，看那句話是不是真的在裡面 |
 | 6 | 選方法、設計問卷 | 提示詞 [5.1](prompts.md#51-方法選擇的壓力測試)、[5.2](prompts.md#52-操作型定義檢查) | 範本的 `07_模板/06_方法.md`（方法）、`07_模板/02_變數.md`（量表來源與題項） | [方法論選擇地圖](methodology.md)、[問卷調查法](method-survey.md) | 操作型定義和量表題項回原始論文核對，不用 AI 轉述的版本 |
 | 7 | 統計分析 | 提示詞 [5.3](prompts.md#53-結果詮釋的自我挑戰) | 無 | [量化分析規劃與資料處理基礎](quant-analysis-basics.md) | AI 對結果的解讀，回你自己的輸出表逐項對 |
-| 8 | 寫章節 | 提示詞 [9.3](prompts.md#skill-lite-writing)、[6.1](prompts.md#61-去-ai-感自檢)、[6.2](prompts.md#62-送達測試) | 同左邊的提示詞；範本的 `04_論文草稿`（只有說明檔） | [論文架構與各章寫作要領](writing.md)、[學術中文寫作紀律](style.md) | 橫斷面資料不寫「導致」這類動詞；每個引用回原文確認作者真的這樣說 |
-| 9 | 計畫書、口試、簡報 | 提示詞 [6.3](prompts.md#63-摘要要素檢核)、[6.4](prompts.md#64-簡報結構檢查)、[9.2](prompts.md#skill-lite-audit) | `research-question-audit`，問它「口委會問什麼」，它會列出質詢清單 | [計畫書、口試與簡報](defense.md)、[學術倫理與 AI 揭露](ethics.md) | AI 揭露照系所和指導教授的規定寫；質詢清單的每一題都要能指回論文或文獻裡的位置 |
+| 8 | 寫章節 | 提示詞 [4.1](prompts.md#41-邏輯斷鏈檢查研究教練角色)、[9.3](prompts.md#skill-lite-writing)、[6.1](prompts.md#61-去-ai-感自檢)、[6.2](prompts.md#62-送達測試) | 同左邊的提示詞；範本的 `04_論文草稿`（只有說明檔） | [論文架構與各章寫作要領](writing.md)、[學術中文寫作紀律](style.md) | 橫斷面資料不寫「導致」這類動詞；每個引用回原文確認作者真的這樣說 |
+| 9 | 計畫書、口試、簡報 | 提示詞 [6.3](prompts.md#63-摘要要素檢核)、[6.4](prompts.md#64-簡報結構檢查)、[4.2](prompts.md#42-魔鬼代言人)、[9.2](prompts.md#skill-lite-audit) | `research-question-audit`，問它「口委會問什麼」，它會列出質詢清單 | [計畫書、口試與簡報](defense.md)、[學術倫理與 AI 揭露](ethics.md) | AI 揭露照系所和指導教授的規定寫；質詢清單的每一題都要能指回論文或文獻裡的位置 |
 | 跨 | 長專案接力、派工、獨立驗收 | 無 | [claude-workflow-template](https://wayhong0928.github.io/claude-workflow-template/) | 寫在它自己的網站 | 做的人不驗收自己做的東西 |
 
 ### 來回跑的時候，先存一份凍結點
