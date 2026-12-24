@@ -2,7 +2,7 @@
 
 > 這頁寫給做過[網頁版一小時上手](ai-quickstart.md)、願意打開終端機的研究生。照著做一小時，你會有一個放文獻和草稿的研究資料夾、一份 AI 每次都會先讀的指示檔，裝好站主整理的 thesis-toolkit，再用其中一個檢查自己的題目。Claude Code（Anthropic）和 Codex（OpenAI）的步驟大部分相同，相同的地方只寫一次，不同的地方分開寫，手上有哪一個就用哪一個。
 >
-> 前九節每一步都要你自己動手。自己做過一次，你才知道每個檔案是做什麼的，之後 AI 出錯時也看得懂問題在哪。做完之後想再裝筆記庫範本、Zotero 和 Obsidian，第十節有一段可以整段貼給 AI 的安裝 prompt。
+> 每一步都要你自己動手。自己做過一次，你才知道每個檔案是做什麼的，之後 AI 出錯時也看得懂問題在哪。
 
 下面的工具事實都對照官方說明，查證日期是 2026-10-06。這兩個工具更新很快，畫面或指令跟這頁不一樣時，以官方說明為準。
 
@@ -25,7 +25,7 @@
 | 40 到 55 分鐘 | 用研究問題稽核檢查自己的題目，回原文核對 | 第八節 |
 | 55 到 60 分鐘 | 對照第九節，確認資料夾裡沒有不該放的東西 | 第九節 |
 
-第七節接 Consensus、Elicit 是選用的，有付費帳號或想多試的人再做。
+第七節接 Consensus、Elicit、Perplexity 是選用的，有付費帳號或想多試的人再做。
 
 ---
 
@@ -130,11 +130,11 @@ SKILL 之後會改版。Claude Code 從第三方市集裝的 plugin 預設不會
 
 ---
 
-## 七、選用：接上 Consensus、Elicit
+## 七、選用：接上 Consensus、Elicit、Perplexity
 
-Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上外部服務的標準做法，接上以後，可以在 Claude Code 或 Codex 的對話裡直接搜尋文獻。不接也沒關係，兩者的免費網頁版就能做基本搜尋，兩者的差別和方案見[工具指南 3.2 節](tool-directory.md#32-ai-輔助檢索)。
+這三個搜尋工具都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上外部服務的標準做法，接上以後，可以在 Claude Code 或 Codex 的對話裡直接搜尋文獻。不接也沒關係，免費網頁版就能做基本搜尋，各家適合做什麼見[工具指南第二節](tool-directory.md#二階段一題目探索與環境掃描)。
 
-**Consensus**（[官方說明](https://github.com/Consensus-NLP/consensus-mcp)）：第一次連線時會要你用 Consensus 帳號登入。Claude 網頁版與桌面版可以略過登入，但每次只回 3 篇。
+**Consensus**（[官方說明](https://github.com/Consensus-NLP/consensus-mcp)）：第一次連線時會要你用 Consensus 帳號登入，免費帳號也能用，額度看[方案說明](https://help.consensus.app/en/articles/10087865-subscription-plans)。Claude 網頁版與桌面版可以略過登入，但每次只回 3 篇。
 
 - Claude Code：在終端機執行 `claude mcp add --transport http consensus https://mcp.consensus.app/mcp`。
 - Codex：先執行 `codex mcp add consensus --url https://mcp.consensus.app/mcp`，再執行 `codex mcp login consensus` 登入。
@@ -143,6 +143,11 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 
 - Claude Code：在終端機執行 `claude mcp add --transport http elicit https://elicit.com/api/mcp`，再到 Claude Code 裡輸入 `/mcp`，選 `elicit`，按「Authenticate」，在瀏覽器登入。
 - Codex：Elicit 的官方說明沒有寫 Codex 的步驟。要用的話，照 [Codex 的 MCP 說明](https://learn.chatgpt.com/docs/extend/mcp?surface=cli)加入 HTTP 伺服器，網址跟上面相同。
+
+**Perplexity**（[官方說明](https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server)）：按 API 用量另外計費，帳號要是能支付 API 費用的組織管理員（2026-10 查詢，[價目](https://docs.perplexity.ai/docs/getting-started/pricing)）。
+
+- Claude Code：在終端機執行 `claude mcp add --transport http perplexity https://api.perplexity.ai/mcp`，再到 Claude Code 裡輸入 `/mcp` 登入。
+- Codex：執行 `codex mcp add perplexity --url https://api.perplexity.ai/mcp`，照瀏覽器的提示登入。沒有跳出登入畫面的話，再執行 `codex mcp login perplexity`。
 
 搜尋結果裡的摘要不能當原文引用。看起來相關的論文，一樣要下載原文，放進 `文獻/` 再讀。
 
@@ -167,7 +172,7 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 2. 接著問它「口委會問什麼？」，它會列一份質詢清單。每一題先自己試著回答，答不出來的，就是下次跟指導教授討論的題目。
 3. 它說「已經站得住」的地方，也要看理由寫得對不對，口試委員的標準可能比 AI 嚴。
 
-檢查的項目和回答的順序，跟網頁簡版（[提示詞範本 9.2 節](prompts.md#skill-lite-audit)）一樣。兩者差在完整版會參考 references 裡的詳細判準；在 Claude Code 或 Codex 裡用，還能像上面那段一樣，請它讀你資料夾裡的文獻。想看每一項的判定，跟它說「完整報告」。
+檢查的項目和回答的順序，跟網頁簡版（[提示詞範本 9.2 節](prompts.md#skill-lite-audit)）大致一樣。完整版會參考 references 裡的詳細判準；簡版多查四件事，寫在那一節的最後。在 Claude Code 或 Codex 裡用完整版，還能像上面那段一樣，請它讀你資料夾裡的文獻。想看每一項的判定，跟它說「完整報告」。
 
 時間還夠的話，可以再挑 `草稿/` 裡的一段文字，貼上[檢查寫法的提示詞](prompts.md#skill-lite-writing)改一次。
 
@@ -181,49 +186,8 @@ Consensus 和 Elicit 都有官方的 MCP 伺服器。MCP 是讓 AI 工具連上�
 
 ---
 
-## 十、選用：一段 prompt 裝好筆記庫和其他工具
+## 十、下一步
 
-前九節做完，你已經知道每個檔案是做什麼的。想再裝[論文筆記庫範本](thesis-notes-template.md)、Zotero 和 Obsidian 的話，可以把下面這段貼給 Claude Code，讓它一次裝完。只要其中一種的話不用貼這段，看[論文各階段用什麼](ai-thesis-stages.md#只裝其中一個)的「只裝其中一個」。
+[學術倫理與 AI 揭露](ethics.md)還沒讀的話，現在讀，讀完就可以先停，拿自己的論文用一陣子。卡住的時候，到[論文各階段用什麼](ai-thesis-stages.md)找到你那一列，每一站在 Claude Code 和 Codex 用什麼都寫在表裡。
 
-| 會裝什麼 | 用途 |
-|---|---|
-| Zotero、Better BibTeX、Obsidian、Python 和 PyMuPDF，加上論文筆記庫範本 | 管文獻、放筆記、讓 AI 讀 PDF 寫筆記 |
-| thesis-toolkit | 第六節裝過的話會跳過 |
-| claude-workflow-template（選用） | Claude Code 的工作流程設定：接續進度、派工模板、獨立驗收 |
-
-在終端機進到你想放筆記庫的上層資料夾，輸入 `claude`，再貼上整段。每一步它會先說要跑什麼，等你同意才做；Zotero 和 Obsidian 的設定由你在畫面上點，你說「好了」它才給下一步。
-
-```text
-請幫我裝論文工作環境。每一步先說你要做什麼、要跑什麼指令，等我同意再做；已經裝好的就跳過。不要修改 Zotero 或 Obsidian 的設定檔，設定都由我在畫面上操作。
-
-第一部分，論文筆記庫、Zotero、Obsidian：
-1. 讀 https://raw.githubusercontent.com/wayhong0928/thesis-notes-template/main/00_總覽/prompt.md ，找到標題「0. 安裝與匯入（只有 CLI 版）」下面的 prompt，照裡面的第 1 到 8 步做。讀不到這個檔案就停下來告訴我，不要自己編步驟。
-
-第二部分，thesis-toolkit：
-2. 跑 claude plugin marketplace add wayhong0928/mis-thesis-skills
-3. 跑 claude plugin install thesis-toolkit@mis-thesis-skills
-4. 告訴我要關掉 Claude Code 重開，新的 session 才會載入。
-
-第三部分，Claude Code 工作流程設定（選用，先問我要不要裝）：
-5. 我說要裝的話，請我關掉 Claude Code，在第一部分下載的筆記庫資料夾重新打 claude。
-6. 在那個資料夾，請我打開 https://wayhong0928.github.io/claude-workflow-template/ ，照網站上的安裝說明做。裝法、版本需求和更新方式以那個網站與它的 README 為準，這裡不重複。
-
-最後回報：哪些是這次裝的、哪些原本就有、哪一步失敗或被我跳過。
-```
-
-AI 做完後，自己檢查這幾項：
-
-- 在 Zotero 的文獻清單上按右鍵，選單裡有 Better BibTeX。
-- Obsidian 左側看得到 `00_總覽` 到 `07_模板` 八個資料夾。
-- 重開 `claude` 後輸入 `/plugin`，已安裝清單裡有 `thesis-toolkit`。
-- 有裝工作流程設定的話，輸入 `/hooks`，檢查項目見 [claude-workflow-template 的 README](https://github.com/wayhong0928/claude-workflow-template#readme) 安裝一節。
-
-這段安裝只在 Windows 實機測過一部分，Mac 和從零安裝沒測過，細節見[論文筆記庫範本第七節](thesis-notes-template.md#七這些提示詞測過哪些)。裝好以後怎麼接著用，見[筆記庫怎麼接上 Zotero 和 Claude Code](ai-thesis-stages.md#筆記庫怎麼接上-zotero-和-claude-code)。
-
----
-
-## 十一、下一步
-
-1. [論文各階段用什麼](ai-thesis-stages.md)：從找方向到口試，每一站在 Claude Code／Codex 這條路線用什麼。
-2. [實例：一個碩士生的 AI 研究流程](ai-case-study.md)：站主自己的 Claude Code 設定在[第五節](ai-case-study.md#五進階claude-code-設定)。
-3. [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)：工具本身的設定，包括權限、MCP、SKILL、plugin，整理在那個站。
+要開始累積文獻筆記時，再裝[論文筆記庫範本](thesis-notes-template.md)。它附了一段安裝提示詞，貼給 Claude Code 或 Codex，它會連 Zotero 和 Obsidian 一起帶你裝好。這段安裝只用 Claude Code 在 Windows 測過一部分，Codex、Mac 和從零安裝還沒測過。

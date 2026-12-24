@@ -279,7 +279,7 @@ Stimulus（外部刺激） ─→ Organism（內在狀態） ─→ Response（�
 | **AIS 頂級期刊清單** | AIS 資深學者群公布的 Senior Scholars’ List of Premier Journals，判斷文獻份量時的參考。 | <https://aisnet.org/research/seniorscholarsbasket/> |
 
 !!! danger "不要用 AI 直接生成理論清單"
-    生成式 AI 很容易產出「看起來很像真的」的理論名稱、年份與出處，而且錯得非常自然。**任何理論的提出者與年份都要回到原始文獻或上表的資源核對過再寫進論文。** 相關的查證流程見 [AI 輔助研究工作流](ai-workflow.md)與[學術倫理與 AI 揭露](ethics.md)。
+    生成式 AI 很容易產出「看起來很像真的」的理論名稱、年份與出處，而且錯得非常自然。**任何理論的提出者與年份都要回到原始文獻或上表的資源核對過再寫進論文。** 查證流程見[三步查核](tool-directory.md#十二工具幻覺的三步查核)。
 
 ---
 

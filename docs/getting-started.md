@@ -165,7 +165,7 @@
 | 要設定工具環境 | [文獻管理與知識庫](tools-knowledge.md) |
 | 已經有方向，要收斂成問題 | [研究問題、假說與研究架構](problem-design.md) |
 | 想知道理論是什麼、怎麼選 | [理論的構成與評估](theory-building.md) |
-| 想用 AI 幫忙做研究 | [一小時上手：用網頁版 AI 建立你的論文助手](ai-quickstart.md)，做完照該頁第八節的順序往下讀；願意開終端機的，再做 [Claude Code／Codex 版](ai-quickstart-agent.md) |
+| 想用 AI 幫忙做研究 | [一小時上手：用網頁版 AI 建立你的論文助手](ai-quickstart.md)，再讀[學術倫理與 AI 揭露](ethics.md)，就可以先停；之後卡住查[論文各階段用什麼](ai-thesis-stages.md) |
 
 ---
 

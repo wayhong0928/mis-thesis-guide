@@ -44,7 +44,7 @@
 
 > **凡是要寫進論文的引用，都必須自己開過原文。**
 
-工具告訴你「這篇文獻存在」，跟「這篇文獻真的說了那句話」，是兩件事。[口試委員可能隨機抽問你引用的文獻內容](literature.md)。
+原因和做法見[三步查核](#十二工具幻覺的三步查核)。
 
 ### 1.5 全自動研究工具放在哪一段
 
@@ -60,7 +60,7 @@
 
 研究資料敏感、不能送到外部服務的話，可以看 [local-deep-research](https://github.com/LearningCircuit/local-deep-research)，它能接在自己電腦上跑的語言模型，但電腦要夠力，設定也比較麻煩。模型在自己電腦上跑，網路搜尋的關鍵字還是會送到搜尋引擎，所以受訪者資料不要寫進問題裡。需要邊查資料邊跑分析程式的，可以看 [DeerFlow](https://github.com/bytedance/deer-flow)，要自己架設並設定模型，接雲端模型的話，資料一樣會送出去。
 
-改寫工具和「降 AI 感」工具能不能用，見[學術倫理與 AI 揭露 6.1](ethics.md#61-降-ai-感工具能不能用)。
+改寫工具和「降 AI 感」工具能不能用，見[學術倫理與 AI 揭露 5.1](ethics.md#51-降-ai-感工具能不能用)。
 
 ---
 
@@ -77,7 +77,7 @@
 
 !!! tip "這個階段的正確心態"
     你要的是**版圖**，不是答案。一個動不動就丟給你上百條文獻的報告，初看豐富，實則會讓你淹沒在資訊洪流裡。
-    先寫好[納入與排除準則](ai-workflow.md)，再啟動任何工具。
+    先寫好[納入與排除準則](prompts.md#21-把模糊方向收斂成納入排除準則)，再啟動任何工具。
 
 ---
 
@@ -117,16 +117,9 @@
 
 這一類工具都要你自己輸入檢索式、自己判讀回傳的清單。要把「請 AI 產檢索式 → 自己貼到工具跑 → 把結果貼回來請 AI 分類」串成固定流程，可套用[AI 提示詞範本的「檢索式產生與搜尋結果接力」](prompts.md#22-檢索式產生與搜尋結果接力)，該則附有「AI 並未實際搜尋、判斷只根據貼回去的文字」的誠實條款。
 
-**接進 Claude Code（MCP）**
+**接進 Claude Code 或 Codex**
 
-Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Claude Code 對話裡直接搜尋。MCP 的概念與安裝方式見 [ai-agent-notes 的 MCP 專篇](https://wayhong0928.github.io/ai-agent-notes/pages/mcp.html)；以下指令語法依 [Claude Code 官方文件](https://code.claude.com/docs/en/mcp)。
-
-- **Consensus**：`claude mcp add --transport http consensus https://mcp.consensus.app/mcp`。
-  用 OAuth 登入 Consensus 帳號，第一次使用會自動開瀏覽器，也可以在 Claude Code 輸入 `/mcp` 授權。不登入也能試用；免費帳號也能用，額度以官方頁面為準（2026-12-24 查詢）。見[官方 MCP 文件](https://docs.consensus.app/consensus-mcp)、[官方 README](https://github.com/Consensus-NLP/consensus-mcp)與[方案說明](https://help.consensus.app/en/articles/10087865-subscription-plans)。
-- **Elicit**：`claude mcp add --transport http elicit https://elicit.com/api/mcp`。
-  加入後輸入 `/mcp`，選 `elicit` 再按 Authenticate，用 Elicit 帳號登入授權。MCP 與 API 都要 Pro 以上付費方案，Basic／Plus 不能用（2026-10 查詢）。見[官方 MCP 範例](https://github.com/elicit/api-examples/tree/main/integrations/mcp)與[官方 API 文件](https://docs.elicit.com/#mcp-server)。
-- **Perplexity**：`claude mcp add --transport http perplexity https://api.perplexity.ai/mcp`。
-  加入後輸入 `/mcp` 登入 Perplexity 帳號，帳號必須是能支付 API 費用的組織管理員。也可改用 API key，在加入指令末加上 `--header "Authorization: Bearer YOUR_API_KEY"`（以自己的 key 取代佔位文字）。MCP 按 API 用量計費，例如標準 Search API 每 1,000 次請求 US$5，其他工具另依 API 價目計費（2026-10 查詢）。見[官方 MCP 文件](https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server)與[API 價目](https://docs.perplexity.ai/docs/getting-started/pricing)。
+Consensus、Elicit、Perplexity 都有官方 MCP，接上後可以在 Claude Code 或 Codex 的對話裡直接搜尋。加入指令和各家的方案限制見[Claude Code／Codex 一小時上手第七節](ai-quickstart-agent.md#七選用接上-consensuselicitperplexity)。
 
 本頁的題目探索與基本文獻搜尋，先用三家的免費網頁版即可（2026-10 查詢；見 [Consensus](https://help.consensus.app/en/articles/10087865-subscription-plans)、[Elicit](https://elicit.com/pricing)、[Perplexity](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you) 官方方案說明）。如果你目前沒有付費，不必為了 MCP 去升級。接上後查到的結果，一樣要照本頁「工具幻覺的三步查核」核對。
 
@@ -247,7 +240,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 | **Overleaf**（[overleaf.com](https://www.overleaf.com/)） / **LaTeX**（[latex-project.org](https://www.latex-project.org/)） | 排版（理工與部分期刊要求） | — |
 | **Word 樣式與交互參照** | 中文碩論的主流 | 目次、圖表編號、交互參照都用內建功能做，不要手打 |
 
-**中文寫作的關鍵風險**在別的地方：AI 生成的繁體中文極易混入大陸用語，而這是口試委員與審稿人最容易挑出來的。對照表與 grep 指令在[學術中文寫作紀律](style.md)。
+**中文寫作的關鍵風險**在別的地方：AI 生成的繁體中文極易混入大陸用語，而這是口試委員與審稿人最容易挑出來的。對照表在[學術中文寫作紀律](style.md#二台灣學術用語)第二節。
 
 ---
 
@@ -274,7 +267,10 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 | ② 存在性查核 | 用 Google Scholar／Semantic Scholar／DOI 解析確認它**真的存在**，並標示 ✅ 通過 / ⚠️ 資訊有誤 / ❌ 查無此文 |
 | ③ 內容查核 | **開原文**，確認它真的說了那句話，而且條件與範圍一致 |
 
-第二步可以自動化，**第三步不行**。
+第一、二步可以交給工具，**第三步不行**。
+
+!!! danger "第二步和第三步是兩件事"
+    查核工具只能確認這篇文獻存在，不能確認它真的說了那句話。AI 摘要常留下結論、丟掉條件，你照著寫進文獻探討，就擴大了原作者的主張範圍。口試委員可能隨機抽問你引用的文獻，所以每一篇至少要讀過跟引註有關的段落。
 
 ---
 
@@ -298,18 +294,7 @@ Consensus、Elicit、Perplexity 都有官方遠端 MCP，接上後可以在 Clau
 
 ## 十四、Claude Code、Codex 這類代理型工具本身怎麼用
 
-本頁只列研究用得到的工具。Claude Code、Codex 本身怎麼運作、怎麼設定，寫在另一個網站 [ai-agent-notes](https://wayhong0928.github.io/ai-agent-notes/)。那個站不再定期更新，多數頁面的內容停在 2026 年 9 月到 10 月，各頁頁首有查證日期。
-
-| 想知道什麼 | 看這頁 |
-|---|---|
-| Claude 和 ChatGPT 各種介面差在哪、要不要付費 | [AI 介面比較總表](https://wayhong0928.github.io/ai-agent-notes/pages/tools-compare.html)、[免付費區](https://wayhong0928.github.io/ai-agent-notes/pages/free-tier.html)、[付費區](https://wayhong0928.github.io/ai-agent-notes/pages/paid-tier.html) |
-| 代理型工具跟聊天機器人差在哪 | [AI Agent 怎麼運作](https://wayhong0928.github.io/ai-agent-notes/pages/agent-basics.html) |
-| SKILL、Plugin、MCP、Subagent 各自做什麼 | [SKILL、Plugin、MCP 與 Subagent](https://wayhong0928.github.io/ai-agent-notes/pages/extensions.html) |
-| 把常用的提示詞做成自己的 SKILL | [把教材做成 SKILL](https://wayhong0928.github.io/ai-agent-notes/pages/skill-build.html) |
-| 工作交給 AI 之後，產出怎麼驗 | [把 AI 代理的工作環境設計得可靠](https://wayhong0928.github.io/ai-agent-notes/pages/harness.html) |
-| Claude Code 和 Codex 怎麼分工 | [Claude Code + Codex 協作](https://wayhong0928.github.io/ai-agent-notes/pages/claude-codex.html) |
-
-網路上有人說 Claude Code 只有 Team、Enterprise 方案能用，這是錯的，Pro 和 Max 方案就包含 Claude Code。
+本頁只列研究用得到的工具。代理型工具跟聊天機器人差在哪、SKILL 和 MCP 各做什麼，看 [AI Agent 筆記](https://wayhong0928.github.io/ai-agent-notes/)；安裝、設定和方案看 [Claude Code](https://code.claude.com/docs/en/overview) 和 [Codex](https://learn.chatgpt.com/docs/codex/cli) 的官方文件。
 
 ---
 

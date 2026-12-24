@@ -72,7 +72,7 @@
 
 ### 3.1 本站引用的理論與方法出處
 
-依姓氏字母排序。**有連結的表示已於 2026-09-04 逐筆查證**（Peffers 等人和談語言模型的四篇，共五筆，是 2026-12-23）；沒有連結的多為專書或需付費取用的期刊，請用 DOI 或標題到學校圖書館的資料庫查詢。
+依姓氏字母排序。**有連結的表示已於 2026-09-04 逐筆查證**（Peffers 等人和談語言模型的四篇，共五筆，是 2026-12-23；談主題分析、訪談人數、樣本數、因果推論與預測的九筆，是 2026-12-24）；沒有連結的多為專書或需付費取用的期刊，請用 DOI 或標題到學校圖書館的資料庫查詢。
 
 | 主題 | 出處 | 連結 |
 |---|---|---|
@@ -84,6 +84,9 @@
 | 複製／擴充／創造 | Berthon, P., Pitt, L., Ewing, M., & Carr, C. L. (2002). Potential research space in MIS. *Information Systems Research*, 13(4), 416–427. | <https://doi.org/10.1287/isre.13.4.416.71> |
 | 期望確認模式 | Bhattacherjee, A. (2001). Understanding information systems continuance. *MIS Quarterly*, 25(3), 351–370. | <https://aisel.aisnet.org/misq/vol25/iss3/2/> |
 | 社會交換理論 | Blau, P. M. (1964). *Exchange and Power in Social Life*. Wiley. | — |
+| 主題分析的六個步驟 | Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. *Qualitative Research in Psychology*, 3(2), 77–101. | <https://doi.org/10.1191/1478088706qp063oa> |
+| 反思性主題分析的品質標準 | Braun, V., & Clarke, V. (2021). One size fits all? What counts as quality practice in (reflexive) thematic analysis? *Qualitative Research in Psychology*, 18(3), 328–352. | <https://doi.org/10.1080/14780887.2020.1769238> |
+| 反思性主題分析為什麼不用飽和 | Braun, V., & Clarke, V. (2021). To saturate or not to saturate? Questioning data saturation as a useful concept for thematic analysis and sample-size rationales. *Qualitative Research in Sport, Exercise and Health*, 13(2), 201–216. | <https://doi.org/10.1080/2159676X.2019.1704846> |
 | 語言模型服務會隨時間改變 | Chen, L., Zaharia, M., & Zou, J. (2024). How is ChatGPT’s behavior changing over time? *Harvard Data Science Review*, 6(2). | <https://doi.org/10.1162/99608f92.5317da47> |
 | 廠商的本質 | Coase, R. H. (1937). The nature of the firm. *Economica*, 4(16), 386–405. | — |
 | 電腦自我效能 | Compeau, D. R., & Higgins, C. A. (1995). Computer self-efficacy. *MIS Quarterly*, 19(2), 189–211. | <https://misq.umn.edu/misq/article/19/2/189/1161/Computer-Self-Efficacy-Development-of-a-Measure> |
@@ -95,13 +98,18 @@
 | 理性行為理論 | Fishbein, M., & Ajzen, I. (1975). *Belief, Attitude, Intention, and Behavior*. Addison-Wesley. | — |
 | 任務科技配適 | Goodhue, D. L., & Thompson, R. L. (1995). Task-technology fit and individual performance. *MIS Quarterly*, 19(2), 213–236. | <https://aisel.aisnet.org/misq/vol19/iss2/5/> |
 | 理論的五種類型 | Gregor, S. (2006). The nature of theory in information systems. *MIS Quarterly*, 30(3), 611–642. | <https://aisel.aisnet.org/misq/vol30/iss3/5/> |
+| 訪談人數與飽和 | Guest, G., Bunce, A., & Johnson, L. (2006). How many interviews are enough? An experiment with data saturation and variability. *Field Methods*, 18(1), 59–82. | <https://doi.org/10.1177/1525822X05279903> |
 | PLS-SEM 報告準則 | Hair, J. F., Risher, J. J., Sarstedt, M., & Ringle, C. M. (2019). When to use and how to report the results of PLS-SEM. *European Business Review*, 31(1), 2–24. | — |
+| 訪談人數與飽和（系統性回顧） | Hennink, M., & Kaiser, B. N. (2022). Sample sizes for saturation in qualitative research: A systematic review of empirical tests. *Social Science & Medicine*, 292, 114523. | <https://doi.org/10.1016/j.socscimed.2021.114523> |
+| 因果推論的設計與假設 | Hernán, M. A., & Robins, J. M. (2020). *Causal Inference: What If*. Chapman & Hall/CRC. 作者網站提供免費的更新版。 | <https://miguelhernan.org/s/hernanrobins_WhatIf_2jan25.pdf> |
 | 設計科學研究七大規範 | Hevner, A. R., March, S. T., Park, J., & Ram, S. (2004). Design science in information systems research. *MIS Quarterly*, 28(1), 75–105. | <https://aisel.aisnet.org/misq/vol28/iss1/6/> |
 | 網路外部性 | Katz, M. L., & Shapiro, C. (1985). Network externalities, competition, and compatibility. *American Economic Review*, 75(3), 424–440. | — |
+| 三遍閱讀法 | Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84. | <https://dl.acm.org/doi/10.1145/1273445.1273458> |
+| PLS-SEM 的樣本數估算 | Kock, N., & Hadaya, P. (2018). Minimum sample size estimation in PLS-SEM: The inverse square root and gamma-exponential methods. *Information Systems Journal*, 28(1), 227–261. | <https://doi.org/10.1111/isj.12131> |
 | 概化的四種形式 | Lee, A. S., & Baskerville, R. L. (2003). Generalizing generalizability in information systems research. *Information Systems Research*, 14(3), 221–243. | <https://doi.org/10.1287/isre.14.3.221.16560> |
 | 質性研究的信實度 | Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic Inquiry*. Sage. | — |
+| 用資訊力決定訪談人數 | Malterud, K., Siersma, V. D., & Guassora, A. D. (2016). Sample size in qualitative interview studies: Guided by information power. *Qualitative Health Research*, 26(13), 1753–1760. | <https://doi.org/10.1177/1049732315617444> |
 | 設計科學的產出與活動 | March, S. T., & Smith, G. F. (1995). Design and natural science research on information technology. *Decision Support Systems*, 15(4), 251–266. | — |
-| 三遍閱讀法 | Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review*, 37(3), 83–84. | <https://dl.acm.org/doi/10.1145/1273445.1273458> |
 | 方法選擇的三難 | McGrath, J. E. (1981). Dilemmatics: The study of research choices and dilemmas. *American Behavioral Scientist*, 25(2), 179–210. | <https://journals.sagepub.com/doi/10.1177/000276428102500205> |
 | SOR 架構 | Mehrabian, A., & Russell, J. A. (1974). *An Approach to Environmental Psychology*. MIT Press. | — |
 | 創新知覺特徵量表 | Moore, G. C., & Benbasat, I. (1991). Development of an instrument to measure the perceptions of adopting an information technology innovation. *Information Systems Research*, 2(3), 192–222. | <https://pubsonline.informs.org/doi/10.1287/isre.2.3.192> |
@@ -114,6 +122,7 @@
 | 資源依賴理論 | Pfeffer, J., & Salancik, G. R. (1978). *The External Control of Organizations*. Harper & Row. | — |
 | 共同方法變異 | Podsakoff, P. M., MacKenzie, S. B., Lee, J.-Y., & Podsakoff, N. P. (2003). Common method biases in behavioral research. *Journal of Applied Psychology*, 88(5), 879–903. | — |
 | 自我決定理論 | Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. *American Psychologist*, 55(1), 68–78. | — |
+| 解釋和預測是兩種建模目標 | Shmueli, G. (2010). To explain or to predict? *Statistical Science*, 25(3), 289–310. | <https://projecteuclid.org/journals/statistical-science/volume-25/issue-3/To-Explain-or-to-Predict/10.1214/10-STS330.pdf> |
 | 實證研究的驗證準則 | Straub, D., Boudreau, M.-C., & Gefen, D. (2004). Validation guidelines for IS positivist research. *Communications of the AIS*, 13(24), 380–427. | <https://aisel.aisnet.org/cais/vol13/iss1/24/> |
 | 用語言模型標註文字的做法 | Törnberg, P. (2024). Best practices for text annotation with large language models. *Sociologica*, 18(2), 67–85. | <https://doi.org/10.6092/issn.1971-8853/19461> |
 | UTAUT | Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003). User acceptance of information technology: Toward a unified view. *MIS Quarterly*, 27(3), 425–478. | <https://aisel.aisnet.org/misq/vol27/iss3/5/> |

@@ -35,12 +35,12 @@ NAV = [
         ("research-ethics-data", "研究倫理與資料管理", "倫理審查、知情同意、風險與資料生命週期"),
         ("systematic-review", "系統性回顧與範疇回顧", "問題界定、可重做檢索、篩選、擷取與綜整"),
         ("quant-analysis-basics", "量化分析規劃與資料處理基礎", "分析計畫、資料字典、清理、假設檢查與可重現紀錄"),
-        ("method-survey", "問卷調查法", "抽樣、信效度、PLS-SEM、共同方法變異"),
+        ("method-survey", "問卷調查法", "抽樣、樣本數怎麼算、信效度、PLS-SEM、共同方法變異"),
         ("method-experiment", "實驗法", "操弄、控制、隨機化與內外部效度"),
         ("method-dsr", "系統發展法與設計科學研究", "四種產出、Hevner 七大規範、Peffers 六個步驟、評估設計"),
         ("method-data", "演算法、最佳化與資料分析", "選方法、資料切分、評估指標，以及用大型語言模型做研究要注意的事"),
         ("method-secondary-data", "次級資料分析與檔案研究", "資料來源適配、使用權限、證據脈絡與穩健性檢查"),
-        ("method-qualitative", "質性研究方法", "訪談、個案研究、紮根理論與信實度"),
+        ("method-qualitative", "質性研究方法", "訪談與人數、主題分析、個案研究、紮根理論與信實度"),
     ]),
     ("論文寫作", [
         ("writing", "論文架構與各章寫作要領", "六大部分的功能、寫作次序與台灣碩論慣例"),
@@ -50,15 +50,15 @@ NAV = [
     ]),
     ("AI 輔助研究", [
         ("ai-quickstart", "一小時上手：用網頁版 AI 建立你的論文助手", "建專案、填指示、做第一份文獻筆記，練習抓出 AI 的錯"),
-        ("ai-quickstart-agent", "一小時上手：用 Claude Code 或 Codex 建立你的論文助手", "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目；最後附一段安裝筆記庫和 Zotero 的 prompt"),
+        ("ai-quickstart-agent", "一小時上手：用 Claude Code 或 Codex 建立你的論文助手", "建研究資料夾、寫指示檔、裝 thesis-toolkit，用研究問題稽核檢查自己的題目"),
         ("ai-thesis-stages", "論文各階段用什麼：整合入口", "從找方向到口試，每一站在網頁版和 Claude Code／Codex 各用什麼，哪裡要回原文核對"),
-        ("ai-workflow", "AI 輔助研究工作流", "AI 在各階段能做和不能做的事、引用查核、卡關診斷"),
-        ("ai-case-study", "實例：一個碩士生的 AI 研究流程", "六個階段的實際做法、提示詞範本與 AI 犯過的錯"),
+        ("ai-workflow", "AI 輔助研究工作流", "AI 在各階段能做和不能做的事、怎麼把問題問清楚、卡關診斷"),
+        ("ai-case-study", "實例：一個碩士生的 AI 研究流程", "六個階段的實際做法、踩過的坑與 AI 犯過的錯"),
         ("ethics", "學術倫理與 AI 揭露", "法規、期刊政策、揭露聲明範本、降 AI 感工具的界線"),
     ]),
     ("工具箱", [
         ("tools-knowledge", "文獻管理與知識庫", "Zotero／EndNote、Obsidian／Notion、筆記欄位、備份策略"),
-        ("thesis-notes-template", "論文筆記庫範本", "下載就能用的 Obsidian 筆記庫：五種模板、填寫規則、文獻矩陣、寫筆記與核對筆記的提示詞"),
+        ("thesis-notes-template", "論文筆記庫範本", "下載就能用的 Obsidian 筆記庫：五種模板、文獻矩陣，以及寫筆記與核對筆記的提示詞放在哪裡"),
         ("tool-directory", "AI 學術研究工具指南", "依研究階段分類：檢索、引文網絡、閱讀、SLR、分析"),
         ("checklists", "檢查清單", "提案、文獻、方法、寫作、口試的自檢表"),
         ("prompts", "AI 提示詞範本", "文獻、批判、方法檢核、寫作潤飾"),
@@ -74,9 +74,9 @@ AGENT_NOTES = "https://wayhong0928.github.io/ai-agent-notes/pages/"
 REDIRECTS = {
     "ai-workflow-map": "ai-thesis-stages.html#每一步的細項",
     "ai-zotero-obsidian": "ai-thesis-stages.html#筆記庫怎麼接上-zotero-和-claude-code",
-    "ai-full-install": "ai-quickstart-agent.html#十選用一段-prompt-裝好筆記庫和其他工具",
+    "ai-full-install": "ai-thesis-stages.html#每個工具怎麼裝",
     "ai-tools": "tool-directory.html#15-全自動研究工具放在哪一段",
-    "claude-tools-overview": AGENT_NOTES + "tools-compare.html",
+    "claude-tools-overview": "https://wayhong0928.github.io/ai-agent-notes/",
     "ai-agents": AGENT_NOTES + "agent-basics.html",
     "harness": AGENT_NOTES + "harness.html",
     "skill-build": AGENT_NOTES + "skill-build.html",
@@ -246,7 +246,7 @@ INDEX_TEMPLATE = """<!DOCTYPE html>
 <section class="fam fam-install" aria-labelledby="fam-install-h">
 <h2 id="fam-install-h">怎麼開始</h2>
 <div class="fam-box">
-<p>本站不用安裝，直接讀。第一次用 AI 做研究，從<a href="pages/ai-quickstart.html">網頁版一小時上手</a>或 <a href="pages/ai-quickstart-agent.html">Claude Code、Codex 一小時上手</a>開始。想一次裝好筆記庫範本、Zotero、Obsidian 和 thesis-toolkit，把<a href="pages/ai-quickstart-agent.html#十選用一段-prompt-裝好筆記庫和其他工具">終端機版第十節</a>那段 prompt 貼給你的 AI。</p>
+<p>本站不用安裝，直接讀。第一次用 AI 做研究，先做<a href="pages/ai-quickstart.html">網頁版一小時上手</a>，再讀<a href="pages/ethics.html">學術倫理與 AI 揭露</a>，就可以先停。之後卡住，到<a href="pages/ai-thesis-stages.html">論文各階段用什麼</a>找到你那一站。</p>
 </div>
 </section>
 
